@@ -47,7 +47,13 @@ export function BlogPost() {
     "datePublished": post.date,
     "dateModified": post.dateModified ?? post.date,
     "author": post.author
-      ? { "@type": "Person", "name": post.author }
+      ? {
+          "@type": "Person",
+          "name": post.author,
+          ...(post.author === "Michael Fajardo"
+            ? { "sameAs": "https://www.linkedin.com/in/michaelfajardo" }
+            : {}),
+        }
       : { "@type": "Organization", "name": "Porter", "url": "https://buildwithporter.com" },
     "publisher": { "@id": "https://buildwithporter.com/#organization" },
     "mainEntityOfPage": {

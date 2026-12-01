@@ -28,6 +28,7 @@ const SLUGS = [
   "consolidated-financials-multiple-llcs",
   "how-to-catch-up-on-bookkeeping",
   "finance-checklist-after-acquiring-a-business",
+  "month-end-close-checklist-small-business",
 ];
 
 describe("blog publishing", () => {
@@ -306,6 +307,92 @@ describe("blog publishing", () => {
     ).text();
     expect(markdown).toContain("By Michael Fajardo, November 23, 2026.");
     expect(markdown).toContain("A few weeks after you close, the seller's bookkeeper is usually winding down");
+    expect(markdown).toContain("## FAQ");
+  });
+
+  it("publishes the November 30 month-end close checklist with the approved copy, FAQ, and share image", async () => {
+    const post = getPostBySlug("month-end-close-checklist-small-business");
+    expect(post?.title).toBe("If you only close your books at tax time, every other month is a guess");
+    expect(post?.seoTitle).toBe("Month-End Close Checklist for Small Businesses | Porter");
+    expect(post?.date).toBe("2026-11-30");
+    expect(post?.dateModified).toBe("2026-11-30");
+    expect(post?.author).toBe("Michael Fajardo");
+    expect(post?.description).toBe(
+      "To close the books each month, reconcile every bank and card account, clear accounts that should be zero, book accruals and explain swings vs last month.",
+    );
+    expect(post?.description.length).toBe(153);
+    expect(post?.summary).toContain(
+      "A month-end checklist for owners who only close at tax time, and then have to rebuild the year when someone asks.",
+    );
+    expect(post?.summary).toContain("reconcile every bank and card account to its statement");
+    expect(post?.faqs).toHaveLength(4);
+    expect(post?.rawBody).toContain("[how to catch up on bookkeeping](/blog/how-to-catch-up-on-bookkeeping)");
+    expect(post?.rawBody).toContain(
+      "[consolidated financials across multiple LLCs](/blog/consolidated-financials-multiple-llcs)",
+    );
+    expect(post?.rawBody).toContain("[multi-entity](/multi-entity)");
+    expect(post?.rawBody).toContain(
+      "[the accounting checklist after acquiring a business](/blog/finance-checklist-after-acquiring-a-business)",
+    );
+    expect(post?.rawBody).toContain(
+      "[guide to fractional CFO vs controller vs bookkeeper](/guides/fractional-cfo-vs-controller-vs-bookkeeper)",
+    );
+    expect(post?.rawBody).toContain("[financial health audit](/financial-health-audit)");
+    expect(post?.rawBody).toContain("[Talk to Porter](/)");
+    expect(`${post?.title}\n${post?.description}\n${post?.summary}\n${post?.rawBody}`).not.toContain("—");
+
+    expect(pngSize("public/blog/month-end-close-checklist-small-business-og.png")).toEqual({
+      width: 1200,
+      height: 630,
+    });
+    expect(pngSize("public/blog/month-end-close-checklist-small-business-hero.png").width).toBeGreaterThan(1000);
+    expect(pngSize("public/blog/month-end-close-checklist-small-business-thumb.png").width).toBeGreaterThan(600);
+
+    const html = renderToString(
+      <MemoryRouter initialEntries={["/blog/month-end-close-checklist-small-business"]}>
+        <Routes>
+          <Route path="/blog/:slug" element={<BlogPost />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(html).toContain("<title>Month-End Close Checklist for Small Businesses | Porter</title>");
+    expect(html).toContain(
+      '<h1 class="blog-post__title">If you only close your books at tax time, every other month is a guess</h1>',
+    );
+    expect(html).toContain("November 30, 2026");
+    expect(html).toContain('"datePublished":"2026-11-30"');
+    expect(html).toContain('"dateModified":"2026-11-30"');
+    expect(html).toContain('"name":"Michael Fajardo"');
+    expect(html).toContain('"sameAs":"https://www.linkedin.com/in/michaelfajardo"');
+    expect(html).toContain('"@id":"https://buildwithporter.com/#organization"');
+    expect(html).toContain('"@type":"FAQPage"');
+    expect(html).toContain("How long should a month-end close take?");
+    expect(html).toContain("Can I close the books myself in QuickBooks?");
+    expect(html).toContain(
+      'property="og:image" content="https://buildwithporter.com/blog/month-end-close-checklist-small-business-og.png"',
+    );
+    expect(html).toContain('name="twitter:card" content="summary_large_image"');
+    expect(html).toContain(
+      'name="twitter:image" content="https://buildwithporter.com/blog/month-end-close-checklist-small-business-og.png"',
+    );
+    expect(html).toContain('href="/blog/how-to-catch-up-on-bookkeeping"');
+    expect(html).toContain('href="/blog/consolidated-financials-multiple-llcs"');
+    expect(html).toContain('href="/multi-entity"');
+    expect(html).toContain('href="/blog/finance-checklist-after-acquiring-a-business"');
+    expect(html).toContain('href="/guides/fractional-cfo-vs-controller-vs-bookkeeper"');
+    expect(html).toContain('href="/financial-health-audit"');
+    expect(html).toContain('href="/"');
+    expect(html).toContain("Talk to Porter");
+    expect(html).not.toContain("LinkedIn caption");
+    expect(html).not.toContain("Personal post idea");
+
+    const markdown = await markdownHandler(
+      new Request("https://buildwithporter.com/blog/month-end-close-checklist-small-business", {
+        headers: { Accept: "text/markdown" },
+      }),
+    ).text();
+    expect(markdown).toContain("By Michael Fajardo, November 30, 2026.");
+    expect(markdown).toContain("A bank, an investor or a buyer asks for numbers");
     expect(markdown).toContain("## FAQ");
   });
 });

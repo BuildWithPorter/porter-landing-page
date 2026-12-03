@@ -32,8 +32,12 @@ describe("comparison pages", () => {
       expect(html).not.toContain("Editor's notes");
       expect(html).not.toContain("Target queries");
       for (const link of page.related) expect(html).toContain(`href="${link.href}"`);
-      const script = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
-      expect(JSON.parse(script?.[1] ?? "")).toEqual(faqPageJsonLd(page.faqs, ORGANIZATION_ID));
+      const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1] ?? ""));
+      expect(nodes).toContainEqual(faqPageJsonLd(page.faqs, ORGANIZATION_ID));
+      if (page.article) {
+        expect(html).toContain(`By ${page.byline}`);
+        expect(nodes.find((node) => node["@type"] === "Article")).toMatchObject({ headline: page.h1, author: { name: "Michael Fajardo" } });
+      }
       const response = handler(new Request(`https://buildwithporter.com${page.path}`, { headers: { accept: "text/markdown" } }));
       expect((await response.text()).startsWith(`# ${page.h1}`)).toBe(true);
     });
@@ -52,5 +56,6 @@ describe("comparison pages", () => {
     expect(faq.related.some((link) => link.href === "/compare/quickbooks-live-alternative")).toBe(true);
     expect(read("src/pages/BooksCleanup.tsx")).toContain("/compare/quickbooks-live-alternative");
     expect(read("src/blog/posts/2026-06-24-how-to-switch-bookkeepers.md")).toContain("(/compare/quickbooks-live-alternative)");
+    expect(read("src/blog/posts/2026-06-26-what-does-ai-bookkeeping-actually-mean.md")).toContain("(/guides/ai-bookkeeping-firms)");
   });
 });

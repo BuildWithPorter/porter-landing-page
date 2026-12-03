@@ -86,7 +86,7 @@ const LOCATIONS = [
 
 export function LocationDashboard() {
   return (
-    <Figure alt="A dashboard for Location 1, Location 2, and Location 3. Each location has a weekly bar view and a food cost bar, with a group row beneath them.">
+    <Figure alt="A dashboard for Location 1, Location 2, and Location 3. Each location has a weekly bar view and a prime cost bar, with a group row beneath them.">
       <p className="topic-viz__kicker">Weekly view</p>
       <div className="topic-viz__locations">
         {LOCATIONS.map((location) => (
@@ -97,10 +97,10 @@ export function LocationDashboard() {
                 <span key={index} style={{ height: `${height}%` }} />
               ))}
             </div>
-            <div className="topic-viz__meter" title="Food cost">
+            <div className="topic-viz__meter" title="Prime cost">
               <span style={{ width: `${location.food}%` }} />
             </div>
-            <em>Food cost</em>
+            <em>Prime cost</em>
           </article>
         ))}
       </div>
@@ -241,6 +241,6 @@ export function HeroVisual({ path }: { path: string }) {
 export function SectionVisual({ path, title }: { path: string; title: string }) {
   if (path === "/search-funds" && title === "One group view across every company") return <ConsolidationDiagram />;
   if (path === "/search-funds" && title === "Investor and lender reporting") return <ReportingCard />;
-  if (path === "/restaurants" && title === "What Porter does") return <ReceiptThread />;
+  if (path === "/restaurants" && title === "What Porter does for a restaurant group") return <ReceiptThread />;
   return null;
 }

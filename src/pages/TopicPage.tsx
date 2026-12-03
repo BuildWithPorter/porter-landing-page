@@ -17,7 +17,7 @@ import "./TopicPage.css";
 function illustrated(path: string, title: string) {
   return (
     (path === "/search-funds" && (title === "One group view across every company" || title === "Investor and lender reporting"))
-    || (path === "/restaurants" && title === "What Porter does")
+    || (path === "/restaurants" && title === "What Porter does for a restaurant group")
   );
 }
 
@@ -30,13 +30,23 @@ const NEXT_STEP = {
 export function TopicPageView({ page }: { page: TopicPageContent }) {
   return (
     <WaitlistProvider>
-      <Seo title={page.title} description={page.description} path={page.path} />
+      <Seo title={page.title} description={page.description} path={page.path} jsonLd={page.article ? {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: page.h1,
+        author: { "@type": "Person", name: page.article.author, jobTitle: page.article.jobTitle, worksFor: { "@id": ORGANIZATION_ID } },
+        publisher: { "@id": ORGANIZATION_ID },
+        mainEntityOfPage: `https://buildwithporter.com${page.path}`,
+        datePublished: page.article.datePublished,
+        dateModified: page.article.datePublished,
+      } : undefined} />
       <Nav multiEntity={page.campaign} />
       <main className="site-page topic-page">
         <header className="container site-page__intro topic-page__intro topic-page__hero">
           <SectionGradient shape={SHAPES.climb} intensity={0.08} />
           <div className="topic-page__hero-copy">
             <SectionTitle as="h1" scrub={false} text={page.h1} />
+            {page.byline ? <p className="topic-page__byline">{`By ${page.byline}`}</p> : null}
             <p>{page.lede}</p>
             {page.intro?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
@@ -112,6 +122,7 @@ function TopicBlock({ section }: { section: TopicSection }) {
       <div className="topic-page__prose">
         {section.blocks.map((block, index) => {
           if ("p" in block) return <p key={index}><RichText text={block.p} /></p>;
+          if ("points" in block) return <TopicBlock key={index} section={{ kind: "points", title: "", items: block.points }} />;
           if ("ul" in block) return <ul key={index} className="topic-page__list">{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;
           return <ol key={index} className="topic-page__steps">{block.ol.map((item) => <li key={item}>{item}</li>)}</ol>;
         })}

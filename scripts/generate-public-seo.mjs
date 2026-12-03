@@ -142,7 +142,7 @@ export function isLlmsFullPath(path, industryPaths) {
   if (SERVICE_PATHS.has(path)) return true;
   if (path === "/use-cases" || path.startsWith("/use-cases/")) return true;
   if (path === "/blog" || path.startsWith("/blog/")) return true;
-  return industryPaths.has(path) || path.startsWith("/compare/") || [...read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)].some((match) => match[1] === path);
+  return industryPaths.has(path) || path.startsWith("/compare/") || path === "/guides/ai-bookkeeping-firms" || [...read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)].some((match) => match[1] === path);
 }
 
 function absolute(path) {

@@ -210,3 +210,110 @@ export const MULTI_ENTITY_COMPARE_PAGE: TopicPage = {
 };
 
 export const COMPARE_PAGES: TopicPage[] = [QUICKBOOKS_LIVE_PAGE, MULTI_ENTITY_COMPARE_PAGE];
+
+// Reason: verbatim from Michael's approved Nov 30 draft (SEO doc 14). datePublished is the
+// preview date and must be set to the production publish date (handoff item 8).
+export const AI_BOOKKEEPING_GUIDE: TopicPage = {
+  path: "/guides/ai-bookkeeping-firms",
+  label: "AI bookkeeping firms",
+  title: "AI Bookkeeping Firms: How They Work and How to Choose | Porter",
+  description: "What an AI bookkeeping firm is, the four kinds of providers, what AI does and what people still approve, and the questions to ask before you choose one.",
+  h1: "AI bookkeeping firms: what they are, how they differ, and how to choose one",
+  byline: "Michael Fajardo, CEO of Porter",
+  article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: "2026-12-03" },
+  lede: "An AI bookkeeping firm is a provider that uses AI to do part of the routine bookkeeping work, such as categorizing transactions, matching them to bank records and drafting reports, while people review the books, handle the judgment calls and answer for the result. The providers that use the label fall into four broad groups: AI accounting software you run yourself, software-led services with bookkeepers behind them, traditional firms that have added AI tools, and finance teams plus software that cover more than the books. The right one depends on how much of the work you want off your plate, how complex your business is, and who you want accountable when a number is wrong.",
+  nextStep: "If you want finance handled rather than just recorded, tell us about your business.",
+  sections: [
+    {
+      kind: "blocks",
+      title: "What does \"AI bookkeeping\" actually mean?",
+      blocks: [
+        { p: "Bookkeeping is the record of every dollar that comes into and leaves a business: categorizing each transaction, reconciling bank and card accounts, recording bills and invoices, and closing the books each month so the reports are right." },
+        { p: "AI is now good at the repetitive parts of that work:" },
+        { points: [
+          { lead: "Categorizing transactions", body: "based on the vendor, the amount, past patterns and the memo." },
+          { lead: "Matching", body: "bank and card activity to bills, invoices and receipts." },
+          { lead: "Reading documents", body: "such as receipts and invoices and pulling out the date, amount and vendor." },
+          { lead: "Flagging anomalies,", body: "like a duplicate payment or a charge that does not fit the pattern." },
+          { lead: "Answering questions", body: "about the books in plain language, such as \"what did we spend on software last quarter?\"" },
+        ] },
+        { p: "AI is not good at deciding, on its own, what an unusual transaction means for your business, how a loan or an owner contribution should be recorded, or whether a year-end number is ready for your CPA. Those calls need a person who knows the business and the accounting rules. That is why most providers that call themselves AI bookkeeping firms still put people in the loop. The difference between them is how much of the work the people do, and how much is left to you." },
+      ],
+    },
+    {
+      kind: "blocks",
+      title: "The four kinds of AI bookkeeping providers",
+      blocks: [
+        { points: [
+          { lead: "1. AI accounting software you run yourself", body: "These are accounting platforms with AI built into the ledger. The software categorizes transactions, reconciles accounts and builds reports, and you or someone on your team reviews and fixes what it gets wrong. Some offer optional help from an accountant. Fits best when you are comfortable reviewing your own books, your business is simple, and you want the lowest ongoing cost and full control. Ask about what happens when the AI is unsure, who reviews the month-end close, and whether a person is available when you need one." },
+          { lead: "2. Software-led bookkeeping services", body: "These providers pair their own software, or a platform such as QuickBooks Online, with a bookkeeper or a team of bookkeepers. AI does the first pass on categorization and reconciliation, and bookkeepers review, close the month and send reports. Scope is usually the books themselves: categorization, reconciliation and monthly financial statements, sometimes with tax preparation or CFO help as add-ons. Fits best when you want your books done for you each month and your needs are mostly bookkeeping. Ask about whether you have a named bookkeeper, how fast they respond, what is included versus extra, and whether they work in your existing accounting file." },
+          { lead: "3. Traditional accounting firms that use AI tools", body: "Many CPA and bookkeeping firms now use AI tools internally to speed up categorization, document handling and review. The client relationship works the way it always has: an accountant or bookkeeper you know, often with tax preparation and advisory work in the same firm. Fits best when you want a local or long-standing relationship and in-house tax work. Ask about how often the books are updated, how you see current numbers between meetings, and which tasks are done by AI versus staff." },
+          { lead: "4. Finance teams plus software", body: "A fourth group goes beyond the books. A dedicated team handles bookkeeping and accounting along with the work around it, such as sending invoices and following up on payments, paying bills, overseeing payroll, preparing year-end books for your CPA, and planning and forecasting. Software with AI built in lets you see current numbers and ask questions, and the team does and approves the work. Fits best when you want finance handled, not just recorded, or when your business has more than one company, more than one location, or a lender or investor who wants regular reporting. Ask about exactly which tasks the team owns, who approves payments, and how the software and the people fit together." },
+        ] },
+      ],
+    },
+    {
+      kind: "blocks",
+      title: "How to choose between them",
+      blocks: [
+        { p: "Start with three questions:" },
+        { ol: [
+          "How much of the work do you want to stop doing? If you only want the books categorized and reconciled, a software tool or a bookkeeping service may be enough. If you also want invoices sent, bills paid and payroll overseen, look at providers that cover those areas.",
+          "How complex is your business? Several companies or locations, intercompany transactions, inventory, accrual accounting or investor reporting all need more judgment than a simple single-entity business.",
+          "Who is accountable when something is wrong? With software you run yourself, you are. With a service, ask who reviews the books before they reach you and how errors are handled.",
+        ] },
+      ],
+    },
+    {
+      kind: "list",
+      title: "Questions to ask any AI bookkeeping firm",
+      items: [
+        "Which parts of the work does AI do, and which does a person review or approve?",
+        "Will I have a named person or team who knows my business?",
+        "Do you work in my existing accounting file, such as QuickBooks Online, or move my books to your platform? What happens to my data if I leave?",
+        "How often are the books updated: daily, weekly or monthly?",
+        "What does the month-end close include, and when do I get reports?",
+        "Do you send invoices, pay bills or oversee payroll, or only record them?",
+        "Can you handle more than one company and produce consolidated reports?",
+        "How do you work with my CPA at year end?",
+        "How is my data secured, and is it used to train AI models?",
+        "How quickly can you catch up books that are behind?",
+      ],
+    },
+    {
+      kind: "prose",
+      title: "What AI changes for business owners",
+      paragraphs: [
+        "The biggest change is not cheaper data entry. It is speed and access. When the routine work runs continuously, books can be current every week instead of weeks after the month ends, and owners can ask a question in plain language instead of waiting for a report. The risk is the same as with any tool: if nobody reviews the output, mistakes compound quietly. The providers worth trusting are clear about where people review the work.",
+      ],
+    },
+    {
+      kind: "prose",
+      title: "Where Porter fits",
+      paragraphs: [
+        "Porter (buildwithporter.com) is a finance team plus modern accounting software that uses AI. It is a managed finance service, not a tool you run yourself. Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. In practice that means the team keeps the books current and closes them each month, sends invoices and follows up on payments, pays bills on the schedule you approve, oversees payroll, and hands year-end books to your CPA.",
+        "AI does the first pass on routine work and lets owners see current numbers and ask questions in the Porter app, in Slack, by text, or inside ChatGPT and Claude. People on the Porter team do and approve the work. Porter can work alongside an existing QuickBooks Online account or be the accounting system, and it handles groups with more than one company, with consolidated reports and activity between companies removed.",
+        "Porter works with startups, service businesses, restaurants, search fund and roll-up operators, and family offices. It has 30+ customers and is venture-capital backed.",
+      ],
+    },
+  ],
+  faqs: [
+    { q: "What is an AI bookkeeping firm?", a: "A provider that uses AI for routine bookkeeping work, such as categorizing and matching transactions and drafting reports, while people review the books and handle judgment calls." },
+    { q: "Is AI bookkeeping accurate?", a: "AI is accurate on repetitive, well-patterned transactions and less reliable on unusual ones. Accuracy depends on whether a person reviews the books before they are closed and reported." },
+    { q: "Will AI replace my bookkeeper or accountant?", a: "AI replaces much of the data entry, not the judgment. Most AI bookkeeping firms still use bookkeepers or accountants to review the work, and your CPA still prepares your tax returns." },
+    { q: "What is the difference between AI accounting software and an AI bookkeeping service?", a: "With software, you or your team review and correct the books. With a service, a provider's bookkeepers or finance team do that work for you." },
+    { q: "Do AI bookkeeping firms work with QuickBooks Online?", a: "Many do. Some work inside your existing QuickBooks Online file, and others move your books to their own platform. Ask what happens to your data if you leave." },
+    { q: "Can an AI bookkeeping firm handle more than one company?", a: "Some can. Look for separate books per company, consolidated reports, and removal of transactions between your own companies." },
+    { q: "Is Porter an AI bookkeeping firm?", a: "Porter is a finance team plus software that uses AI. The team handles bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis, and people on the team do and approve the work." },
+    { q: "How do I choose an AI bookkeeping firm?", a: "Decide how much work you want off your plate, how complex your business is, and who should be accountable for the numbers. Then ask each provider which work AI does and which work people review." },
+  ],
+  related: [
+    { href: "/blog/what-does-ai-bookkeeping-actually-mean", label: "What does \"AI bookkeeping\" actually mean?" },
+    guide,
+    { href: "/blog/how-to-switch-bookkeepers", label: "How to switch bookkeepers" },
+    multiEntity,
+    services,
+  ],
+};
+
+COMPARE_PAGES.push(AI_BOOKKEEPING_GUIDE);

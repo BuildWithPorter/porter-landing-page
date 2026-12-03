@@ -35,7 +35,7 @@ function UseCaseDetail({ slug }: { slug?: string }) {
   const previous = USE_CASES[(index - 1 + USE_CASES.length) % USE_CASES.length];
   const next = USE_CASES[(index + 1) % USE_CASES.length];
   return <><Seo title={`${item.title} | Porter`} description={`${item.during} ${item.result}`} path={`/use-cases/${item.slug}`} image={`https://buildwithporter.com/use-cases/${item.slug}/${item.slug}-poster.jpg`} jsonLd={[
-      { "@context": "https://schema.org", "@type": "VideoObject", name: item.title, description: `Illustrative demonstration. ${item.during} ${item.result}`, thumbnailUrl: `https://buildwithporter.com/use-cases/${item.slug}/${item.slug}-poster.jpg`, contentUrl: `https://buildwithporter.com/use-cases/${item.slug}/${item.slug}.mp4`, uploadDate: "2026-09-30T00:00:00-04:00", duration: "PT12S" },
+      { "@context": "https://schema.org", "@type": "VideoObject", name: item.title, description: `Illustrative demonstration. ${item.during} ${item.result}`, thumbnailUrl: `https://buildwithporter.com/use-cases/${item.slug}/${item.slug}-poster.jpg`, contentUrl: `https://buildwithporter.com/use-cases/${item.slug}/${item.slug}.mp4`, uploadDate: item.published ? `${item.published}T00:00:00-05:00` : "2026-09-30T00:00:00-04:00", duration: "PT12S" },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Porter", item: "https://buildwithporter.com/" }, { "@type": "ListItem", position: 2, name: "Our software", item: "https://buildwithporter.com/use-cases" }, { "@type": "ListItem", position: 3, name: item.title, item: `https://buildwithporter.com/use-cases/${item.slug}` }] },
     ]} />
     <Nav /><main className="use-detail"><div className="container">
@@ -44,6 +44,7 @@ function UseCaseDetail({ slug }: { slug?: string }) {
       <div className="use-detail__body"><UseCaseFilm item={item} priority /><div className="use-detail__story">
         {[["Without Porter",item.before],["With Porter",item.during],["The result",item.result]].map(([label,body]) => <div key={label}><MicroLabel>{label}</MicroLabel><p>{body}</p></div>)}
         {item.id === 17 && <Link className="use-detail__slack" to="/slack">Explore Porter for Slack ↗</Link>}
+        {item.release && <Link className="use-detail__slack" to={`/whats-new/${item.release}`}>Read the release note ↗</Link>}
         <Pill onClick={() => { trackMarketingEvent("use_case_cta_click", { slug: item.slug }); open(); }}>Talk to Porter <span aria-hidden="true">↗</span></Pill>
       </div></div>
       <nav className="use-detail__neighbors" aria-label="Neighboring use cases"><Link to={`/use-cases/${previous.slug}`}><MicroLabel>← Previous</MicroLabel><span>{previous.title}</span></Link><Link to={`/use-cases/${next.slug}`}><MicroLabel>Next →</MicroLabel><span>{next.title}</span></Link></nav>

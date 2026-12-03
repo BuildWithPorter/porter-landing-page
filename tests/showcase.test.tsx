@@ -34,8 +34,8 @@ afterEach(() => { cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals(); vi.cle
 const read=(path:string)=>readFileSync(resolve(process.cwd(),path),"utf8");
 
 describe("showcase discovery", () => {
-  it("includes all 20 unique stories in the sitemap and in machine-readable navigation", () => {
-    expect(new Set(USE_CASES.map(x=>x.slug)).size).toBe(20);
+  it("includes all 21 unique stories in the sitemap and in machine-readable navigation", () => {
+    expect(new Set(USE_CASES.map(x=>x.slug)).size).toBe(21);
     for(const item of USE_CASES) {
       expect(read("public/sitemap.xml")).toContain(`<loc>https://buildwithporter.com/use-cases/${item.slug}</loc>`);
       expect(read("public/llms-full.txt")).toContain(`/use-cases/${item.slug}`);
@@ -44,7 +44,7 @@ describe("showcase discovery", () => {
   });
   it("filters the actual linked cards and records the category", () => {
     render(<MemoryRouter><UseCaseGallery /></MemoryRouter>);
-    expect(screen.getAllByRole("heading",{level:2})).toHaveLength(20);
+    expect(screen.getAllByRole("heading",{level:2})).toHaveLength(21);
     fireEvent.click(screen.getByRole("button",{name:"Get paid"}));
     expect(screen.getAllByRole("heading",{level:2})).toHaveLength(2);
     expect(screen.getByRole("link",{name:/^The invoice nobody sent$/}).getAttribute("href")).toBe("/use-cases/invoice-nobody-billed");
@@ -58,12 +58,12 @@ describe("showcase discovery", () => {
     const links = Array.from(container.querySelectorAll(".use-card__title a"), el => el.getAttribute("href"));
     expect(links.slice(0,3)).toEqual(["/use-cases/invoice-nobody-billed", "/use-cases/ask-your-books", "/use-cases/text-your-books"]);
   });
-  it("restarts numbering at 01 for each filtered collection and restores 01–20 for All", () => {
+  it("restarts numbering at 01 for each filtered collection and restores 01–21 for All", () => {
     const {container} = render(<MemoryRouter><UseCaseGallery /></MemoryRouter>);
     for (const category of [...CATEGORIES, "All"]) {
       fireEvent.click(screen.getByRole("button", {name: category, exact: true}));
       const labels = Array.from(container.querySelectorAll(".use-card__copy .micro-label"), el => el.textContent!.split(" / ")[0]);
-      const count = category === "All" ? 20 : USE_CASES.filter(item => item.category === category).length;
+      const count = category === "All" ? 21 : USE_CASES.filter(item => item.category === category).length;
       expect(labels).toEqual(Array.from({length:count}, (_, i) => String(i+1).padStart(2,"0")));
     }
   });
@@ -138,7 +138,7 @@ describe("graphic-led service and software presentation", () => {
   it("starts the software collection with its films and filters, without repeating the homepage showcase", () => {
     const {container} = render(<MemoryRouter><UseCasesPage /></MemoryRouter>);
     expect(screen.getByRole("heading", {level:1,name:"See Porter work."})).toBeTruthy();
-    expect(container.querySelectorAll(".use-card")).toHaveLength(20);
+    expect(container.querySelectorAll(".use-card")).toHaveLength(21);
     expect(container.querySelector(".pis")).toBeNull();
   });
 });

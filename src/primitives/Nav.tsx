@@ -10,6 +10,7 @@ const HOME_LINKS = [
   { href: "/#what", label: "What Porter does", page: "/services" },
   { href: "/#software", label: "Our software", page: "/use-cases" },
   { href: "/#why", label: "Why Porter", page: "/why-porter" },
+  { href: "/whats-new", label: "What's New", page: "/whats-new" },
   { href: "/blog", label: "Blog", page: "/blog" },
 ];
 

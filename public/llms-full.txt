@@ -51,6 +51,7 @@ Explore Porter's modern accounting software through 20 product demonstrations. A
 - [Know what you really made](https://buildwithporter.com/use-cases/deposits-arent-income): Revenue you actually earned.
 - [Investor updates, ready when you are](https://buildwithporter.com/use-cases/investor-updates): Same numbers as your books.
 - [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once): Group numbers you can trust.
+- [Ask Porter where anything is](https://buildwithporter.com/use-cases/just-ask-porter): Right where you need to be. No ticket.
 
 Source: https://buildwithporter.com/use-cases
 
@@ -393,6 +394,23 @@ Group numbers you can trust.
 [Explore all use cases](https://buildwithporter.com/use-cases)
 
 Source: https://buildwithporter.com/use-cases/counted-once
+
+---
+
+# Ask Porter where anything is
+
+## Without Porter
+Can't find a report or a setting? You open a ticket and wait.
+
+## With Porter
+Ask Porter where it is. It takes you there, one step at a time.
+
+## The result
+Right where you need to be. No ticket.
+
+[Explore all use cases](https://buildwithporter.com/use-cases)
+
+Source: https://buildwithporter.com/use-cases/just-ask-porter
 
 ---
 
@@ -1165,6 +1183,42 @@ Yes. Client deposits counted as income and card charges that never made it into 
 Yes. We take cash in the bank, subtract client money, upcoming card payments and a cushion for overhead, and give you a clear number with the math shown.
 
 Source: https://buildwithporter.com/design
+
+---
+
+# What's New in Porter
+
+> New in Porter: product releases, what each one does, and how it helps you run your finances.
+
+- [Ask Porter where anything is. It takes you there.](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way) (2026-12-03): Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
+
+Source: https://buildwithporter.com/whats-new
+
+---
+
+# Ask Porter where anything is. It takes you there.
+
+Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
+
+## What it does
+With most software, the moment you get stuck, you leave. You search a help center, email support and wait for a reply.
+In Porter, you ask. Type where you want to go or what you want to do, in your own words, and Porter moves to the right screen for you. It opens the page, sets things like the date range, and shows each step as it goes. Your conversation stays open beside you the whole time.
+
+## What it helps you do
+- Find any report or setting without leaving Porter.
+- Skip the help articles, the support tickets and the waiting.
+- Learn your way around as you work, so next time you know the way yourself.
+
+## Try it
+Open the chat panel in Porter and ask, for example:
+- "Show me my profit and loss for Q2 2026." Porter opens Reports, then Profit and Loss, and sets the dates to April through June.
+- "Where do I connect a new bank account?" Porter goes to Settings, then Connections, to the page where your bank accounts are linked.
+
+[Watch the video](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way/ask-porter-shows-you-the-way.mp4)
+
+[See everything new in Porter](https://buildwithporter.com/whats-new)
+
+Source: https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way
 
 ---
 

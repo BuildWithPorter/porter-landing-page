@@ -1,6 +1,6 @@
 export const CATEGORIES = ["All", "Get paid", "Cash", "Answers", "Month end", "More than one company", "Planning"] as const;
 export type Category = typeof CATEGORIES[number];
-export type UseCase = { id: number; slug: string; title: string; category: Category; before: string; during: string; result: string; alt: string };
+export type UseCase = { id: number; slug: string; title: string; category: Category; before: string; during: string; result: string; alt: string; published?: string; release?: string };
 export const USE_CASES: UseCase[] = [
   {
     "id": 1,
@@ -201,6 +201,18 @@ export const USE_CASES: UseCase[] = [
     "during": "Porter finds them and takes them out of the group total.",
     "result": "Group numbers you can trust.",
     "alt": "Nothing counted twice. Porter finds them and takes them out of the group total. Group numbers you can trust."
+  },
+  {
+    "id": 21,
+    "slug": "just-ask-porter",
+    "title": "Ask Porter where anything is",
+    "category": "Answers",
+    "before": "Can't find a report or a setting? You open a ticket and wait.",
+    "during": "Ask Porter where it is. It takes you there, one step at a time.",
+    "result": "Right where you need to be. No ticket.",
+    "alt": "Ask Porter where anything is. Ask Porter where it is. It takes you there, one step at a time. Right where you need to be. No ticket.",
+    "published": "2026-12-03",
+    "release": "ask-porter-shows-you-the-way"
   }
 ];
 export const FEATURED_IDS = [3, 2, 1, 4, 5, 6];

@@ -1,6 +1,6 @@
 # Website films
 
-Twenty silent 1440 × 1080, 12-second, 24 fps films, adapted from the September 30 Product Showcase campaign's deterministic HTML animations. The three campaign palettes, demo data, typography, contour field and product narratives are retained. A landscape layout replaces the social aspect ratios. Website exports remove music, brand end cards and the logo, retain readable labels/captions, and return to the same canvas between cycles.
+Twenty-one silent 1440 × 1080, 12-second, 24 fps films, adapted from the September 30 Product Showcase campaign's deterministic HTML animations. The three campaign palettes, demo data, typography, contour field and product narratives are retained. A landscape layout replaces the social aspect ratios. Website exports remove music, brand end cards and the logo, retain readable labels/captions, and return to the same canvas between cycles.
 
 The film sources are illustrative product demonstrations using the campaign's fictional data. They are not customer recordings. The site supplies the full problem/action/result narrative as HTML and exposes an explicit play/pause control. Reduced motion initially shows only a poster. Video files are requested only when visible and playing.
 

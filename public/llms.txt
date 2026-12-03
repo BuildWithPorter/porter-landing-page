@@ -16,6 +16,7 @@ Porter is a managed service plus software. People on the Porter team do and appr
 - [What we solve](https://buildwithporter.com/what-we-solve)
 - [Why Porter](https://buildwithporter.com/why-porter): how Porter grows from books to a full finance function, with common questions
 - [Product demonstrations](https://buildwithporter.com/use-cases)
+- [What's New](https://buildwithporter.com/whats-new): Porter product releases and what each one helps you do
 - [Security](https://buildwithporter.com/security)
 - [Blog](https://buildwithporter.com/blog)
 

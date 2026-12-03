@@ -38,6 +38,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
           <div className="topic-page__hero-copy">
             <SectionTitle as="h1" scrub={false} text={page.h1} />
             <p>{page.lede}</p>
+            {page.intro?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
           <div className="topic-page__hero-visual"><HeroVisual path={page.path} /></div>
         </header>
@@ -63,7 +64,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
           </ul>
         </nav>
         <div className="closing">
-          <FinalCTA eyebrow={NEXT_STEP.eyebrow} title={NEXT_STEP.title} body={NEXT_STEP.body} />
+          <FinalCTA eyebrow={NEXT_STEP.eyebrow} title={page.nextStep ?? NEXT_STEP.title} body={NEXT_STEP.body} />
           <Footer homeOrigin={page.campaign ? "https://buildwithporter.com" : ""} />
         </div>
       </main>
@@ -103,6 +104,17 @@ function TopicBlock({ section }: { section: TopicSection }) {
             <p>{item.body}</p>
           </article>
         ))}
+      </div>
+    );
+  }
+  if (section.kind === "blocks") {
+    return (
+      <div className="topic-page__prose">
+        {section.blocks.map((block, index) => {
+          if ("p" in block) return <p key={index}><RichText text={block.p} /></p>;
+          if ("ul" in block) return <ul key={index} className="topic-page__list">{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;
+          return <ol key={index} className="topic-page__steps">{block.ol.map((item) => <li key={item}>{item}</li>)}</ol>;
+        })}
       </div>
     );
   }

@@ -133,6 +133,8 @@ Porter is the finance team for startups and small businesses that would rather s
 
 If you are vetting your next bookkeeper, we are happy to be one of the firms you put through the six questions above. [Start here](/).
 
+Leaving QuickBooks Live? See [the QuickBooks Live alternative](/compare/quickbooks-live-alternative).
+
 ---
 
 **Sources cited:**

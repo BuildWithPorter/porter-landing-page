@@ -157,6 +157,7 @@ export function BooksCleanupPage() {
               <p>{item.a}</p>
             </article>
           ))}
+          <p><a href="https://buildwithporter.com/compare/quickbooks-live-alternative">QuickBooks Live alternative</a></p>
         </div>
       </section>
       <footer className="sale-ready-footer"><div className="sale-ready-container"><h2>Get your books caught up before year-end.</h2><a className="sale-ready-button" href="#checklist">Get the free checklist</a></div>

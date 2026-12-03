@@ -9,7 +9,10 @@ export type TopicSection = { id?: string } & (
   | { kind: "points"; title: string; items: { lead: string; body: string }[] }
   | { kind: "steps"; title: string; items: string[] }
   | { kind: "table"; title: string; columns: string[]; rows: string[][] }
+  // Reason: comparison pages mix paragraphs and lists under one heading.
+  | { kind: "blocks"; title: string; blocks: TopicBlock[] }
 );
+export type TopicBlock = { p: string } | { ul: string[] } | { ol: string[] };
 
 export type TopicPage = {
   path: string;
@@ -18,6 +21,8 @@ export type TopicPage = {
   description: string;
   h1: string;
   lede: string;
+  intro?: string[];
+  nextStep?: string;
   campaign?: boolean;
   sections: TopicSection[];
   faqs: TopicFaq[];
@@ -41,6 +46,7 @@ const whyPorter = { href: "/why-porter", label: "Why Porter" };
 const textBooks = { href: "/use-cases/text-your-books", label: "Do your books by text" };
 const chatgpt = { href: "/use-cases/works-where-you-work", label: "Porter, inside ChatGPT and Claude" };
 const invoices = { href: "/use-cases/invoice-nobody-billed", label: "The invoice nobody sent" };
+const quickbooksLive = { href: "/compare/quickbooks-live-alternative", label: "QuickBooks Live alternative" };
 const switchBookkeepers = { href: "/blog/how-to-switch-bookkeepers", label: "How to switch bookkeepers" };
 
 export const MULTI_ENTITY_PAGE: TopicPage = {
@@ -137,6 +143,7 @@ export const MULTI_ENTITY_PAGE: TopicPage = {
     },
   ],
   related: [
+    { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting compared" },
     searchFunds,
     familyOffices,
     everyCompany,
@@ -624,7 +631,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         more: switchBookkeepers,
       },
     ],
-    related: [services, multiEntity, booksCleanup, saleReady, searchFunds, familyOffices, restaurants, security, slack],
+    related: [services, multiEntity, booksCleanup, saleReady, searchFunds, familyOffices, restaurants, quickbooksLive, security, slack],
   },
   {
     path: "/connect",
@@ -783,6 +790,7 @@ function absoluteLinks(text: string) {
 
 export function topicMarkdownBody(page: TopicPage): string[] {
   const lines: string[] = [page.lede, ""];
+  for (const paragraph of page.intro ?? []) lines.push(paragraph, "");
   for (const section of page.sections) {
     lines.push(`## ${section.title}`, "");
     if (section.kind === "prose") {
@@ -796,6 +804,12 @@ export function topicMarkdownBody(page: TopicPage): string[] {
     } else if (section.kind === "steps") {
       section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
       lines.push("");
+    } else if (section.kind === "blocks") {
+      for (const block of section.blocks) {
+        if ("p" in block) lines.push(absoluteLinks(block.p), "");
+        else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${item}`), "");
+        else lines.push(...block.ol.map((item, index) => `${index + 1}. ${item}`), "");
+      }
     } else {
       lines.push(`| ${section.columns.join(" | ")} |`);
       lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
@@ -810,6 +824,6 @@ export function topicMarkdownBody(page: TopicPage): string[] {
   }
   lines.push("## Related", "");
   for (const item of page.related) lines.push(`- [${item.label}](${ORIGIN}${item.href})`);
-  lines.push("", "Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.");
+  lines.push("", `${page.nextStep ?? "Tell us about your business and what you want handled."} The Porter team will recommend a plan and a scope.`);
   return lines;
 }

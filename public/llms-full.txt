@@ -458,6 +458,7 @@ Both. Porter is a finance team that does the work plus software you use to see t
 
 ## Related
 
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
 - [Search funds and roll-ups](https://buildwithporter.com/search-funds)
 - [Family offices](https://buildwithporter.com/family-offices)
 - [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
@@ -919,6 +920,7 @@ Export your general ledger and prior statements, confirm you keep access to your
 - [Search funds and roll-ups](https://buildwithporter.com/search-funds)
 - [Family offices](https://buildwithporter.com/family-offices)
 - [Restaurants](https://buildwithporter.com/restaurants)
+- [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative)
 - [Security](https://buildwithporter.com/security)
 - [Porter for Slack](https://buildwithporter.com/slack)
 
@@ -1036,6 +1038,244 @@ No. Porter at buildwithporter.com is accounting software plus a finance team for
 Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
 
 Source: https://buildwithporter.com/connect
+
+---
+
+# A QuickBooks Live alternative: comparing Intuit Expert Full Service Bookkeeping and a managed finance team
+
+QuickBooks Live is Intuit's bookkeeping service for QuickBooks Online. Intuit now also markets it as Intuit Expert Full Service Bookkeeping. A dedicated QuickBooks-certified bookkeeper categorizes transactions, reconciles accounts, and sends reports such as a profit and loss statement and a balance sheet. The service does not include sending invoices, paying bills, managing accounts receivable or payable, managing payroll, or preparing or filing tax returns. Porter is a finance team plus accounting software that can work alongside QuickBooks Online, or replace it, and covers bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis.
+
+## What is QuickBooks Live, and what is it called now?
+
+QuickBooks Live is still the name Intuit uses in its help articles for this bookkeeping service. On marketing and billing pages, Intuit also uses Intuit Experts and Intuit Expert Full Service Bookkeeping for the same full-service bookkeeping offer.
+
+Intuit Expert Full Service Bookkeeping is an add-on for businesses that already use QuickBooks Online and have filed taxes in the last calendar year. Intuit says you cannot sign up during a QuickBooks Online trial. Intuit also says you might not qualify if your business is extremely complex, deals in foreign or cryptocurrency, has heavily mingled business and personal expenses, or is legal at the state level but not necessarily the federal level. If you have historical records, Intuit reviews your books at the first appointment to confirm eligibility.
+
+The service has two phases: cleanup and monthly bookkeeping. During cleanup, the bookkeeper helps set up the chart of accounts, connect banks, and upload documents, then categorizes transactions and reconciles accounts. Intuit says cleanup takes about 30 days from the time the bookkeeper has everything needed. After cleanup, you are matched with a bookkeeper who handles the month-to-month work. Each month, that bookkeeper categorizes transactions and reconciles accounts, and can close the books, prepare a trial balance, and provide PDF copies of the profit and loss statement and balance sheet.
+
+Bookkeepers are described as QuickBooks Online ProAdvisor certified, with additional credentials that vary by person. Intuit says they are available Monday through Friday, 6:00 AM to 6:00 PM Pacific Time, with hours that vary by bookkeeper.
+
+## What does Intuit Expert Full Service Bookkeeping include, and what does it leave to you?
+
+According to Intuit, the full-service bookkeeping offer includes:
+
+- Cleanup of existing books, then ongoing monthly categorization and reconciliation
+- A dedicated bookkeeper, personalized setup, and detailed business reports, including profit and loss and balance sheet
+- The benefits of Intuit Expert Assisted, including tax resource support, product support, and business and financial coaching on books, taxes, and cash flow
+- Insights to support financial decisions
+
+Intuit says the service does not include:
+
+- Sending invoices or paying bills
+- Managing inventory, accounts receivable, or accounts payable
+- Financial advisory services, or tax advice specific to your business
+- Preparing or filing income or sales tax returns, or creating and sending 1099s
+- Managing payroll (Intuit notes that QuickBooks Online offers payroll as a separate product)
+- Training on how to use QuickBooks Online
+
+You still manage invoices, bills, inventory, accounts receivable, and accounts payable. Each month, you provide bank and transaction information and any established accounting policies. Intuit's bookkeepers can share general tax resources, but they cannot prepare or file taxes for you.
+
+## What does a managed finance team like Porter cover?
+
+Porter is a finance team plus accounting software. The team handles the work across six connected areas:
+
+- Bookkeeping and accounting, with current books, a monthly close, and financial reports you can use
+- Accounts receivable: invoices sent, follow-up on money you are owed, and payments matched to invoices
+- Accounts payable
+- Payroll, including bonuses and commissions, and the ability to pay teams overseas
+- Taxes: Porter prepares year-end books and hands them to your CPA, who prepares and files the returns. Porter does not replace your accountant or CPA.
+- Financial planning and analysis
+
+You can ask questions about your books in the Porter app, in Slack, by text, or in ChatGPT or Claude. If you run more than one QuickBooks Online company, each company keeps its own books, and Porter rolls them into consolidated profit and loss and balance sheet reports. Matching activity between your companies is removed from the group report. Amounts that do not match stay visible for review.
+
+## Who is each a fit for?
+
+Intuit Expert Full Service Bookkeeping is a fit if you want to stay inside QuickBooks Online, you have already filed taxes in the last calendar year, and you want a dedicated bookkeeper to categorize transactions, reconcile accounts, and send monthly reports. It is also a fit if you are prepared to keep invoice sending, bill payment, collections, payables, and payroll on your own plate, or to buy those as separate products.
+
+Porter is a fit if you want a finance team that can take on more than the monthly books: receivables, payables, payroll, taxes, and planning, starting with the services you need and adding more as you grow. It is also a fit if you run more than one company, if your books are behind and you want them caught up in less than two weeks from the day Porter has access, or if you want to ask questions in the Porter app, Slack, text, ChatGPT, or Claude. You can stay on QuickBooks Online or move your books into Porter.
+
+Neither is a universal fit. If you only need monthly categorization and reconciliation in QuickBooks Online, Intuit's full-service bookkeeping may be enough. If you need a broader finance team, or group reporting across several companies, a managed finance team is the closer match.
+
+## Do I have to leave QuickBooks Online?
+
+No. Intuit Expert Full Service Bookkeeping is an add-on to QuickBooks Online, and the books live in your QuickBooks Online account. If you cancel the expert service, you can keep your QuickBooks Online subscription and your file.
+
+With Porter, you can connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter and use Porter as your accounting system. The Porter team will help you choose the starting point.
+
+## How does switching from QuickBooks Live to Porter work?
+
+1. Export or download your current financial statements, general ledger, and recent reconciliations from QuickBooks Online, and confirm you will keep access to the file.
+2. Tell Porter about your business, your current provider, and the software you use.
+3. The Porter team recommends a plan and a scope, then connects your systems.
+4. Porter catches up any months that are behind. Cleanup takes less than two weeks from the day Porter has access to your books and documents, whether you are two months behind or several years.
+5. From then on, the Porter team closes the books every month. You see current numbers and can ask questions in the Porter app, Slack, text, ChatGPT, or Claude.
+
+If you are currently in Intuit's cleanup phase, wait until you know which months are complete before the next provider takes over, so there is a clear handoff date.
+
+## Common questions
+
+### What is QuickBooks Live called now?
+
+Intuit still uses QuickBooks Live in its help articles. The same full-service bookkeeping offer is also sold as Intuit Expert Full Service Bookkeeping, under the Intuit Experts family of services.
+
+### What does Intuit Expert Full Service Bookkeeping include?
+
+A dedicated bookkeeper cleans up your QuickBooks Online books, then categorizes transactions and reconciles accounts each month. The bookkeeper can close the books, prepare a trial balance, and provide profit and loss and balance sheet reports. Tax resource support and coaching benefits from Intuit Expert Assisted are included. Cleanup takes about 30 days from the time the bookkeeper has what they need.
+
+### What does Intuit Expert Full Service Bookkeeping not include?
+
+It does not include sending invoices, paying bills, managing inventory, accounts receivable, or accounts payable, managing payroll, financial advisory services, tax advice specific to your business, or preparing or filing tax returns or 1099s.
+
+### How is Porter different from QuickBooks Live?
+
+QuickBooks Live, or Intuit Expert Full Service Bookkeeping, is a bookkeeping add-on for QuickBooks Online. Porter is a finance team plus accounting software. In addition to bookkeeping and a monthly close, Porter can handle accounts receivable, accounts payable, payroll, taxes, and financial planning, and can consolidate more than one company.
+
+### Does Porter work with QuickBooks Online?
+
+Yes. Connect your QuickBooks Online account and Porter works alongside it, or move your books into Porter and use Porter as your accounting system.
+
+### How long does it take Porter to take over the books?
+
+Porter's cleanup work takes less than two weeks from the day it has access to your books and documents, whether you are two months behind or several years. After that, the team closes the books every month.
+
+### Can Porter consolidate multiple QuickBooks Online companies?
+
+Yes. Each company keeps its own books, and Porter rolls them into group profit and loss and balance sheet reports. Matching activity between your companies is removed. Unmatched amounts stay visible for review.
+
+### Will I lose my QuickBooks history if I switch?
+
+No. If you keep QuickBooks Online, your history stays in your file and Porter works alongside it. If you move your books into Porter, Porter brings over your past records and fills in any missing months before the monthly close starts.
+
+## Related
+
+- [What Porter does](https://buildwithporter.com/services)
+- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Books cleanup](https://buildwithporter.com/books-cleanup)
+- [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
+- [Common questions](https://buildwithporter.com/faq)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/compare/quickbooks-live-alternative
+
+---
+
+# Multi-entity accounting compared: Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot
+
+Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.
+
+This page compares those providers on scope, consolidation, QuickBooks Online support, financial planning and CFO coverage, accounts receivable and payable, payroll, tax, and best fit. It uses only what each provider states on its own public site. It does not include prices.
+
+## What is multi-entity accounting?
+
+Multi-entity accounting means each legal company keeps its own books, and the group also gets consolidated reports. Intercompany activity, such as management fees, loans, or sales between your companies, has to be recorded on both sides and then removed from the group total. Without that step, a group number can look like a simple sum and can count internal activity as outside growth.
+
+This work matters for owners and operators running several companies, LLCs, or locations, and for holdcos, search fund and roll-up operators, and family offices. It also matters when lenders, partners, or buyers want one view of the group.
+
+## How do these providers compare?
+
+| Criteria | Porter | Saturn BPO | LedgerBPO | indinero | AccountingDepartment.com | Pilot |
+| --- | --- | --- | --- | --- | --- | --- |
+| Scope | A finance team plus accounting software covering bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. | Outsourced controllership and accounting: books and reconciliations, a controller-run month-end close, financial statements, internal controls, and AP, AR, and payroll oversight. | Outsourced accounting with a named accountant, a backup, and a team lead, covering bookkeeping, invoicing and accounts receivable, accounts payable, the month-end close, and reporting, inside the client's software. | Accounting, tax, payroll, and controller and CFO advisory on one team. | Bookkeeping, accounting, controller services, and fractional CFO advisory from a dedicated team. | Bookkeeping, tax, and advisory for startups and small businesses. Operations (bills, invoicing, and payroll) and CFO services are available in addition to bookkeeping. |
+| Multi-entity consolidation | Each company keeps its own books. Porter produces consolidated profit and loss and balance sheet reports. Matching intercompany activity is removed. Unmatched amounts stay visible for review. | Synchronized close across entities, intercompany matched and eliminated, consolidated profit and loss and balance sheet, per-entity statements, and capital accounts per member. Public pages describe a fit for operators with 3 to 25 entities. | Separate ledgers for each entity, intercompany balances reconciled to zero, elimination entries, entity-level profit and loss and balance sheet, plus a consolidated trial balance and group statements each month. | Every entity uses the same chart of accounts, accounting basis, and monthly close, then rolls into a group view. Formal consolidated statements with intercompany eliminations are scoped at the start if needed. The default group view is described as the sum of the entities. | Entity-level books rolled into consolidated financial statements. Intercompany activity is recorded, reconciled, and eliminated as part of every monthly close. | Consolidation, including elimination of intercompany balances and transactions, is available when related entities are disclosed and consolidated statements are purchased. Pilot also offers consolidated reporting for US entities with foreign subsidiaries. Pilot does not support foreign entities as the client. |
+| QuickBooks Online support | Connect QuickBooks Online and have Porter work alongside it, or move the books into Porter and use Porter as the accounting system. | Works in QuickBooks Online, Xero, or NetSuite, and can consolidate across different systems. No forced migration. | Works in the client's QuickBooks Online, Xero, Sage Intacct, NetSuite, Zoho Books, and other systems. The client keeps the software. | Works primarily with QuickBooks Online and NetSuite. Described as a companion to an existing QuickBooks Online account. The client keeps the file. | Works in QuickBooks, including QuickBooks Online and Desktop, Sage Intacct, and NetSuite, including structures that span more than one system. | All Pilot bookkeeping is done in QuickBooks Online. Pilot can migrate books from Xero to QuickBooks Online. |
+| FP&A and CFO coverage | Financial planning and analysis is one of six service areas. Porter is a finance team plus software, and many operators use it in place of hiring a finance department. | Controller-reviewed statements, KPI commentary, and a weekly cash and AR pulse are included. Fractional CFO advisory is available when the client is ready, and is not included by default. | Controller services, budgeting, cash flow forecasting, KPI dashboards, and investor reporting are offered. A named fractional CFO service is not stated publicly. | Controller and CFO advisory are core offerings, including monthly advisor reviews, forecasting, and planning. | Controller services and fractional CFO leadership are offered, including budgets, forecasts, cash planning, and board and investor reporting, typically in higher service tiers. | Separate CFO services cover forecasts, pricing, headcount planning, board preparation, and fundraise or acquisition support. |
+| AR / AP | Porter sends invoices, follows up on money you are owed, and matches payments to invoices. Accounts payable is one of the six service areas. | Full accounts payable, including bill intake, approvals, and vendor payments, and full accounts receivable, including invoicing, dunning, and collections. | Invoicing, reminders, collections, and cash application, plus accounts payable bill capture and approvals. The client approves and releases every payment. LedgerBPO states it never moves money. | AR and AP processing and reporting are listed as part of the outsourced accounting service. Bill pay is offered with Bill.com. | Accounts payable and accounts receivable are part of core bookkeeping. | Accounts payable and receivable are not included in bookkeeping by default. They can be added through Pilot Operations, which handles bills, invoicing, reminders, and payment matching. The client retains approval and payment release. |
+| Payroll | Porter oversees payroll, including bonuses and commissions, and can pay teams overseas. | Payroll oversight through the client's provider (Gusto, Rippling, or ADP). Saturn also lists payroll administration as included. | Payroll journals and statutory workpapers, including payroll split across entities when staff are shared. The client or their agent files. | Payroll services and payroll support, including payments and tax filings, are offered. | Payroll journal entries are part of core bookkeeping. Public pages list integrations with payroll providers. Running payroll as a payroll bureau is not stated publicly. | Payroll can be added through Pilot Operations. A payroll specialist runs payroll from approved inputs and manages the pay calendar. This is not included in bookkeeping by default. |
+| Tax | Porter prepares year-end books and hands them to your CPA, who prepares and files the returns. Porter does not replace your accountant or CPA. | Federal and state income tax returns are handled through a tax partner, or Saturn can feed books to the client's existing tax advisor. Sales tax is reconciled per entity; filing stays with the CPA or sales-tax professional. | Year-end packages are prepared for the client's CPA. LedgerBPO does not sign returns. | Business tax services include planning and filing. | Does not prepare tax returns or provide tax advice. Coordinates with the client's CPA and provides supporting schedules. Sales and use tax and 1099 support are listed. | Pilot Tax is a separate service and includes federal, state, and city income tax preparation and 1099-NEC e-filing. Bookkeeping includes a handoff to a tax firm of the client's choice. Pilot does not currently offer sales tax services and does not file personal income taxes. |
+| Best fit | Founders and operators who want their finances handled, including startups, service businesses, restaurants, studios, search fund and roll-up operators, family offices, and groups with more than one company. | Growing operators, especially multi-LLC groups. Public pages describe a fit for operators with 3 to 25 entities, and for verticals such as ecommerce, agencies, SaaS, and insurance. The stated specialty is US and Canadian small businesses. | Business owners, accounting firms that need white-label capacity, and healthcare or transportation operators, in the US, UK, Canada, and Australia. Multi-entity pages describe groups of about three to fifteen entities without an in-house controller. | Companies from early stage through complex multi-entity operations, including owner-operated location groups and investor-backed portfolios. | Businesses from under $1 million to $100 million or more in revenue, including funded startups, professional services, government contractors, manufacturers, and technology companies, especially multi-entity and multi-state groups that want controller and CFO oversight. | Startups and small businesses, with a stated specialty in high-growth technology startups, ecommerce, professional services, and nonprofits. US entities only. Foreign entities are not supported. |
+
+## How does each provider handle consolidation?
+
+The similarities are real: each of these providers can keep entity-level books and produce some kind of group view. The differences sit in the default, and in what you have to ask for.
+
+Porter keeps each company's books separate, in Porter or in QuickBooks Online, and rolls them into consolidated profit and loss and balance sheet reports as the books update. When both sides of an intercompany transaction are mapped and the amounts match, Porter removes it from the group report. Amounts that do not match stay visible so the team can review them. You can move from the consolidated result into any member company to see where a figure came from.
+
+Saturn BPO describes a synchronized monthly close across every entity, intercompany reconciliation that is meant to net to zero, capital accounts tracked per member, and a consolidated profit and loss and balance sheet alongside per-entity statements. It can consolidate from QuickBooks Online, Xero, or NetSuite, or normalize to one system.
+
+LedgerBPO posts each entity in the client's software, reconciles due-to and due-from balances to zero, prepares elimination entries, and delivers entity-level statements plus a consolidated trial balance and group statements after a second-accountant review.
+
+indinero emphasizes a consistent chart of accounts, the same accounting basis, and the same close date so entities can be compared. Its public multi-entity page says the group view adds up every entity on the same basis, and that formal consolidated statements with intercompany eliminations, or more than one currency, are scoped at the start if you need them. That distinction matters if you are comparing a comparable roll-up with a consolidation that removes intercompany activity.
+
+AccountingDepartment.com describes controller-led consolidation as part of the monthly close: entity-level reporting, intercompany eliminations, and consolidated financial statements, including support for acquisitions and for entities that sit on different systems.
+
+Pilot performs bookkeeping for the entity on the order form unless related entities are disclosed and consolidated financial statements are purchased. When consolidation is in scope, Pilot's bookkeeping policies say intercompany balances and transactions are eliminated. Pilot can also provide consolidated reporting for a US entity with foreign subsidiaries, but it does not support foreign entities as the client.
+
+## Who is each provider a fit for?
+
+Choose based on the shape of the group and the work you want in one place, not on a single feature.
+
+Porter is a fit if you want a finance team plus software, you are on QuickBooks Online or willing to move into Porter, and you want consolidation included with the option to add receivables, payables, payroll, taxes, and planning. It is also a fit for search fund and roll-up operators, family offices, and owner-operators who do not yet have an in-house finance department.
+
+Saturn BPO is a fit if you want a controller-led close, you run several related LLCs, and you want AP, AR, payroll oversight, and income tax filing through a partner in one engagement, while staying on QuickBooks Online, Xero, or NetSuite.
+
+LedgerBPO is a fit if you want a named accountant working inside software you already own, you need invoicing and collections as well as the books, and you want intercompany accounts tied out every month. It may also be a fit for accounting firms that want white-label capacity, and for operators outside the US, since LedgerBPO serves the UK, Canada, and Australia as well.
+
+indinero is a fit if you want accounting, tax, payroll, and CFO advisory in one team, and you want consistent reporting across locations or portfolio companies. If you need formal consolidations with eliminations, that work should be scoped at the start, because the default group view is described as a sum of the entities.
+
+AccountingDepartment.com is a fit if you want an outsourced accounting department with controller and fractional CFO coverage, you may be moving toward audit-ready or board-level reporting, or you run a more complex, multi-state, or multi-system structure, including NetSuite or Sage Intacct.
+
+Pilot is a fit if you are a US startup or small business that wants bookkeeping in QuickBooks Online, with the option to add tax, operations, or CFO services. Consolidation is available when it is purchased and related entities are disclosed. It is not a fit if the client itself is a foreign entity.
+
+## Do I need to leave QuickBooks Online?
+
+No, not with most of these providers, though the arrangement differs.
+
+Porter can connect each QuickBooks Online company and work alongside it, or you can move the books into Porter. Saturn BPO, LedgerBPO, indinero, and AccountingDepartment.com all work in QuickBooks Online, and some also work in Xero, NetSuite, or Sage Intacct. Pilot does its bookkeeping in QuickBooks Online and can migrate books from Xero.
+
+If your entities are already on different systems, Saturn BPO, LedgerBPO, and AccountingDepartment.com state that they can consolidate across platforms. Porter's public pages describe consolidation from Porter or QuickBooks Online. Pilot's public pages describe bookkeeping in QuickBooks Online.
+
+## How does Porter work with a multi-entity group?
+
+1. Tell Porter about the companies in the group, the software you use, and what you want handled.
+2. The Porter team recommends a plan and a scope, then connects your systems.
+3. If any company's books are behind, Porter catches them up in less than two weeks from the day it has access to the books and documents.
+4. Each company keeps its own books. The team closes each company every month.
+5. Porter rolls the companies into group profit and loss and balance sheet reports, removes matching intercompany activity, and leaves unmatched amounts visible for review.
+6. You can ask questions in the Porter app, in Slack, by text, or in ChatGPT or Claude, and move from the group result into a member company to see what changed.
+
+## Common questions
+
+### What is multi-entity accounting?
+
+Multi-entity accounting keeps separate books for each legal company in a group and combines them into consolidated reports. Transactions between the companies are removed so the group total reflects only business with outside parties.
+
+### Which of these providers offer multi-entity consolidation?
+
+Porter, Saturn BPO, LedgerBPO, AccountingDepartment.com, and Pilot all describe consolidation with intercompany activity removed or eliminated, though Pilot does this when consolidated statements are purchased. indinero provides a consistent group view as the sum of the entities, and scopes formal consolidated statements with intercompany eliminations at the start if you need them.
+
+### Do I have to leave QuickBooks Online to get consolidated reports?
+
+No. Porter can connect each QuickBooks Online company and work alongside it, or you can move the books into Porter. Saturn BPO, LedgerBPO, indinero, and AccountingDepartment.com also work in QuickBooks Online. Pilot does its bookkeeping in QuickBooks Online.
+
+### How does Porter handle intercompany transactions?
+
+When both sides are mapped and the amounts match, Porter removes them from the consolidated report. Unmatched amounts stay visible for review.
+
+### How is indinero's group view different from formal consolidation?
+
+indinero's public multi-entity page says the group view adds up every entity on the same basis, so entities are comparable. If you need formal consolidated statements with intercompany eliminations, or more than one currency, indinero says it scopes that work with you at the start.
+
+### Can Pilot consolidate a US parent and a foreign subsidiary?
+
+Pilot says it can provide US entities that have foreign subsidiaries with consolidated reporting. It also says it does not currently support foreign entities as the client.
+
+### Is Porter software or a service?
+
+Both. Porter is a finance team that does the work, plus software you use to see the numbers and ask questions, in the Porter app, Slack, text, ChatGPT, or Claude.
+
+## Related
+
+- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Search funds, ETA and PE roll-ups](https://buildwithporter.com/search-funds)
+- [Family offices](https://buildwithporter.com/family-offices)
+- [What Porter does](https://buildwithporter.com/services)
+- [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
+- [Common questions](https://buildwithporter.com/faq)
+
+Tell us about the companies in your group and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/compare/multi-entity-accounting
 
 ---
 
@@ -1312,6 +1552,8 @@ A few changes to how you set up the next relationship can keep you off the cliff
 Porter is the finance team for startups and small businesses that would rather spend their time on growth than on the books. We run your bookkeeping, AR, AP, payroll, and reporting as a managed service. You stay in command of your numbers through the Porter app, Slack, Claude, or email. Nothing posts to your ledger without your explicit approval, and no single person can move money unilaterally.
 
 If you are vetting your next bookkeeper, we are happy to be one of the firms you put through the six questions above. [Start here](/).
+
+Leaving QuickBooks Live? See [the QuickBooks Live alternative](/compare/quickbooks-live-alternative).
 
 ---
 

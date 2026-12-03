@@ -114,6 +114,9 @@ export function collectEntries() {
   for (const match of read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)) {
     add(match[1], ["src/content/topicPages.ts", "src/pages/TopicPage.tsx"]);
   }
+  for (const match of read("src/content/comparePages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)) {
+    add(match[1], ["src/content/comparePages.ts", "src/pages/TopicPage.tsx"]);
+  }
   add("/sale-ready", ["src/pages/SaleReady.tsx"]);
   add("/books-cleanup", ["src/pages/BooksCleanup.tsx", "src/content/booksCleanupFaq.ts"]);
   add("/financial-health-audit", ["src/pages/FinancialHealthAudit.tsx"]);
@@ -139,7 +142,7 @@ export function isLlmsFullPath(path, industryPaths) {
   if (SERVICE_PATHS.has(path)) return true;
   if (path === "/use-cases" || path.startsWith("/use-cases/")) return true;
   if (path === "/blog" || path.startsWith("/blog/")) return true;
-  return industryPaths.has(path) || [...read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)].some((match) => match[1] === path);
+  return industryPaths.has(path) || path.startsWith("/compare/") || [...read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)].some((match) => match[1] === path);
 }
 
 function absolute(path) {

@@ -29,6 +29,7 @@ import { UseCasesPage, UseCasePage } from "./pages/UseCases";
 import { USE_CASES } from "./content/useCases";
 import { ProblemsPage, ServicesPage, WhyPorterPage } from "./pages/SitePages";
 import { RootPage } from "./pages/RootPage";
+import { COMPARE_PAGES } from "./content/comparePages";
 import { TOPIC_PAGES } from "./content/topicPages";
 import { TopicPageView } from "./pages/TopicPage";
 
@@ -86,7 +87,7 @@ export const routes: RouteRecord[] = [
   { path: "/blog", element: withAnalytics(<Blog />) },
   { path: "/financial-health-audit", element: withAnalytics(<FinancialHealthAudit />) },
   // Reason: audience pages, the multi-entity rewrite, the finance-role guide, and the FAQ hub share one template.
-  ...TOPIC_PAGES.map((page) => ({
+  ...[...TOPIC_PAGES, ...COMPARE_PAGES].map((page) => ({
     path: page.path,
     element: withAnalytics(<TopicPageView page={page} />),
   })),

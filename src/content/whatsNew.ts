@@ -1,7 +1,8 @@
 // What's New: Porter's product release notes. One entry per release, newest first.
 // Copy follows the site rules in CLAUDE.md (no AI or automation wording, operator language, no em dashes).
 
-export type ReleaseSection = { heading: string; paragraphs?: string[]; items?: string[] };
+export type ReleaseBenefit = { title: string; body: string };
+export type ReleaseExample = { question: string; path: string[] };
 
 export type Release = {
   slug: string;
@@ -13,7 +14,13 @@ export type Release = {
   /** Short label shown above the title. */
   label: string;
   video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number };
-  sections: ReleaseSection[];
+  /** Two or three sentences: what the feature does. */
+  summary: string;
+  /** Before and after, as short steps. */
+  compare: { without: string[]; with: string[] };
+  benefits: ReleaseBenefit[];
+  /** Questions to try, and the screens Porter takes you through. */
+  examples: ReleaseExample[];
   /** Related demonstration in the use-case collection. */
   useCaseSlug?: string;
 };
@@ -33,32 +40,21 @@ export const RELEASES: Release[] = [
       height: 1080,
       durationSeconds: 54,
     },
-    useCaseSlug: "just-ask-porter",
-    sections: [
-      {
-        heading: "What it does",
-        paragraphs: [
-          "With most software, the moment you get stuck, you leave. You search a help center, email support and wait for a reply.",
-          "In Porter, you ask. Type where you want to go or what you want to do, in your own words, and Porter moves to the right screen for you. It opens the page, sets things like the date range, and shows each step as it goes. Your conversation stays open beside you the whole time.",
-        ],
-      },
-      {
-        heading: "What it helps you do",
-        items: [
-          "Find any report or setting without leaving Porter.",
-          "Skip the help articles, the support tickets and the waiting.",
-          "Learn your way around as you work, so next time you know the way yourself.",
-        ],
-      },
-      {
-        heading: "Try it",
-        paragraphs: ["Open the chat panel in Porter and ask, for example:"],
-        items: [
-          "\"Show me my profit and loss for Q2 2026.\" Porter opens Reports, then Profit and Loss, and sets the dates to April through June.",
-          "\"Where do I connect a new bank account?\" Porter goes to Settings, then Connections, to the page where your bank accounts are linked.",
-        ],
-      },
+    summary: "Type where you want to go or what you want to do, in your own words. Porter moves to the right screen, sets things like the date range, and shows each step as it goes. Your conversation stays open beside you.",
+    compare: {
+      without: ["Search the help center", "Email support", "Wait for a reply"],
+      with: ["Ask Porter in your own words", "Porter opens the right screen", "See each step on the way"],
+    },
+    benefits: [
+      { title: "Find anything", body: "Any report or setting, without leaving Porter." },
+      { title: "No tickets", body: "Skip the help articles, the support emails and the waiting." },
+      { title: "Learn as you go", body: "Watch the steps once, and next time you know the way." },
     ],
+    examples: [
+      { question: "Show me my profit and loss for Q2 2026.", path: ["Reports", "Profit and Loss", "Apr 1 to Jun 30, 2026"] },
+      { question: "Where do I connect a new bank account?", path: ["Settings", "Connections", "Integrations"] },
+    ],
+    useCaseSlug: "just-ask-porter",
   },
 ];
 
@@ -69,4 +65,14 @@ export function releaseBySlug(slug: string | undefined) {
 export function formatReleaseDate(iso: string) {
   // Reason: parse at local noon so US time zones do not shift the calendar day.
   return new Date(`${iso}T12:00:00`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+}
+
+/** Plain-text copy of a release, used for the Markdown alternate and the copy-rule test. */
+export function releaseText(release: Release): string[] {
+  return [
+    release.title, release.dek, release.label, release.summary,
+    ...release.compare.without, ...release.compare.with,
+    ...release.benefits.flatMap(item => [item.title, item.body]),
+    ...release.examples.flatMap(item => [item.question, ...item.path]),
+  ];
 }

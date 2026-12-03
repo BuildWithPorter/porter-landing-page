@@ -1201,18 +1201,19 @@ Source: https://buildwithporter.com/whats-new
 Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
 
 ## What it does
-With most software, the moment you get stuck, you leave. You search a help center, email support and wait for a reply.
-In Porter, you ask. Type where you want to go or what you want to do, in your own words, and Porter moves to the right screen for you. It opens the page, sets things like the date range, and shows each step as it goes. Your conversation stays open beside you the whole time.
+Type where you want to go or what you want to do, in your own words. Porter moves to the right screen, sets things like the date range, and shows each step as it goes. Your conversation stays open beside you.
+
+Without Porter: Search the help center, Email support, Wait for a reply.
+With Porter: Ask Porter in your own words, Porter opens the right screen, See each step on the way.
 
 ## What it helps you do
-- Find any report or setting without leaving Porter.
-- Skip the help articles, the support tickets and the waiting.
-- Learn your way around as you work, so next time you know the way yourself.
+- **Find anything.** Any report or setting, without leaving Porter.
+- **No tickets.** Skip the help articles, the support emails and the waiting.
+- **Learn as you go.** Watch the steps once, and next time you know the way.
 
 ## Try it
-Open the chat panel in Porter and ask, for example:
-- "Show me my profit and loss for Q2 2026." Porter opens Reports, then Profit and Loss, and sets the dates to April through June.
-- "Where do I connect a new bank account?" Porter goes to Settings, then Connections, to the page where your bank accounts are linked.
+- "Show me my profit and loss for Q2 2026." Porter takes you to Reports, then Profit and Loss, then Apr 1 to Jun 30, 2026.
+- "Where do I connect a new bank account?" Porter takes you to Settings, then Connections, then Integrations.
 
 [Watch the video](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way/ask-porter-shows-you-the-way.mp4)
 

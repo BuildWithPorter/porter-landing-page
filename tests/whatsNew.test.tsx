@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 import { cleanup, render, screen } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { RELEASES } from "../src/content/whatsNew";
+import { RELEASES, releaseText } from "../src/content/whatsNew";
 import { USE_CASES } from "../src/content/useCases";
 import { WhatsNewPage, WhatsNewReleasePage } from "../src/pages/WhatsNew";
 import { markdownDocument } from "../api/markdown";
@@ -31,7 +31,8 @@ describe("What's New", () => {
     render(<MemoryRouter initialEntries={[`/whats-new/${release.slug}`]}><Routes><Route path="/whats-new/:slug" element={<WhatsNewReleasePage />} /></Routes></MemoryRouter>);
     expect(document.querySelector("video source")?.getAttribute("src")).toBe(release.video.mp4);
     expect(document.querySelector("video track")?.getAttribute("src")).toBe(release.video.captions);
-    for (const section of release.sections) expect(screen.getByRole("heading", { level: 2, name: section.heading })).toBeTruthy();
+    for (const benefit of release.benefits) expect(screen.getByRole("heading", { level: 3, name: benefit.title })).toBeTruthy();
+    for (const example of release.examples) expect(screen.getByText(example.question)).toBeTruthy();
     expect(USE_CASES.some(item => item.slug === release.useCaseSlug)).toBe(true);
   });
 
@@ -48,7 +49,7 @@ describe("What's New", () => {
   it("keeps release copy inside the site rules", () => {
     const banned = /\b(AI|agents?|automation|machine learning|LLM|MCP|copilot|debits?|credits?|GAAP|journal entr|reconciliation)\b|—/i;
     for (const release of RELEASES) {
-      const words = [release.title, release.dek, release.label, ...release.sections.flatMap(s => [s.heading, ...(s.paragraphs ?? []), ...(s.items ?? [])])].join(" ");
+      const words = releaseText(release).join(" ");
       expect(words).not.toMatch(banned);
     }
   });

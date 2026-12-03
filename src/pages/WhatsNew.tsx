@@ -104,19 +104,60 @@ function ReleaseDetail({ release }: { release?: Release }) {
             </video>
             <figcaption>Shown on a demo company with illustrative data.</figcaption>
           </figure>
-          <div className="whats-new-post__body">
-            {release.sections.map(section => (
-              <section key={section.heading}>
-                <h2>{section.heading}</h2>
-                {section.paragraphs?.map(text => <p key={text}>{text}</p>)}
-                {section.items && <ul>{section.items.map(text => <li key={text}>{text}</li>)}</ul>}
-              </section>
-            ))}
-            <div className="whats-new-post__actions">
-              <Pill onClick={() => { trackMarketingEvent("whats_new_cta_click", { slug: release.slug }); open(); }}>Talk to Porter <span aria-hidden="true">↗</span></Pill>
-              {demo && <Link className="whats-new-post__demo" to={`/use-cases/${demo.slug}`}>See the demonstration ↗</Link>}
+          <section className="wn-what" aria-labelledby="wn-what">
+            <div className="wn-what__copy">
+              <MicroLabel>What it does</MicroLabel>
+              <h2 id="wn-what" className="wn-h2">Ask. Porter takes you there.</h2>
+              <p>{release.summary}</p>
             </div>
-          </div>
+            <div className="wn-compare" role="group" aria-label="Before and after">
+              {([["Without Porter", release.compare.without, "before"], ["With Porter", release.compare.with, "after"]] as const).map(([label, steps, tone]) => (
+                <div key={label} className={`wn-compare__col wn-compare__col--${tone}`}>
+                  <MicroLabel>{label}</MicroLabel>
+                  <ol>{steps.map((step, i) => <li key={step}><span className="wn-step">{String(i + 1).padStart(2, "0")}</span>{step}</li>)}</ol>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="wn-benefits" aria-labelledby="wn-benefits">
+            <MicroLabel>What it helps you do</MicroLabel>
+            <h2 id="wn-benefits" className="wn-h2">Less searching. More doing.</h2>
+            <ul className="wn-benefits__grid">
+              {release.benefits.map((item, i) => (
+                <li key={item.title}><span className="wn-step">{String(i + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.body}</p></li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="wn-try" aria-labelledby="wn-try">
+            <MicroLabel>Try it</MicroLabel>
+            <h2 id="wn-try" className="wn-h2">Open the chat panel and ask.</h2>
+            <div className="wn-try__grid">
+              {release.examples.map(example => (
+                <div key={example.question} className="wn-example">
+                  <div className="wn-example__ask"><span>{example.question}</span><span className="wn-example__send" aria-hidden="true">↑</span></div>
+                  <MicroLabel>Porter takes you to</MicroLabel>
+                  <ol className="wn-path">
+                    {example.path.map((stop, i) => <li key={stop} className={i === example.path.length - 1 ? "is-last" : undefined}><span className="wn-path__stop">{stop}</span>{i < example.path.length - 1 && <span className="wn-path__sep" aria-hidden="true">›</span>}</li>)}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="wn-cta">
+            <div className="wn-cta__copy">
+              <h2 className="wn-h2">See Porter on your own numbers.</h2>
+              <Pill onClick={() => { trackMarketingEvent("whats_new_cta_click", { slug: release.slug }); open(); }}>Talk to Porter <span aria-hidden="true">↗</span></Pill>
+            </div>
+            {demo && (
+              <Link className="wn-cta__demo" to={`/use-cases/${demo.slug}`}>
+                <img src={`/use-cases/${demo.slug}/${demo.slug}-poster-small.jpg`} alt="" loading="lazy" />
+                <span><MicroLabel as="span">Demonstration</MicroLabel><strong>{demo.title}</strong><em>Watch the 12-second film ↗</em></span>
+              </Link>
+            )}
+          </section>
         </article>
       </main>
       <Footer />

@@ -4,6 +4,7 @@ import { securityFaq } from "../src/legal/securityContent.js";
 import { FAQS } from "../src/content/faq.js";
 import { USE_CASES } from "../src/content/useCases.js";
 import { BLOG_MARKDOWN_PAGES } from "../src/blog/markdownPages.js";
+import { COMPARE_PAGES } from "../src/content/comparePages.js";
 import { TOPIC_PAGES, topicMarkdownBody } from "../src/content/topicPages.js";
 import { INDUSTRIES } from "../src/industries/index.js";
 import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../src/content/booksCleanupFaq.js";
@@ -75,7 +76,7 @@ const PAGES: Record<string, MarkdownPage> = {
       "- [Security contact](mailto:security@buildwithporter.com): vulnerability reporting",
     ],
   },
-  ...Object.fromEntries(TOPIC_PAGES.map((page) => [page.path, { title: page.h1, body: topicMarkdownBody(page) }])),
+  ...Object.fromEntries([...TOPIC_PAGES, ...COMPARE_PAGES].map((page) => [page.path, { title: page.h1, body: topicMarkdownBody(page) }])),
   "/books-cleanup": {
     title: "Books cleanup",
     body: [

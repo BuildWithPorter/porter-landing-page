@@ -151,6 +151,8 @@ If you are shopping for AI bookkeeping for your business right now, the question
 
 If you are evaluating AI bookkeeping for your startup or small business, we are happy to be one of the products you put through the questions above. [Start here](/).
 
+For how to compare providers, read [AI bookkeeping firms: how they work and how to choose](/guides/ai-bookkeeping-firms).
+
 ---
 
 **Sources cited:**

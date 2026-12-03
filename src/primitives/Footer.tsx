@@ -1,3 +1,4 @@
+import { COMPARE_PAGES } from "../content/comparePages";
 import { TOPIC_PAGES } from "../content/topicPages";
 import "./Footer.css";
 
@@ -40,7 +41,7 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
           </div>
           <div className="footer__col">
             <div className="footer__heading">Explore</div>
-            {TOPIC_PAGES.map((page) => (
+            {[...TOPIC_PAGES, ...COMPARE_PAGES].map((page) => (
               <a key={page.path} href={page.path}>{page.label}</a>
             ))}
           </div>

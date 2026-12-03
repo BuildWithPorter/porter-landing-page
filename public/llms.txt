@@ -33,6 +33,9 @@ Porter is a managed service plus software. People on the Porter team do and appr
 - [Family offices](https://buildwithporter.com/family-offices): separate books for every company and one consolidated view
 - [Restaurants](https://buildwithporter.com/restaurants): sales, sales tax, receipts, and a weekly profit and food-cost view
 - [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper): what each role does and when a business needs it
+- [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative): Intuit Expert Full Service Bookkeeping compared with a managed finance team
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting): Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation and scope
+- [AI bookkeeping firms](https://buildwithporter.com/guides/ai-bookkeeping-firms): what AI bookkeeping firms are, the four kinds of providers, and how to choose one
 - [Common questions](https://buildwithporter.com/faq): direct answers about services, QuickBooks, multi-entity, cleanup, and security
 
 ## Site Resources

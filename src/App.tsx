@@ -29,6 +29,7 @@ import { UseCasesPage, UseCasePage } from "./pages/UseCases";
 import { USE_CASES } from "./content/useCases";
 import { ProblemsPage, ServicesPage, WhyPorterPage } from "./pages/SitePages";
 import { RootPage } from "./pages/RootPage";
+import { COMPARE_PAGES } from "./content/comparePages";
 import { TOPIC_PAGES } from "./content/topicPages";
 import { TopicPageView } from "./pages/TopicPage";
 
@@ -44,8 +45,8 @@ function HomePage() {
   return (
     <WaitlistProvider>
       <Seo
-        title="Porter | Your entire finance team. At your fingertips."
-        description="Modern accounting software and a finance team for your business. Your books, bills, payroll and reporting, handled. Ask your questions in Porter, ChatGPT, Claude or Slack."
+        title="Porter | Bookkeeping, Accounting and a Finance Team for Your Business"
+        description="Porter is a finance team plus AI-powered software. Our team handles bookkeeping, payables, receivables, payroll and reporting, and answers your questions."
         path="/"
       />
       <Nav />
@@ -86,7 +87,7 @@ export const routes: RouteRecord[] = [
   { path: "/blog", element: withAnalytics(<Blog />) },
   { path: "/financial-health-audit", element: withAnalytics(<FinancialHealthAudit />) },
   // Reason: audience pages, the multi-entity rewrite, the finance-role guide, and the FAQ hub share one template.
-  ...TOPIC_PAGES.map((page) => ({
+  ...[...TOPIC_PAGES, ...COMPARE_PAGES].map((page) => ({
     path: page.path,
     element: withAnalytics(<TopicPageView page={page} />),
   })),

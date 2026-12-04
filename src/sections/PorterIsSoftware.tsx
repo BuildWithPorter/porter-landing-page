@@ -26,6 +26,6 @@ export function PorterIsSoftware({ standalone = false }: { standalone?: boolean 
         <div className="pis__chapter" key={item.slug}><MicroLabel>{moment.label}</MicroLabel><ChapterTitle>{moment.title}</ChapterTitle><p>{moment.body}</p><a href={`/use-cases/${item.slug}`}>See how it works <span aria-hidden="true">↗</span></a></div>
       </div>
     </div>
-    <div className="pis__collection"><Pill href="/use-cases" size="lg" variant="primary">Explore all 20 demonstrations <span aria-hidden="true">↗</span></Pill></div>
+    <div className="pis__collection"><Pill href="/use-cases" size="lg" variant="primary">Explore all 21 demonstrations <span aria-hidden="true">↗</span></Pill></div>
   </div></section>;
 }

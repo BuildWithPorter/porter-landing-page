@@ -18,7 +18,7 @@ export function UseCaseGallery({ teaser = false, embedded = false }: { teaser?: 
         <div><MicroLabel>{teaser ? "See Porter work" : "Our software"}</MicroLabel>
           <SectionTitle as={teaser || embedded ? "h2" : "h1"} text={teaser ? "Less chasing. More knowing." : "See Porter work."} scrub={false} />
         </div>
-        <p>Twenty demonstrations. See what Porter can do for your business.</p>
+        <p>Twenty-one demonstrations. See what Porter can do for your business.</p>
       </div>
       {!teaser && <div className="use-gallery__filters" aria-label="Filter use cases">
         {CATEGORIES.map(value => <Pill key={value} variant={category === value ? "primary" : "ghost"} aria-pressed={category === value} onClick={() => {
@@ -29,7 +29,7 @@ export function UseCaseGallery({ teaser = false, embedded = false }: { teaser?: 
       <div className="use-gallery__grid">
         {items.map((item, index) => <UseCaseCard key={item.slug} item={item} position={index + 1} priority={!teaser && index === 0} heading={teaser || embedded ? "h3" : "h2"} />)}
       </div>
-      {teaser && <div className="use-gallery__footer"><span>One finance team. Twenty ways to get your time back.</span><Pill href="/use-cases" variant="secondary">Explore all 20 use cases <span aria-hidden="true">↗</span></Pill></div>}
+      {teaser && <div className="use-gallery__footer"><span>One finance team. Twenty-one ways to get your time back.</span><Pill href="/use-cases" variant="secondary">Explore all 21 use cases <span aria-hidden="true">↗</span></Pill></div>}
     </div>
   </section>;
 }

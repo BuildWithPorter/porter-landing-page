@@ -3,6 +3,7 @@ import { CASES } from "../src/content/proof.js";
 import { securityFaq } from "../src/legal/securityContent.js";
 import { FAQS } from "../src/content/faq.js";
 import { USE_CASES } from "../src/content/useCases.js";
+import { RELEASES } from "../src/content/whatsNew.js";
 import { BLOG_MARKDOWN_PAGES } from "../src/blog/markdownPages.js";
 import { TOPIC_PAGES, topicMarkdownBody } from "../src/content/topicPages.js";
 import { INDUSTRIES } from "../src/industries/index.js";
@@ -25,6 +26,8 @@ const PAGES: Record<string, MarkdownPage> = {
   "/what-we-solve": { title: "What we solve", body: [SITE_PAGES["/what-we-solve"].description, "Porter helps operators understand their numbers, retain business context, collect money owed, and see multiple companies together.", "[Explore our services](https://buildwithporter.com/services)"] },
   "/why-porter": { title: "Why Porter", body: [SITE_PAGES["/why-porter"].description, ...CASES.flatMap(item => [`\n## ${item.kind}`, item.body]), "\n## Common questions", ...[...FAQS, securityFaq].flatMap(item => [`\n### ${item.q}`, item.a])] },
   "/use-cases": { title: "Our software: See Porter work", body: [SITE_PAGES["/use-cases"].description, ...USE_CASES.map(item => `- [${item.title}](https://buildwithporter.com/use-cases/${item.slug}): ${item.result}`)] },
+  "/whats-new": { title: "What's New in Porter", body: ["> New in Porter: product releases, what each one does, and how it helps you run your finances.", "", ...RELEASES.map(item => `- [${item.title}](https://buildwithporter.com/whats-new/${item.slug}) (${item.date}): ${item.dek}`)] },
+  ...Object.fromEntries(RELEASES.map(item => [`/whats-new/${item.slug}`, { title: item.title, body: [item.dek, "", "## What it does", item.summary, "", "Without Porter: " + item.compare.without.join(", ") + ".", "With Porter: " + item.compare.with.join(", ") + ".", "", "## What it helps you do", ...item.benefits.map(b => `- **${b.title}.** ${b.body}`), "", "## Try it", ...item.examples.map(e => `- "${e.question}" Porter takes you to ${e.path.join(", then ")}.`), "", `[Watch the video](https://buildwithporter.com${item.video.mp4})`, "", "[See everything new in Porter](https://buildwithporter.com/whats-new)"] }])),
   ...Object.fromEntries(USE_CASES.map(item => [`/use-cases/${item.slug}`, { title: item.title, body: ["## Without Porter", item.before, "", "## With Porter", item.during, "", "## The result", item.result, "", "[Explore all use cases](https://buildwithporter.com/use-cases)"] }])),
   "/": {
     title: "Porter",

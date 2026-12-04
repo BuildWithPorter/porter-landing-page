@@ -27,6 +27,8 @@ import { IndustryPage } from "./pages/IndustryPage";
 import { INDUSTRIES } from "./industries";
 import { UseCasesPage, UseCasePage } from "./pages/UseCases";
 import { USE_CASES } from "./content/useCases";
+import { WhatsNewPage, WhatsNewReleasePage } from "./pages/WhatsNew";
+import { RELEASES } from "./content/whatsNew";
 import { ProblemsPage, ServicesPage, WhyPorterPage } from "./pages/SitePages";
 import { RootPage } from "./pages/RootPage";
 import { TOPIC_PAGES } from "./content/topicPages";
@@ -83,6 +85,9 @@ export const routes: RouteRecord[] = [
   { path: "/why-porter", element: withAnalytics(<WhyPorterPage />) },
   { path: "/use-cases", element: withAnalytics(<UseCasesPage />) },
   { path: "/use-cases/:slug", element: withAnalytics(<UseCasePage />), getStaticPaths: () => USE_CASES.map(item => `/use-cases/${item.slug}`) },
+  // Reason: product release notes live apart from the blog, one article per release.
+  { path: "/whats-new", element: withAnalytics(<WhatsNewPage />) },
+  { path: "/whats-new/:slug", element: withAnalytics(<WhatsNewReleasePage />), getStaticPaths: () => RELEASES.map(item => `/whats-new/${item.slug}`) },
   { path: "/blog", element: withAnalytics(<Blog />) },
   { path: "/financial-health-audit", element: withAnalytics(<FinancialHealthAudit />) },
   // Reason: audience pages, the multi-entity rewrite, the finance-role guide, and the FAQ hub share one template.

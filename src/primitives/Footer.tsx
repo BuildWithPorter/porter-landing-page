@@ -19,6 +19,7 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
             <a href={`${homeOrigin}/#pain`}>What we solve</a>
             <a href={`${homeOrigin}/#what`}>What Porter does</a>
             <a href={`${homeOrigin}/#software`}>Our software</a>
+            <a href={`${homeOrigin}/whats-new`}>What's New</a>
             <a href={`${homeOrigin}/#why`}>Why Porter</a>
             <a href={`${homeOrigin}/slack`}>Porter for Slack</a>
             <a href={`${homeOrigin}/financial-health-audit`}>Financial health audit</a>

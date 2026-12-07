@@ -29,6 +29,7 @@ const SLUGS = [
   "how-to-catch-up-on-bookkeeping",
   "finance-checklist-after-acquiring-a-business",
   "month-end-close-checklist-small-business",
+  "when-does-a-small-business-need-a-cfo",
 ];
 
 describe("blog publishing", () => {
@@ -393,6 +394,91 @@ describe("blog publishing", () => {
     ).text();
     expect(markdown).toContain("By Michael Fajardo, November 30, 2026.");
     expect(markdown).toContain("A bank, an investor or a buyer asks for numbers");
+    expect(markdown).toContain("## FAQ");
+  });
+
+  it("publishes the December 7 CFO planning note with the approved copy, FAQ, and share image", async () => {
+    const post = getPostBySlug("when-does-a-small-business-need-a-cfo");
+    expect(post?.title).toBe("Your books are finally clean, and now the questions are about next year");
+    expect(post?.seoTitle).toBe("When Does a Small Business Need a CFO? | Porter");
+    expect(post?.date).toBe("2026-12-07");
+    expect(post?.dateModified).toBe("2026-12-07");
+    expect(post?.author).toBe("Michael Fajardo");
+    expect(post?.description).toBe(
+      "A small business needs a CFO once it must plan ahead, like forecasting cash, budgeting the year, borrowing or preparing to sell, on books that close monthly.",
+    );
+    expect(post?.description.length).toBe(157);
+    expect(post?.summary).toContain(
+      "How to tell when your business has outgrown a bookkeeper, and what a fractional CFO should hand you every month.",
+    );
+    expect(post?.summary).toContain("The short answer: A small business needs CFO-level help");
+    expect(post?.faqs).toHaveLength(4);
+    expect(post?.rawBody).toContain(
+      "[guide to fractional CFO vs controller vs bookkeeper](/guides/fractional-cfo-vs-controller-vs-bookkeeper)",
+    );
+    expect(post?.rawBody).toContain(
+      "[month-end close checklist for small businesses](/blog/month-end-close-checklist-small-business)",
+    );
+    expect(post?.rawBody).toContain("[how to catch up on bookkeeping](/blog/how-to-catch-up-on-bookkeeping)");
+    expect(post?.rawBody).toContain("[financial health audit](/financial-health-audit)");
+    expect(post?.rawBody).toContain("[multi-entity](/multi-entity)");
+    expect(post?.rawBody).toContain("[search funds](/search-funds)");
+    expect(post?.rawBody).toContain("[Talk to Porter](/)");
+    expect(post?.rawBody).not.toContain("https://buildwithporter.com");
+    expect(`${post?.title}\n${post?.description}\n${post?.summary}\n${post?.rawBody}`).not.toContain("—");
+
+    expect(pngSize("public/blog/when-does-a-small-business-need-a-cfo-og.png")).toEqual({
+      width: 1200,
+      height: 630,
+    });
+    expect(pngSize("public/blog/when-does-a-small-business-need-a-cfo-hero.png").width).toBeGreaterThan(1000);
+    expect(pngSize("public/blog/when-does-a-small-business-need-a-cfo-thumb.png").width).toBeGreaterThan(600);
+
+    const html = renderToString(
+      <MemoryRouter initialEntries={["/blog/when-does-a-small-business-need-a-cfo"]}>
+        <Routes>
+          <Route path="/blog/:slug" element={<BlogPost />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(html).toContain("<title>When Does a Small Business Need a CFO? | Porter</title>");
+    expect(html).toContain(
+      '<h1 class="blog-post__title">Your books are finally clean, and now the questions are about next year</h1>',
+    );
+    expect(html).toContain("December 7, 2026");
+    expect(html).toContain('"datePublished":"2026-12-07"');
+    expect(html).toContain('"dateModified":"2026-12-07"');
+    expect(html).toContain('"name":"Michael Fajardo"');
+    expect(html).toContain('"sameAs":"https://www.linkedin.com/in/michaelfajardo"');
+    expect(html).toContain('"@id":"https://buildwithporter.com/#organization"');
+    expect(html).toContain('"@type":"FAQPage"');
+    expect(html).toContain("Is a fractional CFO worth it for a small business?");
+    expect(html).toContain("When should I start budgeting for next year?");
+    expect(html).toContain(
+      'property="og:image" content="https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo-og.png"',
+    );
+    expect(html).toContain('name="twitter:card" content="summary_large_image"');
+    expect(html).toContain(
+      'name="twitter:image" content="https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo-og.png"',
+    );
+    expect(html).toContain('href="/guides/fractional-cfo-vs-controller-vs-bookkeeper"');
+    expect(html).toContain('href="/blog/month-end-close-checklist-small-business"');
+    expect(html).toContain('href="/blog/how-to-catch-up-on-bookkeeping"');
+    expect(html).toContain('href="/financial-health-audit"');
+    expect(html).toContain('href="/multi-entity"');
+    expect(html).toContain('href="/search-funds"');
+    expect(html).toContain('href="/"');
+    expect(html).toContain("Talk to Porter");
+    expect(html).not.toContain("DRAFT ONLY");
+    expect(html).not.toContain("target_queries");
+
+    const markdown = await markdownHandler(
+      new Request("https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo", {
+        headers: { Accept: "text/markdown" },
+      }),
+    ).text();
+    expect(markdown).toContain("By Michael Fajardo, December 7, 2026.");
+    expect(markdown).toContain("December is when a lot of owners sit down to plan the next year");
     expect(markdown).toContain("## FAQ");
   });
 });

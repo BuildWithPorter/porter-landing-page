@@ -149,6 +149,8 @@ If you are shopping for AI bookkeeping for your business right now, the question
 
 **Porter is an AI-native ledger that scales with the business and speaks the operator's language, not the accountant's.** Categorization, reconciliation, AR follow-ups, AP capture, and anomaly detection run as AI agents inside the ledger. Human finance leads review every exception and approve anything that touches your bank accounts. Nothing posts without explicit human approval.
 
+For the four kinds of providers and the questions to ask each, see [AI bookkeeping firms: how they work and how to choose](/guides/ai-bookkeeping-firms).
+
 If you are evaluating AI bookkeeping for your startup or small business, we are happy to be one of the products you put through the questions above. [Start here](/).
 
 ---

@@ -31,9 +31,12 @@ Porter is a managed service plus software. People on the Porter team do and appr
 
 - [Search funds, ETA and PE roll-ups](https://buildwithporter.com/search-funds): accounting and finance after an acquisition, with every company consolidated
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity): separate books, consolidated reports, and intercompany activity removed
-- [Family offices](https://buildwithporter.com/family-offices): separate books for every company and one consolidated view
-- [Restaurants](https://buildwithporter.com/restaurants): sales, sales tax, receipts, and a weekly profit and food-cost view
+- [Family offices](https://buildwithporter.com/family-offices): family offices that own operating companies: separate books for every company, one consolidated view, and principal reporting
+- [Restaurants](https://buildwithporter.com/restaurants): restaurant groups with more than one location: POS sales matched to deposits, weekly prime cost and labor by location, and one group view
 - [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper): what each role does and when a business needs it
+- [AI bookkeeping firms](https://buildwithporter.com/guides/ai-bookkeeping-firms): the four kinds of providers, what AI does and what people approve, and how to choose
+- [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative): Intuit Expert Full Service Bookkeeping compared with a managed finance team
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting): Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation and scope
 - [Common questions](https://buildwithporter.com/faq): direct answers about services, QuickBooks, multi-entity, cleanup, and security
 
 ## Site Resources

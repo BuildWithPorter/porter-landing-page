@@ -44,9 +44,12 @@ describe("topic pages", () => {
       expect(html).toContain("Illustrative example");
       expect(html).not.toContain("[VERIFY]");
       expect(html).not.toContain("—");
-      expect(html).not.toContain("Bench");
-      expect(html).not.toContain("Pilot");
-      expect(html).not.toMatch(/\$\d/);
+      // Reason: comparison pages name competitors by design, and cite their revenue bands (not prices).
+      if (!page.path.startsWith("/compare/")) {
+        expect(html).not.toContain("Bench");
+        expect(html).not.toContain("Pilot");
+        expect(html).not.toMatch(/\$\d/);
+      }
       for (const faq of page.faqs) {
         expect(html).toContain(faq.q);
         expect(html).toContain(faq.a);

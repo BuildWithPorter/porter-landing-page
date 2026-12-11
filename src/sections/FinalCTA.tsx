@@ -45,7 +45,7 @@ export function FinalCTA({ eyebrow, title, body, cta }: FinalCTAProps = {}) {
                 {cta.label}
               </Pill>
             ) : (
-              <Pill variant="primary" size="lg" onClick={open}>Talk to Porter</Pill>
+              <Pill variant="primary" size="lg" onClick={open}>Book a call</Pill>
             )}
           </div>
         </Reveal>

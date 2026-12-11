@@ -64,7 +64,7 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
               open({ multiEntity: recommendation, ...(recommendation ? { action: "book_demo" as const } : {}) });
             }}
           >
-            {multiEntity ? "Get a recommendation" : "Talk to Porter"}
+            {multiEntity ? "Get a recommendation" : "Book a call"}
           </Pill>
         </div>
       </div>

@@ -73,7 +73,7 @@ describe("showcase discovery", () => {
     expect(document.querySelector(".use-detail__heading .micro-label")?.textContent).toBe("Answers");
     for(const text of ["Without Porter","With Porter","The result"]) expect(screen.getByText(text)).toBeTruthy();
     expect(trackMarketingEvent).toHaveBeenCalledWith("use_case_view",{slug:"works-where-you-work"});
-    fireEvent.click(screen.getAllByRole("button",{name:/Talk to Porter/}).at(-1)!);
+    fireEvent.click(screen.getAllByRole("button",{name:/Book a call/}).at(-1)!);
     expect(trackMarketingEvent).toHaveBeenCalledWith("use_case_cta_click",{slug:"works-where-you-work"});
   });
 });

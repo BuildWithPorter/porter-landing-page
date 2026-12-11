@@ -55,6 +55,8 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
           </nav>
         </div>
         <div className="nav__cta">
+          {/* Reason: existing clients arriving from search had no way into the app from the site (client feedback 2026-12-11). */}
+          <Pill variant="secondary" href="https://app.buildwithporter.com">Log in</Pill>
           <Pill
             variant="primary"
             onClick={() => {

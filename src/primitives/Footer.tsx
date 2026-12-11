@@ -28,6 +28,7 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
           </div>
           <div className="footer__col">
             <div className="footer__heading">Company</div>
+            <a href="https://app.buildwithporter.com">Client login</a>
             <a href={`${homeOrigin}/careers`}>Careers</a>
             <a href="mailto:support@buildwithporter.com">Contact</a>
             <a href={`${homeOrigin}/support`}>Support</a>

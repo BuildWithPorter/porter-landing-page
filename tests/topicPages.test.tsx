@@ -39,7 +39,7 @@ describe("topic pages", () => {
       expect(html).toContain(page.title);
       expect(html).toContain(page.description);
       expect(html).toContain(page.lede);
-      expect(html).toContain(">Talk to Porter<");
+      expect(html).toContain(">Book a call<");
       expect(html).toContain('role="img"');
       expect(html).toContain("Illustrative example");
       expect(html).not.toContain("[VERIFY]");

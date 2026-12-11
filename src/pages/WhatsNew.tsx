@@ -149,7 +149,7 @@ function ReleaseDetail({ release }: { release?: Release }) {
           <section className="wn-cta">
             <div className="wn-cta__copy">
               <h2 className="wn-h2">See Porter on your own numbers.</h2>
-              <Pill onClick={() => { trackMarketingEvent("whats_new_cta_click", { slug: release.slug }); open(); }}>Talk to Porter <span aria-hidden="true">↗</span></Pill>
+              <Pill onClick={() => { trackMarketingEvent("whats_new_cta_click", { slug: release.slug }); open(); }}>Book a call <span aria-hidden="true">↗</span></Pill>
             </div>
             {demo && (
               <Link className="wn-cta__demo" to={`/use-cases/${demo.slug}`}>

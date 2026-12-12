@@ -592,3 +592,16 @@
     gap: 10px;
   }
 }
+
+.topic-page__hero-cta {
+  margin-top: 28px;
+}
+
+.topic-page__hero-copy > p.topic-page__byline {
+  font-size: 14px;
+  opacity: 0.72;
+}
+
+.topic-page__prose h3 {
+  margin: 28px 0 8px;
+}

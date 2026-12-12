@@ -16,7 +16,7 @@ vi.mock("posthog-js", () => ({ default: { capture: vi.fn(), init: vi.fn() } }));
 const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 
 function visible(html: string) {
-  return html.replaceAll("&#x27;", "'");
+  return html.replaceAll("&#x27;", "'").replaceAll("&amp;", "&").replaceAll("&quot;", '"');
 }
 
 function renderPage(path: string) {
@@ -44,18 +44,24 @@ describe("topic pages", () => {
       expect(html).toContain("Illustrative example");
       expect(html).not.toContain("[VERIFY]");
       expect(html).not.toContain("—");
-      expect(html).not.toContain("Bench");
-      expect(html).not.toContain("Pilot");
-      expect(html).not.toMatch(/\$\d/);
+      // Reason: comparison pages name competitors by design, and cite their revenue bands (not prices).
+      if (!page.path.startsWith("/compare/")) {
+        expect(html).not.toContain("Bench");
+        expect(html).not.toContain("Pilot");
+        expect(html).not.toMatch(/\$\d/);
+      }
       for (const faq of page.faqs) {
         expect(html).toContain(faq.q);
         expect(html).toContain(faq.a);
         if (faq.more) expect(html).toContain(`href="${faq.more.href}"`);
       }
       for (const link of page.related) expect(html).toContain(`href="${link.href}"`);
-      const script = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
-      expect(script?.[1]).toBeTruthy();
-      expect(JSON.parse(script?.[1] ?? "")).toEqual(faqPageJsonLd(page.faqs, ORGANIZATION_ID));
+      const scripts = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
+      const faqPage = scripts.filter((node) => node["@type"] === "FAQPage");
+      expect(faqPage).toEqual([faqPageJsonLd(page.faqs, ORGANIZATION_ID)]);
+      if (page.article) {
+        expect(scripts.find((node) => node["@type"] === "Article")).toMatchObject({ headline: page.h1, datePublished: page.article.datePublished });
+      }
     });
   }
 

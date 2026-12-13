@@ -1,0 +1,191 @@
+WEBVTT
+
+00:00.680 --> 00:03.442
+You can now build your own automations
+in Porter.
+
+00:03.612 --> 00:06.857
+Just tell Porter what you want, in plain
+English.
+
+00:07.042 --> 00:07.974
+I'll show you how.
+
+00:08.143 --> 00:10.752
+Click the sparkle in the top right.
+
+00:10.951 --> 00:13.046
+Now, imagine it's Monday morning.
+
+00:13.216 --> 00:15.597
+You're about to sit down with your sales
+team.
+
+00:15.766 --> 00:17.914
+Here's what you could ask for.
+
+00:18.116 --> 00:20.720
+Every Monday at eight, send me the
+invoices that are more than thirty days
+
+00:20.720 --> 00:23.323
+overdue.
+
+00:23.493 --> 00:28.278
+Check our deposits first, so I don't
+call anyone who's already paid.
+
+00:28.491 --> 00:29.274
+That's it.
+
+00:29.444 --> 00:33.487
+You decide what to check, when to run
+it, and who gets the result.
+
+00:33.656 --> 00:37.633
+And you can build around the data you've
+already connected to Porter.
+
+00:37.849 --> 00:39.733
+You can also start with a template.
+
+00:39.902 --> 00:43.019
+Open Automations, and you'll see the
+library.
+
+00:43.205 --> 00:44.666
+Let's set one up together.
+
+00:44.835 --> 00:47.801
+I'll choose Unusual transaction alert.
+
+00:47.989 --> 00:51.026
+This one looks for things like a
+duplicate payment, or a purchase on the
+
+00:51.026 --> 00:54.064
+company card that might have been
+personal.
+
+00:54.233 --> 00:57.071
+By default, it checks twice a day.
+
+00:57.265 --> 00:58.578
+I'd like to change that.
+
+00:58.747 --> 01:03.007
+I'll open Porter AI, and ask how the
+schedule works.
+
+01:03.249 --> 01:06.164
+Now I'll tell it exactly what I want.
+
+01:06.364 --> 01:09.253
+Check once a day, at two in the
+afternoon.
+
+01:09.422 --> 01:11.751
+Only email me if something looks off.
+
+01:11.920 --> 01:14.455
+And include what I usually pay that
+vendor, and the date of the last
+
+01:14.455 --> 01:16.989
+charge.
+
+01:17.222 --> 01:18.894
+Here's what Porter proposes.
+
+01:19.064 --> 01:22.186
+I'll check the time, the recipient, and
+the instructions.
+
+01:22.355 --> 01:24.363
+Then I'll approve it.
+
+01:24.585 --> 01:26.628
+Under Custom, there's my new check.
+
+01:26.797 --> 01:27.750
+I'll turn it on.
+
+01:27.919 --> 01:32.076
+And if I want to try it first, I can
+click Run now.
+
+01:32.304 --> 01:34.124
+Here's what an alert can look like.
+
+01:34.294 --> 01:35.585
+See that first line?
+
+01:35.754 --> 01:37.998
+Six hundred and forty dollars.
+
+01:38.167 --> 01:40.464
+The usual charge is four hundred.
+
+01:40.633 --> 01:43.771
+That's enough to know which invoice to
+pull up.
+
+01:43.988 --> 01:47.213
+Back in the library, here's another way
+to do this.
+
+01:47.386 --> 01:50.095
+Vendor price check looks at the price
+per item.
+
+01:50.264 --> 01:53.555
+So if your produce bill went up, you can
+tell whether you bought more
+
+01:53.555 --> 01:56.845
+cases, or paid more per case.
+
+01:57.048 --> 02:01.059
+For a Monday morning overview, try the
+weekly owner digest.
+
+02:01.228 --> 02:06.895
+Cash, bills coming due, and money to
+collect, all in one email.
+
+02:07.100 --> 02:10.825
+If you run several locations, open
+Revenue drop alert.
+
+02:10.995 --> 02:15.865
+You can ask Porter to compare each store
+with its own typical Tuesday.
+
+02:16.066 --> 02:19.844
+Missing receipt chaser goes straight to
+the person who used the card.
+
+02:20.013 --> 02:24.111
+They can reply with a photo, and you see
+what's still missing.
+
+02:24.324 --> 02:26.197
+And remember that Monday meeting?
+
+02:26.367 --> 02:28.113
+There's a template for that, too.
+
+02:28.282 --> 02:31.753
+AR and collections checks overdue
+invoices against deposits and drafts
+
+02:31.753 --> 02:35.223
+follow-ups for you to review.
+
+02:35.432 --> 02:40.386
+Pick a template, or open Porter AI and
+start with a request of your own.
+
+02:40.581 --> 02:42.603
+What would you like Porter to do every
+week?

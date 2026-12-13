@@ -100,9 +100,9 @@ function ReleaseDetail({ release }: { release?: Release }) {
               onPlay={() => trackMarketingEvent("whats_new_video_play", { slug: release.slug })}
             >
               <source src={release.video.mp4} type="video/mp4" />
-              <track kind="captions" src={release.video.captions} srcLang="en" label="English" default />
+              <track kind="captions" src={release.video.captions} srcLang="en" label="English" default={release.slug !== "automation-library"} />
             </video>
-            <figcaption>{release.videoNote ?? "Shown on a demo company with illustrative data."}</figcaption>
+            {release.slug !== "automation-library" && <figcaption>{release.videoNote ?? "Shown on a demo company with illustrative data."}</figcaption>}
           </figure>
           <section className="wn-what" aria-labelledby="wn-what">
             <div className="wn-what__copy">

@@ -30,21 +30,21 @@ export type Release = {
 export const RELEASES: Release[] = [
   {
     slug: "automation-library",
-    title: "Introducing the Automation Library",
+    title: "Introducing Automations in Porter",
     date: "2026-12-13",
     label: "New in Porter",
-    dek: "You can now build your own automations in Porter using plain English. Start with a template or tell Porter AI what you want it to do with the data you’ve connected. Watch the video to see how to customize a template, turn it on and run it.",
+    dek: "Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.",
     video: {
-      mp4: "/whats-new/automation-library/automation-library.mp4",
-      poster: "/whats-new/automation-library/automation-library-poster.jpg",
-      captions: "/whats-new/automation-library/automation-library.vtt",
+      mp4: "/whats-new/automation-library/porter-automations.mp4",
+      poster: "/whats-new/automation-library/porter-automations-poster.jpg",
+      captions: "/whats-new/automation-library/porter-automations.vtt",
       width: 1920,
       height: 1080,
       durationSeconds: 170,
     },
     videoNote: "Filmed in a demo company with waiting time shortened. The email is a separate test with fictional purchases. The recorded check returned incomplete results.",
-    headings: { summary: "The templates are just a starting point.", benefits: "Six templates you can make your own", try: "Two ways to get started with Porter AI", path: "What to do next" },
-    summary: "Every owner has a different Monday morning routine. You might want a list of overdue invoices before your sales meeting. Another owner might need to know which stores had a slow weekend. Open Automations and choose Library to find a starting point. If you don’t see what you need, describe it to Porter AI from scratch. You can build your own automations around any data Porter has access to.",
+    headings: { summary: "“Can you send me this every Monday?”", benefits: "Six examples you can make your own", try: "Two ways to get started with Porter AI", path: "What to do next" },
+    summary: "Ask Porter the same way you’d ask someone on your team. Include the details that matter to you, like checking deposits before putting a customer on your collections list. As long as Porter has the data, you can build your own automations from scratch. If you’d like a starting point, open the Automation Library and tell Porter AI how to change a template.",
     compare: {
       without: ["Pull the same reports every week", "Check what changed", "Send the team an update"],
       with: ["Tell Porter what to check and when", "Review the instructions and recipients", "Turn it on or select Run now to try it"],
@@ -58,8 +58,8 @@ export const RELEASES: Release[] = [
       { title: "AR and collections", body: "See unpaid invoices by age, check for deposits that may already cover them and review draft follow-ups. Confirm the payment status and recipient before sending." },
     ],
     examples: [
-      { question: "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer.", path: ["Open Weekly owner digest", "Select the sparkle", "Review your changes", "Turn it on"] },
       { question: "Every Monday, compare weekend sales at each store with the previous four weekends. Email me only if a store is down more than 15%. Include the dollar difference.", path: ["Open Porter AI", "Describe your custom check", "Review the setup", "Select Run now"] },
+      { question: "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer.", path: ["Open Weekly owner digest", "Select the sparkle", "Review your changes", "Turn it on"] },
     ],
     useCaseSlug: "set-a-policy-once",
   },

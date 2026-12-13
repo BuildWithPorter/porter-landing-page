@@ -1190,19 +1190,19 @@ Source: https://buildwithporter.com/design
 
 > New in Porter: product releases, what each one does, and how it helps you run your finances.
 
-- [Introducing the Automation Library](https://buildwithporter.com/whats-new/automation-library) (2026-12-13): You can now build your own automations in Porter using plain English. Start with a template or tell Porter AI what you want it to do with the data you’ve connected. Watch the video to see how to customize a template, turn it on and run it.
+- [Introducing Automations in Porter](https://buildwithporter.com/whats-new/automation-library) (2026-12-13): Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.
 - [Ask Porter where anything is. It takes you there.](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way) (2026-12-03): Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
 
 Source: https://buildwithporter.com/whats-new
 
 ---
 
-# Introducing the Automation Library
+# Introducing Automations in Porter
 
-You can now build your own automations in Porter using plain English. Start with a template or tell Porter AI what you want it to do with the data you’ve connected. Watch the video to see how to customize a template, turn it on and run it.
+Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.
 
 ## What it does
-Every owner has a different Monday morning routine. You might want a list of overdue invoices before your sales meeting. Another owner might need to know which stores had a slow weekend. Open Automations and choose Library to find a starting point. If you don’t see what you need, describe it to Porter AI from scratch. You can build your own automations around any data Porter has access to.
+Ask Porter the same way you’d ask someone on your team. Include the details that matter to you, like checking deposits before putting a customer on your collections list. As long as Porter has the data, you can build your own automations from scratch. If you’d like a starting point, open the Automation Library and tell Porter AI how to change a template.
 
 Without Porter: Pull the same reports every week, Check what changed, Send the team an update.
 With Porter: Tell Porter what to check and when, Review the instructions and recipients, Turn it on or select Run now to try it.
@@ -1216,10 +1216,10 @@ With Porter: Tell Porter what to check and when, Review the instructions and rec
 - **AR and collections.** See unpaid invoices by age, check for deposits that may already cover them and review draft follow-ups. Confirm the payment status and recipient before sending.
 
 ## Try it
-- "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer." Porter takes you to Open Weekly owner digest, then Select the sparkle, then Review your changes, then Turn it on.
 - "Every Monday, compare weekend sales at each store with the previous four weekends. Email me only if a store is down more than 15%. Include the dollar difference." Porter takes you to Open Porter AI, then Describe your custom check, then Review the setup, then Select Run now.
+- "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer." Porter takes you to Open Weekly owner digest, then Select the sparkle, then Review your changes, then Turn it on.
 
-[Watch the video](https://buildwithporter.com/whats-new/automation-library/automation-library.mp4)
+[Watch the video](https://buildwithporter.com/whats-new/automation-library/porter-automations.mp4)
 
 [See everything new in Porter](https://buildwithporter.com/whats-new)
 

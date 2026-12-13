@@ -1219,7 +1219,7 @@ With Porter: Tell Porter what to check and when, Review the instructions and rec
 - "Every Monday, compare weekend sales at each store with the previous four weekends. Email me only if a store is down more than 15%. Include the dollar difference." Porter takes you to Open Porter AI, then Describe your custom check, then Review the setup, then Select Run now.
 - "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer." Porter takes you to Open Weekly owner digest, then Select the sparkle, then Review your changes, then Turn it on.
 
-[Watch the video](https://buildwithporter.com/whats-new/automation-library/porter-automations.mp4)
+[Watch the video](https://buildwithporter.com/whats-new/automation-library/automations-launch.mp4)
 
 [See everything new in Porter](https://buildwithporter.com/whats-new)
 

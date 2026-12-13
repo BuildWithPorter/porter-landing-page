@@ -35,14 +35,13 @@ export const RELEASES: Release[] = [
     label: "New in Porter",
     dek: "Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.",
     video: {
-      mp4: "/whats-new/automation-library/porter-automations.mp4",
-      poster: "/whats-new/automation-library/porter-automations-poster.jpg",
-      captions: "/whats-new/automation-library/porter-automations.vtt",
+      mp4: "/whats-new/automation-library/automations-launch.mp4",
+      poster: "/whats-new/automation-library/automations-launch.jpg",
+      captions: "/whats-new/automation-library/automations-launch.vtt",
       width: 1920,
       height: 1080,
-      durationSeconds: 170,
+      durationSeconds: 166,
     },
-    videoNote: "Filmed in a demo company with waiting time shortened. The email is a separate test with fictional purchases. The recorded check returned incomplete results.",
     headings: { summary: "“Can you send me this every Monday?”", benefits: "Six examples you can make your own", try: "Two ways to get started with Porter AI", path: "What to do next" },
     summary: "Ask Porter the same way you’d ask someone on your team. Include the details that matter to you, like checking deposits before putting a customer on your collections list. As long as Porter has the data, you can build your own automations from scratch. If you’d like a starting point, open the Automation Library and tell Porter AI how to change a template.",
     compare: {

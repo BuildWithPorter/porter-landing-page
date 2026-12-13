@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00.400 --> 00:02.950
+Introducing Automations in Porter.
+
+00:03.000 --> 00:05.320
+Now you can tell Porter what you want to automate,
+
+00:05.370 --> 00:06.740
+in plain English.
+
+00:06.790 --> 00:09.470
+Think about the last time you asked someone on your team,
+
+00:09.520 --> 00:11.660
+“Can you send me this every Monday?”
+
+00:11.710 --> 00:14.570
+Open Porter AI and ask the same way.
+
+00:14.620 --> 00:16.000
+“Before our Monday meeting,
+
+00:16.050 --> 00:19.280
+show me which customers are more than 30 days late.
+
+00:19.330 --> 00:20.500
+Check the deposits first,
+
+00:20.550 --> 00:23.170
+so I don’t call somebody who’s already paid.”
+
+00:23.220 --> 00:24.570
+That’s your starting point.
+
+00:24.620 --> 00:25.850
+If Porter has the data,
+
+00:25.900 --> 00:28.580
+you can build your own automations around it.
+
+00:28.630 --> 00:29.830
+Here’s how it works.
+
+00:29.880 --> 00:31.350
+Tell Porter what to check,
+
+00:31.400 --> 00:32.380
+when to run it,
+
+00:32.430 --> 00:33.960
+and what you want to get back.
+
+00:34.010 --> 00:37.810
+Open Automations and choose Unusual transaction alert.
+
+00:37.860 --> 00:40.080
+It checks for things like a new payee,
+
+00:40.130 --> 00:43.070
+a duplicate charge, or a purchase on the company card
+
+00:43.120 --> 00:44.640
+that might have been personal.
+
+00:44.690 --> 00:46.270
+It asks you first.
+
+00:46.320 --> 00:49.320
+The alert itself never changes your books.
+
+00:49.370 --> 00:51.420
+The default is twice a day.
+
+00:51.470 --> 00:54.250
+Nine in the morning and four in the afternoon.
+
+00:54.300 --> 00:56.020
+See the sparkle in the corner?
+
+00:56.070 --> 00:58.720
+Click it and ask Porter how the alert works.
+
+00:58.770 --> 01:01.320
+You can even ask what schedules are possible.
+
+01:01.370 --> 01:03.030
+Let’s make our own version.
+
+01:03.080 --> 01:06.090
+Here, I’m asking for a daily check at two.
+
+01:06.140 --> 01:08.610
+Only email me if something looks unusual.
+
+01:08.660 --> 01:11.750
+Include what I usually pay and when I last paid it.
+
+01:11.800 --> 01:13.250
+Porter shows me the plan.
+
+01:13.300 --> 01:14.830
+I review it, approve it,
+
+01:14.880 --> 01:15.980
+and turn it on.
+
+01:16.030 --> 01:17.460
+I can even run it right now.
+
+01:17.510 --> 01:19.480
+Our check returned no charges,
+
+01:19.530 --> 01:21.450
+so let’s look at a separate test email
+
+01:21.500 --> 01:23.430
+with two fictional examples.
+
+01:23.480 --> 01:26.350
+Northview usually charges $400.
+
+01:26.400 --> 01:28.260
+This time, it’s $640.
+
+01:28.310 --> 01:31.350
+And Cedar Studio appears twice on the same day.
+
+01:31.400 --> 01:33.160
+That’s the question worth asking.
+
+01:33.210 --> 01:35.680
+Did we mean to pay twice?
+
+01:35.730 --> 01:37.250
+Want a little inspiration?
+
+01:37.300 --> 01:39.070
+We’ve included a library of templates
+
+01:39.120 --> 01:40.900
+you can change in your own words.
+
+01:40.950 --> 01:43.250
+What else would you want Porter to catch?
+
+01:43.300 --> 01:44.900
+A restaurant owner asked us
+
+01:44.950 --> 01:46.890
+if the price of produce was creeping up.
+
+01:46.940 --> 01:49.760
+Vendor price check compares the price per item
+
+01:49.810 --> 01:52.260
+on a supplier invoice with what you agreed to pay,
+
+01:52.310 --> 01:54.230
+or what you’ve paid recently.
+
+01:54.280 --> 01:56.900
+Catch the increase before you pay the bill.
+
+01:56.950 --> 01:59.240
+On Monday morning, the weekly owner digest
+
+01:59.290 --> 02:01.690
+puts your cash, upcoming bills,
+
+02:01.740 --> 02:04.550
+and money to collect in one short list.
+
+02:04.600 --> 02:07.130
+What’s the first thing you need to do this week?
+
+02:07.180 --> 02:09.000
+If you run several locations,
+
+02:09.050 --> 02:11.560
+a slow Tuesday can hide in a healthy month.
+
+02:11.610 --> 02:14.250
+Revenue drop alert looks for a meaningful change
+
+02:14.300 --> 02:16.190
+and helps you see where to investigate.
+
+02:16.240 --> 02:18.330
+And then there’s the receipt chase.
+
+02:18.380 --> 02:20.560
+One of our restaurant customers wanted us
+
+02:20.610 --> 02:22.830
+to go straight to the person who used the card.
+
+02:22.880 --> 02:25.820
+Missing receipt chaser asks the cardholder for a photo
+
+02:25.870 --> 02:28.580
+and gives the owner a summary of what’s still missing.
+
+02:28.630 --> 02:31.460
+For a recruiting firm, the weekly question was,
+
+02:31.510 --> 02:33.360
+who still owes us money?
+
+02:33.410 --> 02:37.190
+AR and collections groups overdue invoices by age,
+
+02:37.240 --> 02:39.850
+looks for payments that might already be in the bank,
+
+02:39.900 --> 02:42.150
+and drafts follow-ups for review.
+
+02:42.200 --> 02:44.030
+Or start from scratch.
+
+02:44.080 --> 02:46.400
+What would you like Porter to do for you every week?

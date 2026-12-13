@@ -1,5 +1,5 @@
 // What's New: Porter's product release notes. One entry per release, newest first.
-// Copy follows the site rules in CLAUDE.md (no AI or automation wording, operator language, no em dashes).
+// Copy follows the site rules in CLAUDE.md (use approved product names, operator language, no em dashes).
 
 export type ReleaseBenefit = { title: string; body: string };
 export type ReleaseExample = { question: string; path: string[] };
@@ -30,24 +30,24 @@ export type Release = {
 export const RELEASES: Release[] = [
   {
     slug: "automation-library",
-    title: "Why wait for a statement to find a $2,000 charge?",
+    title: "Introducing Automations in Porter",
     date: "2026-12-13",
-    label: "Automations / Library",
-    dek: "A restaurant owner usually paid about $80 in processing fees. The time she was charged more than $2,000, she found out weeks later. Now you can ask Porter to flag a jump like that the day it happens.",
+    label: "New in Porter",
+    dek: "Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.",
     video: {
-      mp4: "/whats-new/automation-library/automation-library.mp4",
-      poster: "/whats-new/automation-library/automation-library-poster.jpg",
-      captions: "/whats-new/automation-library/automation-library.vtt",
+      mp4: "/whats-new/automation-library/porter-automations.mp4",
+      poster: "/whats-new/automation-library/porter-automations-poster.jpg",
+      captions: "/whats-new/automation-library/porter-automations.vtt",
       width: 1920,
       height: 1080,
       durationSeconds: 170,
     },
     videoNote: "Filmed in a demo company with waiting time shortened. The email is a separate test with fictional purchases. The recorded check returned incomplete results.",
-    headings: { summary: "What would you want to know today?", benefits: "What can Porter check for you?", try: "Set up your first spending alert.", path: "Your next steps" },
-    summary: "If a supplier raises the price of a case of tomatoes, you want to know before you pay the invoice. If a cook forgets a receipt, you may just want someone to ask the cook for it. That’s why we left the choice to you. Open Automations and choose Library. Pick a check, tell Porter who should hear about it and decide how often it should run.",
+    headings: { summary: "“Can you send me this every Monday?”", benefits: "Six examples you can make your own", try: "Two ways to get started with Porter AI", path: "What to do next" },
+    summary: "Ask Porter the same way you’d ask someone on your team. Include the details that matter to you, like checking deposits before putting a customer on your collections list. As long as Porter has the data, you can build your own automations from scratch. If you’d like a starting point, open the Automation Library and tell Porter AI how to change a template.",
     compare: {
-      without: ["Wait for the statement", "Look up what you usually pay", "Track down the last charge"],
-      with: ["Choose a check from the library", "Set the schedule and details in chat", "Review the alert when something looks off"],
+      without: ["Pull the same reports every week", "Check what changed", "Send the team an update"],
+      with: ["Tell Porter what to check and when", "Review the instructions and recipients", "Turn it on or select Run now to try it"],
     },
     benefits: [
       { title: "Unusual transaction alert", body: "Spot a new payee, a possible duplicate or a jump in a regular charge. If a purchase looks personal, Porter asks you to confirm. The alert leaves your books untouched." },
@@ -58,8 +58,8 @@ export const RELEASES: Release[] = [
       { title: "AR and collections", body: "See unpaid invoices by age, check for deposits that may already cover them and review draft follow-ups. Confirm the payment status and recipient before sending." },
     ],
     examples: [
-      { question: "How does the unusual transaction alert work, and what can I change?", path: ["Open Unusual transaction alert", "Select the sparkle", "Review 9 a.m. and 4 p.m.", "Confirm your time zone"] },
-      { question: "Use the unusual transaction alert template to create My spend check. Run daily at 2 PM Eastern. Include the usual vendor amount and last charge date. Email only me. Keep it off until I review it.", path: ["Review time and recipients", "Approve the copy", "Open Custom and turn it on", "Select Run now"] },
+      { question: "Every Monday, compare weekend sales at each store with the previous four weekends. Email me only if a store is down more than 15%. Include the dollar difference.", path: ["Open Porter AI", "Describe your custom check", "Review the setup", "Select Run now"] },
+      { question: "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer.", path: ["Open Weekly owner digest", "Select the sparkle", "Review your changes", "Turn it on"] },
     ],
     useCaseSlug: "set-a-policy-once",
   },

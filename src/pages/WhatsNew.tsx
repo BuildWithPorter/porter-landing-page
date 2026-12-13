@@ -102,12 +102,12 @@ function ReleaseDetail({ release }: { release?: Release }) {
               <source src={release.video.mp4} type="video/mp4" />
               <track kind="captions" src={release.video.captions} srcLang="en" label="English" default />
             </video>
-            <figcaption>Shown on a demo company with illustrative data.</figcaption>
+            <figcaption>{release.videoNote ?? "Shown on a demo company with illustrative data."}</figcaption>
           </figure>
           <section className="wn-what" aria-labelledby="wn-what">
             <div className="wn-what__copy">
               <MicroLabel>What it does</MicroLabel>
-              <h2 id="wn-what" className="wn-h2">Ask. Porter takes you there.</h2>
+              <h2 id="wn-what" className="wn-h2">{release.headings?.summary ?? "Ask. Porter takes you there."}</h2>
               <p>{release.summary}</p>
             </div>
             <div className="wn-compare" role="group" aria-label="Before and after">
@@ -122,7 +122,7 @@ function ReleaseDetail({ release }: { release?: Release }) {
 
           <section className="wn-benefits" aria-labelledby="wn-benefits">
             <MicroLabel>What it helps you do</MicroLabel>
-            <h2 id="wn-benefits" className="wn-h2">Less searching. More doing.</h2>
+            <h2 id="wn-benefits" className="wn-h2">{release.headings?.benefits ?? "Less searching. More doing."}</h2>
             <ul className="wn-benefits__grid">
               {release.benefits.map((item, i) => (
                 <li key={item.title}><span className="wn-step">{String(i + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.body}</p></li>
@@ -132,12 +132,12 @@ function ReleaseDetail({ release }: { release?: Release }) {
 
           <section className="wn-try" aria-labelledby="wn-try">
             <MicroLabel>Try it</MicroLabel>
-            <h2 id="wn-try" className="wn-h2">Open the chat panel and ask.</h2>
+            <h2 id="wn-try" className="wn-h2">{release.headings?.try ?? "Open the chat panel and ask."}</h2>
             <div className="wn-try__grid">
               {release.examples.map(example => (
                 <div key={example.question} className="wn-example">
                   <div className="wn-example__ask"><span>{example.question}</span><span className="wn-example__send" aria-hidden="true">↑</span></div>
-                  <MicroLabel>Porter takes you to</MicroLabel>
+                  <MicroLabel>{release.headings?.path ?? "Porter takes you to"}</MicroLabel>
                   <ol className="wn-path">
                     {example.path.map((stop, i) => <li key={stop} className={i === example.path.length - 1 ? "is-last" : undefined}><span className="wn-path__stop">{stop}</span>{i < example.path.length - 1 && <span className="wn-path__sep" aria-hidden="true">›</span>}</li>)}
                   </ol>

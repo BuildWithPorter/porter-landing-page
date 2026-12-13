@@ -16,6 +16,8 @@ export type Release = {
   video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number };
   /** Two or three sentences: what the feature does. */
   summary: string;
+  headings?: { summary: string; benefits: string; try: string; path: string };
+  videoNote?: string;
   /** Before and after, as short steps. */
   compare: { without: string[]; with: string[] };
   benefits: ReleaseBenefit[];
@@ -26,6 +28,41 @@ export type Release = {
 };
 
 export const RELEASES: Release[] = [
+  {
+    slug: "automation-library",
+    title: "Choose what Porter flags for you.",
+    date: "2026-12-13",
+    label: "Automations / Library",
+    dek: "Pick the financial checks you want Porter to run, from unusual card charges to overdue invoices. Tell Porter what matters and when you want to hear about it.",
+    video: {
+      mp4: "/whats-new/automation-library/automation-library.mp4",
+      poster: "/whats-new/automation-library/automation-library-poster.jpg",
+      captions: "/whats-new/automation-library/automation-library.vtt",
+      width: 1920,
+      height: 1080,
+      durationSeconds: 170,
+    },
+    videoNote: "Filmed in a demo company with waiting time shortened. The email is a separate test with fictional purchases. The recorded check returned incomplete results.",
+    headings: { summary: "An $80 fee jumped above $2,000.", benefits: "Six checks to start with.", try: "Open Automations, choose Library and select Unusual transaction alert.", path: "Your next steps" },
+    summary: "A restaurant owner spotted the charge weeks later on a statement. She wanted a heads-up the day it happened. Another owner wanted receipt requests to go straight to the person who used the card. We built checks like these one customer at a time. Now you can choose the ones that matter to you and leave the rest off.",
+    compare: {
+      without: ["Wait for the statement", "Look up what you usually pay", "Track down the last charge"],
+      with: ["Choose a check from the library", "Set the schedule and details in chat", "Review the alert when something looks off"],
+    },
+    benefits: [
+      { title: "Unusual transaction alert", body: "Spot a new payee, a possible duplicate or a jump in a regular charge. If a purchase looks personal, Porter asks you to confirm. The alert leaves your books untouched." },
+      { title: "Vendor price check", body: "Did you buy more cases or pay more per case? Compare the unit price on a supplier invoice with the agreed or recent price before paying." },
+      { title: "Weekly owner digest", body: "Start Monday with cash, card balances, bills coming due and money to collect. Figures are preliminary while the books are open." },
+      { title: "Revenue drop alert", body: "Compare a Tuesday with typical Tuesdays. The default threshold is a 20% decline. Check data coverage and see which location, channel or customer changed where the data allows." },
+      { title: "Missing receipt chaser", body: "The Wednesday check looks for eligible card purchases over $75 missing a receipt for at least two days. Cardholders can reply with a photo. You get the remaining list." },
+      { title: "AR and collections", body: "See unpaid invoices by age, check for deposits that may already cover them and review draft follow-ups. Confirm the payment status and recipient before sending." },
+    ],
+    examples: [
+      { question: "How does this alert work, and what can I change?", path: ["Select the sparkle", "Check the default times of 9 a.m. and 4 p.m.", "Confirm your time zone"] },
+      { question: "Use the unusual transaction alert template to create My spend check. Run daily at 2 PM Eastern. Include the usual vendor amount and last charge date. Email only me. Keep it off until I review it.", path: ["Review the time, recipients and instructions", "Approve the copy", "Open Custom and turn it on", "Select Run now and check the result"] },
+    ],
+    useCaseSlug: "set-a-policy-once",
+  },
   {
     slug: "ask-porter-shows-you-the-way",
     title: "Ask Porter where anything is. It takes you there.",

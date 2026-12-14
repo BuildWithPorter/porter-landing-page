@@ -23,7 +23,7 @@ test("the audit retains scheduling while the landing page invites a conversation
   // has a separately designed scheduling flow that still uses the shared event URL.
   assert.match(calendly, new RegExp(`export const PORTER_DEMO_CALENDLY_URL = "${MICHAEL_EVENT}"`));
   assert.doesNotMatch(nav, /PORTER_DEMO_CALENDLY_URL|openCalendlyPopup/);
-  assert.match(nav, /Talk to Porter/);
+  assert.match(nav, /Book a call/);
   assert.match(audit, /PORTER_DEMO_CALENDLY_URL/);
   assert.doesNotMatch(nav, /https:\/\/calendly\.com\//);
   assert.doesNotMatch(audit, /https:\/\/calendly\.com\//);

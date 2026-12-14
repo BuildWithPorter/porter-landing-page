@@ -324,7 +324,7 @@ function WaitlistDialog({
           <>
             <div className="wd__eyebrow">Get in touch</div>
             <h2 id="wd-title" className="wd__title">
-              {multiEntity ? "Get a multi-entity recommendation." : action === "book_demo" ? "Book a Porter demo." : "Talk to Porter."}
+              {multiEntity ? "Get a multi-entity recommendation." : action === "book_demo" ? "Book a Porter demo." : "Book a call."}
             </h2>
             <p className="wd__lede">
               {multiEntity

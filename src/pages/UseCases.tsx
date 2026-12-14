@@ -45,7 +45,7 @@ function UseCaseDetail({ slug }: { slug?: string }) {
         {[["Without Porter",item.before],["With Porter",item.during],["The result",item.result]].map(([label,body]) => <div key={label}><MicroLabel>{label}</MicroLabel><p>{body}</p></div>)}
         {item.id === 17 && <Link className="use-detail__slack" to="/slack">Explore Porter for Slack ↗</Link>}
         {item.release && <Link className="use-detail__slack" to={`/whats-new/${item.release}`}>Read the release note ↗</Link>}
-        <Pill onClick={() => { trackMarketingEvent("use_case_cta_click", { slug: item.slug }); open(); }}>Talk to Porter <span aria-hidden="true">↗</span></Pill>
+        <Pill onClick={() => { trackMarketingEvent("use_case_cta_click", { slug: item.slug }); open(); }}>Book a call <span aria-hidden="true">↗</span></Pill>
       </div></div>
       <nav className="use-detail__neighbors" aria-label="Neighboring use cases"><Link to={`/use-cases/${previous.slug}`}><MicroLabel>← Previous</MicroLabel><span>{previous.title}</span></Link><Link to={`/use-cases/${next.slug}`}><MicroLabel>Next →</MicroLabel><span>{next.title}</span></Link></nav>
     </div><Footer /></main></>;

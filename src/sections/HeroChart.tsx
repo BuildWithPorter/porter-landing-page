@@ -53,7 +53,7 @@ function buildPath(values: number[], width: number, height: number) {
 // Reason (POR-3087): industry pages reuse this hero with their own copy and a
 // CTA straight into the audit. Every prop is optional and the defaults are the
 // homepage's exact markup. Industry pages pass `cta` to send visitors straight
-// into the audit. Without `cta` the hero opens the Talk to Porter form.
+// into the audit. Without `cta` the hero opens the Book a call form.
 // Reason (Ben, 2026-11-02): the homepage hero used to have no button, leaving
 // only the small nav pill above the fold. ChatGPT ad clicks
 // (porter_chatgpt_test_nov26) landed there and none reached the form.
@@ -208,7 +208,7 @@ export function HeroChart({ eyebrow, title, sub, cta }: HeroChartProps = {}) {
             </Pill>
           ) : (
             <Pill variant="primary" size="lg" onClick={open}>
-              Talk to Porter <span aria-hidden="true">↗</span>
+              Book a call <span aria-hidden="true">↗</span>
             </Pill>
           )}
         </div>

@@ -1,5 +1,5 @@
 // What's New: Porter's product release notes. One entry per release, newest first.
-// Copy follows the site rules in CLAUDE.md (no AI or automation wording, operator language, no em dashes).
+// Copy follows the site rules in CLAUDE.md (use approved product names, operator language, no em dashes).
 
 export type ReleaseBenefit = { title: string; body: string };
 export type ReleaseExample = { question: string; path: string[] };
@@ -16,6 +16,8 @@ export type Release = {
   video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number };
   /** Two or three sentences: what the feature does. */
   summary: string;
+  headings?: { summary: string; benefits: string; try: string; path: string };
+  videoNote?: string;
   /** Before and after, as short steps. */
   compare: { without: string[]; with: string[] };
   benefits: ReleaseBenefit[];
@@ -26,6 +28,40 @@ export type Release = {
 };
 
 export const RELEASES: Release[] = [
+  {
+    slug: "automation-library",
+    title: "Introducing Automations in Porter",
+    date: "2026-12-13",
+    label: "New in Porter",
+    dek: "Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.",
+    video: {
+      mp4: "/whats-new/automation-library/automations-launch.mp4",
+      poster: "/whats-new/automation-library/automations-launch.jpg",
+      captions: "/whats-new/automation-library/automations-launch.vtt",
+      width: 1920,
+      height: 1080,
+      durationSeconds: 166,
+    },
+    headings: { summary: "“Can you send me this every Monday?”", benefits: "Six examples you can make your own", try: "Two ways to get started with Porter AI", path: "What to do next" },
+    summary: "Ask Porter the same way you’d ask someone on your team. Include the details that matter to you, like checking deposits before putting a customer on your collections list. As long as Porter has the data, you can build your own automations from scratch. If you’d like a starting point, open the Automation Library and tell Porter AI how to change a template.",
+    compare: {
+      without: ["Pull the same reports every week", "Check what changed", "Send the team an update"],
+      with: ["Tell Porter what to check and when", "Review the instructions and recipients", "Turn it on or select Run now to try it"],
+    },
+    benefits: [
+      { title: "Unusual transaction alert", body: "Spot a new payee, a possible duplicate or a jump in a regular charge. If a purchase looks personal, Porter asks you to confirm. The alert leaves your books untouched." },
+      { title: "Vendor price check", body: "Did you buy more cases or pay more per case? Compare the unit price on a supplier invoice with the agreed or recent price before paying." },
+      { title: "Weekly owner digest", body: "Start Monday with cash, card balances, bills coming due and money to collect. Figures are preliminary while the books are open." },
+      { title: "Revenue drop alert", body: "A busy store can hide a slowdown at another. Porter compares each Tuesday with typical Tuesdays and flags a drop of 20% by default. Check for missing sales data before you act." },
+      { title: "Missing receipt chaser", body: "The Wednesday check looks for eligible card purchases over $75 missing a receipt for at least two days. Cardholders can reply with a photo. You get the remaining list." },
+      { title: "AR and collections", body: "See unpaid invoices by age, check for deposits that may already cover them and review draft follow-ups. Confirm the payment status and recipient before sending." },
+    ],
+    examples: [
+      { question: "Every Monday, compare weekend sales at each store with the previous four weekends. Email me only if a store is down more than 15%. Include the dollar difference.", path: ["Open Porter AI", "Describe your custom check", "Review the setup", "Select Run now"] },
+      { question: "Start with the weekly owner digest. Send it to me every Monday at 8 a.m. Put invoices more than 30 days overdue at the top, grouped by customer.", path: ["Open Weekly owner digest", "Select the sparkle", "Review your changes", "Turn it on"] },
+    ],
+    useCaseSlug: "set-a-policy-once",
+  },
   {
     slug: "ask-porter-shows-you-the-way",
     title: "Ask Porter where anything is. It takes you there.",

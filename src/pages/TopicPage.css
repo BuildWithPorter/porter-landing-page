@@ -568,7 +568,7 @@
   .topic-viz__locations,
   .topic-viz__roles,
   .topic-viz__rail {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .topic-viz__rail::before {
@@ -577,6 +577,7 @@
 
   .site-page__intro.topic-page__hero .section-title {
     max-width: none;
+    overflow-wrap: anywhere;
   }
 
   .topic-page__points {

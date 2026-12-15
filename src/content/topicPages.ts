@@ -34,7 +34,7 @@ export type TopicPage = {
   /** Overrides the closing "Next step" copy. */
   nextStep?: { title: string; body: string };
   /** Guides: author byline and Article JSON-LD. */
-  article?: { author: string; jobTitle: string; datePublished: string };
+  article?: { author: string; jobTitle: string; datePublished: string; byline?: string };
   campaign?: boolean;
   sections: TopicSection[];
   faqs: TopicFaq[];
@@ -1583,7 +1583,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     h1: "How to choose an outsourced bookkeeping firm: a 10-question checklist",
     lede: "Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.",
     intro: ["Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
     sections: [
       {
         kind: "blocks",
@@ -1701,7 +1701,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     h1: "Outsourced bookkeeping vs in-house vs software: which fits your business?",
     lede: "Software is enough when your books are simple and someone on your team reviews them every month. An in-house bookkeeper fits when volume or daily judgment calls justify a dedicated person. Outsourced bookkeeping fits when you want a closed month on a schedule without hiring, and a managed finance service, a finance team plus software like Porter (buildwithporter.com), fits when you also need payroll oversight, several entities or reporting someone can explain.",
     intro: ["Most owners do not choose between these options on purpose. They start with software because it is quick, hire someone when it gets messy, and look for an outside firm when that person leaves or the business outgrows them. This guide lays the three options side by side so you can choose before the books force the decision.\n"],
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
     sections: [
       {
         kind: "blocks",
@@ -1814,7 +1814,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     h1: "What should you look for in outsourced accounting for a multi-entity company?",
     lede: "Look for a provider that keeps separate books for each entity, records and reconciles money moving between them, produces a consolidated view with that activity removed, and gives you someone who can interpret the numbers. Bookkeeping covers the records. A fractional CFO or controller adds judgment, planning and accountability for the group result. Many multi-entity owners need both, in one place.",
     intro: ["Running several companies makes accounting harder in ways a single-business owner never sees. Each entity needs its own books, but you manage them as one group. Cash moves between them. Different people may have set them up. And the question you actually care about, how is the whole thing doing, has no home in any one file. This guide explains what outsourced accounting should do for a multi-entity business, how it differs from a fractional CFO, and how to choose. It is written by Porter (buildwithporter.com), a finance team plus software, so read it with that in mind. We keep the first half neutral.\n"],
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
     sections: [
       {
         kind: "blocks",
@@ -1886,13 +1886,18 @@ export const TOPIC_PAGES: TopicPage[] = [
   },
 ];
 
+// Reason: batch 2 guides (Michael's Docs, Dec 13) carry the CFO Playbook byline; earlier guides keep the role byline.
+export function articleByline(article: NonNullable<TopicPage["article"]>): string {
+  return article.byline ?? `By ${article.author}, ${article.jobTitle} of Porter`;
+}
+
 function absoluteLinks(text: string) {
   return text.replace(/\]\((\/[^)]+)\)/g, `](${ORIGIN}$1)`);
 }
 
 export function topicMarkdownBody(page: TopicPage): string[] {
   const lines: string[] = [];
-  if (page.article) lines.push(`By ${page.article.author}, ${page.article.jobTitle} of Porter`, "");
+  if (page.article) lines.push(articleByline(page.article), "");
   lines.push(page.lede, "");
   for (const paragraph of page.intro ?? []) lines.push(absoluteLinks(paragraph), "");
   for (const section of page.sections) {

@@ -6,11 +6,12 @@ import { WaitlistProvider, useWaitlist } from "../components/WaitlistDialog";
 import { Seo } from "../components/Seo";
 import { FaqCarousel } from "../components/FaqCarousel";
 import { getPostBySlug, getPostsByPillar } from "../blog/posts";
+import { Pill } from "../primitives/Pill";
 import "./BlogPost.css";
 
 // Wraps BlogPost's body so the useWaitlist hook can access the provider
 // context. The provider itself lives one level up in the wrapping tree.
-function FromPorterCta() {
+function FromPorterCta({ talkToPorter = false }: { talkToPorter?: boolean }) {
   const { open } = useWaitlist();
   return (
     <aside className="blog-post__cta">
@@ -18,9 +19,13 @@ function FromPorterCta() {
       <p className="blog-post__cta-body">
         Porter is your finance team. We handle the bookkeeping, AR, AP, payroll, and month-end close, so you can spend your time on the business. And because Porter runs on modern software with full context about your books, you can ask any question about your numbers 24/7 (from the app, Slack, Claude, or email) and get an answer in seconds instead of waiting a week for your bookkeeper to reply.
       </p>
-      <button type="button" className="blog-post__cta-link" onClick={open}>
-        Sign up →
-      </button>
+      {talkToPorter ? (
+        <Pill variant="primary" onClick={() => open()}>Talk to Porter</Pill>
+      ) : (
+        <button type="button" className="blog-post__cta-link" onClick={open}>
+          Sign up →
+        </button>
+      )}
     </aside>
   );
 }
@@ -141,7 +146,7 @@ export function BlogPost() {
                 </section>
               ) : null}
 
-              <FromPorterCta />
+              <FromPorterCta talkToPorter={post.cta === "talk-to-porter"} />
             </div>
 
             {post.tocSections && post.tocSections.length > 0 ? (

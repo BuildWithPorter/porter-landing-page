@@ -32,6 +32,7 @@ describe("content batch 2", () => {
     const page = TOPIC_PAGES.find((item) => item.path === path);
     expect(page?.title).toBe(title);
     expect(page?.article?.author).toBe("Michael Fajardo");
+    expect(page?.article?.byline).toBe("By Michael Fajardo, The CFO Playbook");
     expect(page?.faqs).toHaveLength(5);
     expect(page?.description.length).toBeLessThanOrEqual(160);
   });
@@ -40,9 +41,14 @@ describe("content batch 2", () => {
     const post = getPostBySlug(slug);
     expect(post?.seoTitle).toBe(seoTitle);
     expect(post?.author).toBe("Michael Fajardo");
+    expect(post?.cta).toBe("talk-to-porter");
     expect(post?.faqs).toHaveLength(5);
     expect(post?.description.length).toBeLessThanOrEqual(160);
     expect(post?.rawBody).not.toContain("http:///");
+  });
+
+  it("keeps earlier posts on the existing closing box", () => {
+    expect(getPostBySlug("when-does-a-small-business-need-a-cfo")?.cta).toBeUndefined();
   });
 
   it("lists every new URL in the sitemap and llms.txt", () => {

@@ -6,6 +6,7 @@ date: "2026-12-14"
 dateModified: "2026-12-14"
 description: "How to keep books for a restaurant group: POS-to-bank matching, delivery payouts, tips, prime cost by location and one consolidated view."
 summary: "Keep each location's books separate and consistent, match POS sales to bank deposits every week, split delivery-app payouts into sales and fees, record tips as money owed to staff, and measure prime cost by location on a weekly cadence. Then roll the locations into one consolidated view with transfers between your companies removed. The work is not complicated, but it is relentless, and it breaks when each location does it differently."
+cta: "talk-to-porter"
 pillar: "bookkeeping"
 author: "Michael Fajardo"
 tags: ["restaurant bookkeeping services", "restaurant accounting for multiple locations", "prime cost"]

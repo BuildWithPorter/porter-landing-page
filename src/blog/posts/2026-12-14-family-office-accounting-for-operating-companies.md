@@ -6,6 +6,7 @@ date: "2026-12-14"
 dateModified: "2026-12-14"
 description: "What a family office that owns operating businesses needs from its accounting: entity books, consolidation, principal reporting and CPA handoff."
 summary: "A family office that owns operating companies needs three things from accounting: clean, current books for every entity, one consolidated view of the group with activity between entities removed, and a reporting package the principals can read without a finance degree. Investment, trust and personal tax work is a different job and usually sits with other specialists. The gap most offices feel is the operating-company side, where each business keeps its books its own way."
+cta: "talk-to-porter"
 pillar: "bookkeeping"
 author: "Michael Fajardo"
 tags: ["family office accounting", "family office bookkeeping for operating companies", "holding company with several LLCs"]

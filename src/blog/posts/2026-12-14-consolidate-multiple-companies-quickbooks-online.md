@@ -6,10 +6,11 @@ date: "2026-12-14"
 dateModified: "2026-12-14"
 description: "Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files."
 summary: "Keep a separate QuickBooks Online file for each company, record money that moves between them as due to and due from balances, reconcile those balances every month, and then combine the companies' reports with the intercompany balances removed. Do the combining in a spreadsheet, a reporting add-on or a multi-entity system, because separate QuickBooks Online companies do not add themselves together. The mistake to avoid is counting the same money twice."
+cta: "talk-to-porter"
 pillar: "quickbooks"
 author: "Michael Fajardo"
 tags: ["how to consolidate multiple entities in QuickBooks Online", "intercompany transactions", "multi-entity accounting"]
-faqs: [{"q":"Can QuickBooks Online consolidate multiple companies?","a":"Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a multi-entity tier, so check its current documentation for what your plan includes."},{"q":"What are due to and due from accounts?","a":"They are balance sheet accounts that track money one company owes another. The company that is owed holds a Due from account, and the company that owes holds a matching Due to account. Both should always agree."},{"q":"What is an intercompany elimination?","a":"It is an entry on the consolidation that removes balances and transactions between companies in the group, so the group's statements show only dealings with outside parties."},{"q":"How often should intercompany balances be reconciled?","a":"Monthly at a minimum, after each company closes. Groups with many transactions between entities often reconcile more often so differences are caught while records are fresh."},{"q":"Do I need a firm to consolidate my companies?","a":"Not always. Two simple entities can be consolidated by an owner with a spreadsheet and a clear process. A firm helps when entities multiply, books are behind, or outside parties need consolidated statements on a schedule."}]
+faqs: [{"q":"Can QuickBooks Online consolidate multiple companies?","a":"Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes."},{"q":"What are due to and due from accounts?","a":"They are balance sheet accounts that track money one company owes another. The company that is owed holds a Due from account, and the company that owes holds a matching Due to account. Both should always agree."},{"q":"What is an intercompany elimination?","a":"It is an entry on the consolidation that removes balances and transactions between companies in the group, so the group's statements show only dealings with outside parties."},{"q":"How often should intercompany balances be reconciled?","a":"Monthly at a minimum, after each company closes. Groups with many transactions between entities often reconcile more often so differences are caught while records are fresh."},{"q":"Do I need a firm to consolidate my companies?","a":"Not always. Two simple entities can be consolidated by an owner with a spreadsheet and a clear process. A firm helps when entities multiply, books are behind, or outside parties need consolidated statements on a schedule."}]
 ---
 If you own two or more companies, you have probably tried to answer a simple question: how is the whole group doing? And found that the answer lives in three places that do not add up. This guide shows the standard way to record intercompany activity and consolidate, in plain steps. It is general accounting practice and works whether you do it yourself or have a firm do it. Porter (buildwithporter.com), a finance team plus software, does this for [multi-entity](/multi-entity) groups, and we note below where a firm helps.
 
@@ -23,7 +24,7 @@ Example: Company A lends Company B money. In A's books, that is a receivable. In
 
 In most cases, yes. Each legal entity should have its own bank accounts and its own set of books. That keeps liability, tax filings and ownership clean.
 
-Standard QuickBooks Online plans treat each company as a separate file. Intuit also offers a multi-entity product at a higher tier, and add-ons exist for reporting across files. Check Intuit's current documentation for what your plan includes, because product tiers change.
+Standard QuickBooks Online plans treat each company as a separate file. Intuit also offers a separate multi-entity product, and add-ons exist for reporting across files. Check Intuit's current documentation for what your plan includes, because product tiers change.
 
 The alternative of tracking several businesses inside one file with classes or locations works for divisions of one legal entity. It is not a substitute for separate entities that have their own owners, lenders or tax filings.
 
@@ -74,6 +75,8 @@ You have three broad choices.
 
 Whatever you pick, the discipline underneath is the same: consistent accounts, paired entries and a monthly tie-out.
 
+For the categories of provider that handle this for you, see [multi-entity accounting compared](/compare/multi-entity-accounting).
+
 ## When should you get help?
 
 Consider outside help when:
@@ -89,7 +92,7 @@ Porter is a managed finance service, not bookkeeping software. Our team keeps ea
 
 ### Can QuickBooks Online consolidate multiple companies?
 
-Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a multi-entity tier, so check its current documentation for what your plan includes.
+Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes.
 
 ### What are due to and due from accounts?
 

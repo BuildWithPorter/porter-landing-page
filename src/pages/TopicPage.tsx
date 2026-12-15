@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { WaitlistProvider, useWaitlist } from "../components/WaitlistDialog";
 import { Seo } from "../components/Seo";
 import { ORGANIZATION_ID } from "../content/faqPageJsonLd";
-import type { TopicPage as TopicPageContent, TopicSection } from "../content/topicPages";
+import { articleByline, type TopicPage as TopicPageContent, type TopicSection } from "../content/topicPages";
 import { Footer } from "../primitives/Footer";
 import { MicroLabel } from "../primitives/MicroLabel";
 import { Pill } from "../primitives/Pill";
@@ -60,7 +60,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
           <SectionGradient shape={SHAPES.climb} intensity={0.08} />
           <div className="topic-page__hero-copy">
             <SectionTitle as="h1" scrub={false} text={page.h1} />
-            {page.article ? <p className="topic-page__byline">By {page.article.author}, {page.article.jobTitle} of Porter</p> : null}
+            {page.article ? <p className="topic-page__byline">{articleByline(page.article)}</p> : null}
             <p>{page.lede}</p>
             {(page.intro ?? []).map((paragraph) => <p key={paragraph}><RichText text={paragraph} /></p>)}
             {page.heroCta ? <HeroCta /> : null}

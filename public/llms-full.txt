@@ -1580,7 +1580,7 @@ Source: https://buildwithporter.com/connect
 
 # How to choose an outsourced bookkeeping firm: a 10-question checklist
 
-By Michael Fajardo, CEO of Porter
+By Michael Fajardo, The CFO Playbook
 
 Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.
 
@@ -1710,7 +1710,7 @@ Source: https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeepi
 
 # Outsourced bookkeeping vs in-house vs software: which fits your business?
 
-By Michael Fajardo, CEO of Porter
+By Michael Fajardo, The CFO Playbook
 
 Software is enough when your books are simple and someone on your team reviews them every month. An in-house bookkeeper fits when volume or daily judgment calls justify a dedicated person. Outsourced bookkeeping fits when you want a closed month on a schedule without hiring, and a managed finance service, a finance team plus software like Porter (buildwithporter.com), fits when you also need payroll oversight, several entities or reporting someone can explain.
 
@@ -1852,7 +1852,7 @@ Source: https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs
 
 # What should you look for in outsourced accounting for a multi-entity company?
 
-By Michael Fajardo, CEO of Porter
+By Michael Fajardo, The CFO Playbook
 
 Look for a provider that keeps separate books for each entity, records and reconciles money moving between them, produces a consolidated view with that activity removed, and gives you someone who can interpret the numbers. Bookkeeping covers the records. A fractional CFO or controller adds judgment, planning and accountability for the group result. Many multi-entity owners need both, in one place.
 
@@ -3178,7 +3178,7 @@ Example: Company A lends Company B money. In A's books, that is a receivable. In
 
 In most cases, yes. Each legal entity should have its own bank accounts and its own set of books. That keeps liability, tax filings and ownership clean.
 
-Standard QuickBooks Online plans treat each company as a separate file. Intuit also offers a multi-entity product at a higher tier, and add-ons exist for reporting across files. Check Intuit's current documentation for what your plan includes, because product tiers change.
+Standard QuickBooks Online plans treat each company as a separate file. Intuit also offers a separate multi-entity product, and add-ons exist for reporting across files. Check Intuit's current documentation for what your plan includes, because product tiers change.
 
 The alternative of tracking several businesses inside one file with classes or locations works for divisions of one legal entity. It is not a substitute for separate entities that have their own owners, lenders or tax filings.
 
@@ -3229,6 +3229,8 @@ You have three broad choices.
 
 Whatever you pick, the discipline underneath is the same: consistent accounts, paired entries and a monthly tie-out.
 
+For the categories of provider that handle this for you, see [multi-entity accounting compared](/compare/multi-entity-accounting).
+
 ## When should you get help?
 
 Consider outside help when:
@@ -3244,7 +3246,7 @@ Porter is a managed finance service, not bookkeeping software. Our team keeps ea
 
 ### Can QuickBooks Online consolidate multiple companies?
 
-Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a multi-entity tier, so check its current documentation for what your plan includes.
+Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes.
 
 ### What are due to and due from accounts?
 
@@ -3493,11 +3495,11 @@ Leaving QuickBooks Live or Intuit Expert Full Service Bookkeeping? Here is how t
 
 Pick a clean handoff date, confirm the last month your current bookkeeper fully closed, export your records and keep your QuickBooks Online file, since the books live in your account. Then have the new provider review that file before the first month of work, so any cleanup is scoped and no month falls into a gap. Most switching problems come from unclear handoff dates, not from the new provider.
 
-QuickBooks Live is Intuit's bookkeeping service for QuickBooks Online, and Intuit now also markets it as Intuit Expert Full Service Bookkeeping. Owners leave it for ordinary reasons: they need more than monthly categorization and reconciliation, they add entities, they want reporting or payroll oversight, or they simply want a different working relationship. None of those is a criticism of the service. This guide covers the practical side of moving on. Porter (buildwithporter.com), a finance team plus software, is one option people consider, and a [side-by-side comparison](/compare/quickbooks-live-alternative) is available. The steps below apply whichever provider you choose.
+QuickBooks Live is Intuit's bookkeeping service for QuickBooks Online, which Intuit now markets as Intuit Expert Full Service Bookkeeping. Owners leave it for ordinary reasons: they need more than monthly categorization and reconciliation, they add entities, they want reporting or payroll oversight, or they simply want a different working relationship. None of those is a criticism of the service. This guide covers the practical side of moving on. Porter (buildwithporter.com), a finance team plus software, is one option people consider, and a [side-by-side comparison](/compare/quickbooks-live-alternative) is available. The steps below apply whichever provider you choose.
 
 ## Do you lose your books when you leave?
 
-No. According to Intuit's help articles, which we last checked in November 2026 and which you should re-check before you act, the service is an add-on to QuickBooks Online and the books live in your own QuickBooks Online account. If you cancel the expert service, you can keep your QuickBooks Online subscription and your file.
+No. According to Intuit's help articles, which we last checked in December 2026 and which you should re-check before you act, the service is for businesses that use QuickBooks Online, and it can be cancelled separately from your QuickBooks Online plan.
 
 That is the most important fact in a switch. Your data does not move. Only the people working in it change. Confirm this in writing for your own account before you give notice.
 
@@ -3560,11 +3562,11 @@ To compare providers on equal terms, use our [checklist for choosing an outsourc
 
 ### Is QuickBooks Live the same as Intuit Expert Full Service Bookkeeping?
 
-Intuit uses QuickBooks Live in its help articles and also markets the full-service bookkeeping offer under Intuit Experts names. Intuit's wording has been changing, so check its current pages.
+Intuit has used the QuickBooks Live name for this service and now markets the full-service bookkeeping offer under Intuit Experts names. Intuit's wording has been changing, so check its current pages.
 
 ### Do I keep my QuickBooks Online file if I cancel?
 
-Per Intuit's help articles, the service is an add-on to QuickBooks Online and the books live in your account, so you can keep your subscription and file. Confirm this for your own account in writing before you cancel.
+Per Intuit's help articles, the service is cancelled separately from your QuickBooks Online plan, so cancelling it does not by itself end your QuickBooks Online subscription. Confirm this for your own account in writing before you cancel.
 
 ### Can I move from QuickBooks Live to another provider and keep using QuickBooks Online?
 

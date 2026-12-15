@@ -568,7 +568,7 @@
   .topic-viz__locations,
   .topic-viz__roles,
   .topic-viz__rail {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .topic-viz__rail::before {
@@ -577,6 +577,7 @@
 
   .site-page__intro.topic-page__hero .section-title {
     max-width: none;
+    overflow-wrap: anywhere;
   }
 
   .topic-page__points {
@@ -591,4 +592,17 @@
     grid-template-columns: 36px 1fr;
     gap: 10px;
   }
+}
+
+.topic-page__hero-cta {
+  margin-top: 28px;
+}
+
+.topic-page__hero-copy > p.topic-page__byline {
+  font-size: 14px;
+  opacity: 0.72;
+}
+
+.topic-page__prose h3 {
+  margin: 28px 0 8px;
 }

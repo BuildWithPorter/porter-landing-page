@@ -131,6 +131,8 @@ A few changes to how you set up the next relationship can keep you off the cliff
 
 Porter is the finance team for startups and small businesses that would rather spend their time on growth than on the books. We run your bookkeeping, AR, AP, payroll, and reporting as a managed service. You stay in command of your numbers through the Porter app, Slack, Claude, or email. Nothing posts to your ledger without your explicit approval, and no single person can move money unilaterally.
 
+If you are leaving QuickBooks Live, see [QuickBooks Live alternative](/compare/quickbooks-live-alternative) for how Intuit Expert Full Service Bookkeeping compares with a managed finance team.
+
 If you are vetting your next bookkeeper, we are happy to be one of the firms you put through the six questions above. [Start here](/).
 
 ---

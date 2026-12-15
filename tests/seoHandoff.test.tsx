@@ -95,14 +95,19 @@ describe("site-wide organization identity", () => {
       url: "https://buildwithporter.com/",
       logo: "https://buildwithporter.com/porter-logo-500.png",
       email: "support@buildwithporter.com",
-      description: "AI-native accounting, bookkeeping and month-end close for businesses. Porter gives startups and small businesses a finance team and modern accounting software. The team handles bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis.",
+      description: "Porter is an AI-native bookkeeping and accounting firm: an enterprise-grade finance team plus modern software for startups and small businesses. The team handles bookkeeping and accounting, accounts receivable, accounts payable, payroll, tax-ready books for your CPA, and financial planning and analysis.",
+      foundingDate: "2026",
       sameAs: [
         "https://www.linkedin.com/company/buildwithporter",
         "https://www.capterra.com/p/10048904/Porter/",
+        "https://www.g2.com/products/porter-2026-08-19",
+        "https://clutch.co/profile/porter",
+        "https://www.facebook.com/profile.php?id=61591722001701",
+        "https://x.com/buildwithporter",
         "https://github.com/BuildWithPorter",
         "https://www.instagram.com/buildwithporter/",
       ],
-      disambiguatingDescription: "Porter (buildwithporter.com) is accounting software; not affiliated with Porter Airlines, Porter logistics, or construction software of the same name.",
+      disambiguatingDescription: "Porter (buildwithporter.com) is a bookkeeping and accounting firm that provides a finance team plus software; not affiliated with Porter Airlines, Porter logistics, or construction software of the same name.",
     });
     expect(website).toMatchObject({
       "@type": "WebSite",
@@ -111,7 +116,7 @@ describe("site-wide organization identity", () => {
       name: "Porter",
       publisher: { "@id": ORGANIZATION_ID },
     });
-    expect(read("index.html")).toContain("TODO: Add X and any other official profiles to sameAs once Michael confirms the URLs.");
+    expect(read("index.html")).not.toContain("is accounting software");
     for (const node of nodes) expect(shapeErrors(node)).toEqual([]);
   });
 });

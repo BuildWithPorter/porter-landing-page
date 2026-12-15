@@ -31,7 +31,10 @@ const NEXT_STEP = {
 const ORIGIN = "https://buildwithporter.com";
 
 function articleJsonLd(page: TopicPageContent) {
-  if (!page.article) return undefined;
+  if (!page.article) {
+    if (!["/ai-bookkeeping", "/bookkeeping-software", "/controller-services", "/fractional-cfo"].includes(page.path)) return undefined;
+    return { "@context": "https://schema.org", "@type": "Service", name: page.label, description: page.description, url: ORIGIN + page.path, provider: { "@id": ORGANIZATION_ID } };
+  }
   return {
     "@context": "https://schema.org",
     "@type": "Article",

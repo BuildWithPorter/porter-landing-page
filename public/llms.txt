@@ -5,6 +5,10 @@
 Porter is a managed service plus software. People on the Porter team do and approve the work.
 
 ## Services
+- [AI bookkeeping](https://buildwithporter.com/ai-bookkeeping)
+- [Bookkeeping software](https://buildwithporter.com/bookkeeping-software)
+- [Controller services](https://buildwithporter.com/controller-services)
+- [Fractional CFO](https://buildwithporter.com/fractional-cfo)
 - [What Porter does](https://buildwithporter.com/services): the six service areas
 - [Books cleanup](https://buildwithporter.com/books-cleanup): catch-up bookkeeping in less than 2 weeks, then a monthly close. Porter does not prepare tax returns on this offer and does not replace your accountant.
 - [Sale-ready books](https://buildwithporter.com/sale-ready): books cleaned up in less than 2 weeks and kept current until a sale closes

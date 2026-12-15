@@ -1,4 +1,3 @@
-import { TOPIC_PAGES } from "../content/topicPages";
 import "./Footer.css";
 
 export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
@@ -16,12 +15,8 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
         <div className="footer__cols">
           <div className="footer__col">
             <div className="footer__heading">Product</div>
-            <a href={`${homeOrigin}/#pain`}>What we solve</a>
-            <a href={`${homeOrigin}/#what`}>What Porter does</a>
-            <a href={`${homeOrigin}/#software`}>Our software</a>
-            <a href={`${homeOrigin}/whats-new`}>What's New</a>
-            <a href={`${homeOrigin}/#why`}>Why Porter</a>
             <a href={`${homeOrigin}/slack`}>Porter for Slack</a>
+            <a href={`${homeOrigin}/connect`}>Porter for ChatGPT &amp; Claude</a>
             <a href={`${homeOrigin}/financial-health-audit`}>Financial health audit</a>
             {/* Reason: The homepage must expose the public API/developer surface so agents can discover it without search. */}
             <a href={`${homeOrigin}/developers`}>Developers</a>
@@ -39,12 +34,6 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
             <a href={`${homeOrigin}/terms-of-service`}>Terms and Conditions</a>
             <a href={`${homeOrigin}/legal/subprocessors`}>Sub-processors</a>
             <a href={`${homeOrigin}/security`}>Security</a>
-          </div>
-          <div className="footer__col">
-            <div className="footer__heading">Explore</div>
-            {TOPIC_PAGES.map((page) => (
-              <a key={page.path} href={page.path}>{page.label}</a>
-            ))}
           </div>
         </div>
       </div>

@@ -33,3 +33,6 @@
 
 .site-page--software { padding-top: var(--nav-height); }
 .site-page--software .use-gallery { padding-top: 48px; }
+
+.service-topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 0 32px; padding-block: 36px; }
+.service-topics a { padding: 16px 0; border-top: 1px solid var(--hair); color: inherit; }

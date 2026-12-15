@@ -71,14 +71,23 @@ describe("campaign form access", () => {
     const user = userEvent.setup();
     render(<MemoryRouter><WaitlistProvider><Nav multiEntity /><Footer homeOrigin="https://buildwithporter.com" /></WaitlistProvider></MemoryRouter>);
     expect(screen.getByRole('link', { name: 'Porter home' }).getAttribute('href')).toBe('https://buildwithporter.com/');
-    expect(screen.getAllByRole('link', { name: 'Our software' }).map(x => x.getAttribute('href'))).toEqual(['https://buildwithporter.com/use-cases', 'https://buildwithporter.com/#software']);
+    expect(screen.getAllByRole('link', { name: 'Our software' }).map(x => x.getAttribute('href'))).toEqual(['https://buildwithporter.com/use-cases']);
     expect(screen.getByRole('link', { name: 'Privacy Policy' }).getAttribute('href')).toBe('https://buildwithporter.com/privacy-policy');
+    const resources = screen.getByRole('button', { name: 'Resources' });
+    await user.click(resources);
+    expect(screen.getByRole('link', { name: 'Guides' }).getAttribute('href')).toBe('https://buildwithporter.com/guides');
+    await user.keyboard('{Escape}');
+    expect(document.activeElement).toBe(resources);
+    expect(resources.getAttribute('aria-expanded')).toBe('false');
     await user.click(screen.getByRole('button', { name: 'Get a recommendation' }));
     expect(screen.getByRole('heading', { name: 'Get a multi-entity recommendation.' })).toBeTruthy();
   });
 
   it("preserves normal homepage footer destinations", () => {
     render(<Footer />);
+    expect(document.querySelectorAll('.footer__cols a')).toHaveLength(12);
+    expect(screen.queryByText('Explore')).toBeNull();
+    expect(screen.getByRole('link', { name: /ChatGPT/ }).getAttribute('href')).toBe('/connect');
     expect(screen.getByRole('link', { name: 'Developers' }).getAttribute('href')).toBe('/developers');
     expect(screen.getByRole('link', { name: 'Privacy Policy' }).getAttribute('href')).toBe('/privacy-policy');
   });

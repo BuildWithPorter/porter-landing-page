@@ -322,14 +322,13 @@ function WaitlistDialog({
           </div>
         ) : (
           <>
-            <div className="wd__eyebrow">Get in touch</div>
             <h2 id="wd-title" className="wd__title">
               {multiEntity ? "Get a multi-entity recommendation." : action === "book_demo" ? "Book a Porter demo." : "Book a call."}
             </h2>
             <p className="wd__lede">
               {multiEntity
                 ? "Tell us where to send your recommendation and a little about your company group. No meeting to schedule."
-                : action === "book_demo" ? "Tell us a little about your business, then choose a time to see Porter." : "Tell us about your business and where you need help. Our team will follow up by email to discuss the right services, software and next steps."}
+                : action === "book_demo" ? "Tell us a little about your business, then choose a time to see Porter." : "Tell us where you need help. We’ll follow up by email."}
             </p>
 
             <form className="wd__form" onSubmit={onSubmit} noValidate>
@@ -348,7 +347,7 @@ function WaitlistDialog({
               <Field label="Company name" name="company" required />
 
               <div className="wd__extras">
-                <p className="wd__label">Business details</p>
+                <h3 className="wd__subtitle">Business details</h3>
                 <div className="wd__form">
                   {multiEntity && (
                     <>

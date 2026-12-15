@@ -2,7 +2,7 @@ const ORIGIN = "https://buildwithporter.com";
 
 // Reason: the guide's Article JSON-LD needs its production publish date. Set this to the
 // production publish day (ISO) when the page ships.
-export const GUIDE_PUBLISH_DATE = "2026-12-07";
+export const GUIDE_PUBLISH_DATE = "2026-12-14";
 
 export type TopicLink = { href: string; label: string };
 export type TopicFaq = { q: string; a: string; more?: TopicLink };

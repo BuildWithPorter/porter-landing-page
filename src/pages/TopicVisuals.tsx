@@ -229,7 +229,12 @@ export function HeroVisual({ path }: { path: string }) {
       return <LocationDashboard />;
     case "/guides/fractional-cfo-vs-controller-vs-bookkeeper":
     case "/guides/ai-bookkeeping-firms":
+    case "/guides/outsourced-bookkeeping-vs-in-house-vs-software":
       return <RoleComparison />;
+    case "/guides/how-to-choose-an-outsourced-bookkeeping-firm":
+      return <ReportingCard />;
+    case "/guides/outsourced-accounting-for-multi-entity-companies":
+      return <ConsolidationDiagram />;
     case "/compare/quickbooks-live-alternative":
       return <ReportingCard />;
     case "/compare/multi-entity-accounting":

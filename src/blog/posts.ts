@@ -66,6 +66,8 @@ export type PostFrontmatter = {
    * FAQPage schema as citation-ready Q&A. 2-4 questions is the sweet spot.
    */
   faqs?: Array<{ q: string; a: string }>;
+  /** Batch 2 posts (SEO spec, Dec 7 queue): the closing box uses the shared Talk to Porter button. */
+  cta?: "talk-to-porter";
 };
 
 export type TocSection = {

@@ -37,6 +37,15 @@ Porter is a managed service plus software. People on the Porter team do and appr
 - [AI bookkeeping firms](https://buildwithporter.com/guides/ai-bookkeeping-firms): the four kinds of providers, what AI does and what people approve, and how to choose
 - [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative): Intuit Expert Full Service Bookkeeping compared with a managed finance team
 - [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting): Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation and scope
+- [Guides](https://buildwithporter.com/guides): every Porter guide
+- [Comparisons](https://buildwithporter.com/compare): every Porter comparison page
+- [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm): a practical checklist for choosing an outsourced bookkeeping firm: scope, review process, entities, payroll, security, onboarding and exit terms
+- [Outsourced vs in-house bookkeeping vs software](https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs-software): how each option compares on cost drivers, control, risk and fit, and how to pick
+- [Outsourced accounting for multi-entity companies](https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies): what to look for when you run several companies, and when a fractional CFO adds value on top of bookkeeping
+- [How to consolidate multiple companies in QuickBooks Online](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online): record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate
+- [Switching from QuickBooks Live](https://buildwithporter.com/blog/switching-from-quickbooks-live-bookkeeping): how to hand off cleanly, check your QuickBooks Online books and avoid gaps
+- [Multi-location restaurant bookkeeping](https://buildwithporter.com/blog/multi-location-restaurant-bookkeeping): POS-to-bank matching, delivery payouts, tips, prime cost by location and one consolidated view
+- [Family office accounting for operating companies](https://buildwithporter.com/blog/family-office-accounting-for-operating-companies): entity books, consolidation, principal reporting and CPA handoff
 - [Common questions](https://buildwithporter.com/faq): direct answers about services, QuickBooks, multi-entity, cleanup, and security
 
 ## Site Resources

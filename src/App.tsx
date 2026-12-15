@@ -32,6 +32,8 @@ import { RELEASES } from "./content/whatsNew";
 import { ProblemsPage, ServicesPage, WhyPorterPage } from "./pages/SitePages";
 import { RootPage } from "./pages/RootPage";
 import { TOPIC_PAGES } from "./content/topicPages";
+import { TOPIC_INDEXES } from "./content/topicIndexes";
+import { TopicIndexPage } from "./pages/TopicIndex";
 import { TopicPageView } from "./pages/TopicPage";
 
 import { Challenges } from "./sections/Challenges";
@@ -95,6 +97,7 @@ export const routes: RouteRecord[] = [
     path: page.path,
     element: withAnalytics(<TopicPageView page={page} />),
   })),
+  ...TOPIC_INDEXES.map((index) => ({ path: index.path, element: withAnalytics(<TopicIndexPage index={index} />) })),
   // Reason: Sale preparation needs its own offer and checklist path so ad traffic
   // does not enter the generic demo funnel.
   { path: "/sale-ready", element: withAnalytics(<SaleReadyPage />) },

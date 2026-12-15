@@ -114,6 +114,8 @@ export function collectEntries() {
   for (const match of read("src/content/topicPages.ts").matchAll(/^\s+path: "([^"\n]+)"/gm)) {
     add(match[1], ["src/content/topicPages.ts", "src/pages/TopicPage.tsx"]);
   }
+  add("/guides", ["src/content/topicIndexes.ts", "src/content/topicPages.ts"]);
+  add("/compare", ["src/content/topicIndexes.ts", "src/content/topicPages.ts"]);
   add("/sale-ready", ["src/pages/SaleReady.tsx"]);
   add("/books-cleanup", ["src/pages/BooksCleanup.tsx", "src/content/booksCleanupFaq.ts"]);
   add("/financial-health-audit", ["src/pages/FinancialHealthAudit.tsx"]);

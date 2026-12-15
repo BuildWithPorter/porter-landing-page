@@ -1578,6 +1578,400 @@ Source: https://buildwithporter.com/connect
 
 ---
 
+# How to choose an outsourced bookkeeping firm: a 10-question checklist
+
+By Michael Fajardo, CEO of Porter
+
+Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.
+
+Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.
+
+
+## What should an outsourced bookkeeping firm deliver every month?
+
+Ask for the monthly deliverables as a list, not a promise.
+
+A reasonable baseline is bank and card reconciliations, categorized transactions, a closed period, a Profit and Loss, a Balance Sheet and a short note on anything unusual. Beyond that, ask whether the scope includes bill pay and invoicing, payroll, sales tax, and reporting such as cash flow or budget versus actual.
+
+The red flag is vague scope. If the firm cannot tell you what you get on the tenth of the month, you will find out on the twentieth.
+
+## Who actually reviews the work?
+
+This is the most useful question on the list. Ask who does the work, who reviews it, and what a review means.
+
+- Is the work done by a person, by software, or by software with a person checking the exceptions?
+- Is the reviewer a different person from the preparer?
+- Can you see what was changed and why?
+
+AI and automation are now common in this category, and that is fine. The point is accountability. When a transaction is miscategorized, someone should be responsible for catching it. For more on separating real AI work from marketing, see [what AI bookkeeping actually means](https://buildwithporter.com/blog/what-does-ai-bookkeeping-actually-mean).
+
+## How does the firm handle more than one entity?
+
+If you have, or expect to have, more than one company, ask this early. Many firms are built for a single entity and treat the rest as extra work.
+
+Ask how they record money moving between your companies, whether each entity keeps its own books, and whether they can produce a consolidated report with activity between your companies removed. Our page on [multi-entity bookkeeping](https://buildwithporter.com/multi-entity) explains the approach we take, and our comparison of [multi-entity accounting options](https://buildwithporter.com/compare/multi-entity-accounting) covers the categories of provider you will meet.
+
+## What is included for payroll and taxes?
+
+These two words mean very different things in different contracts.
+
+For payroll, ask whether the firm runs it, oversees it, or only records it. At Porter, we oversee payroll. Ask any firm to define its verb in the contract.
+
+For taxes, ask whether the firm files returns or hands clean books to your CPA. At Porter, taxes means year-end books handed to your CPA. If a firm says "tax-ready," ask what that includes.
+
+## How does the firm treat messy or behind books?
+
+If your books are behind, ask how cleanup is scoped and billed, how long it takes, and whether the same team does cleanup and the monthly work. Some firms hand cleanup to a separate team. The risk is a gap in context between the two.
+
+Also ask what the firm will not fix. A good answer names limits, such as records you must supply or a CPA decision it will not make for you. If you are catching up, our [books cleanup](https://buildwithporter.com/books-cleanup) page and the guide to [catching up on bookkeeping](https://buildwithporter.com/blog/how-to-catch-up-on-bookkeeping) show what a sensible process looks like.
+
+## Who is your point of contact, and how fast do questions get answered?
+
+Ask for a named contact, a response time and a channel. Then test it before you sign. Send a real question to the sales contact and see how long it takes to get a real answer.
+
+Also ask what happens when your contact is out. Firms that rely on one person per client can stall.
+
+## How will you see your numbers?
+
+Ask to see a sample monthly package and the dashboard or reporting you would actually use. A financial statement that arrives as a PDF a month late is not the same as numbers you can ask questions of during the month.
+
+Ask whether you can see the underlying transactions and whether you own the data. You should be able to export your books, in a usable form, at any time.
+
+## How does the firm protect your data?
+
+You are handing over bank connections, vendor details and sometimes payroll data. Ask about access controls, who can see your data, how credentials are stored and how access is removed when someone leaves the firm. Look for a written security overview, like the one on our [security page](https://buildwithporter.com/security), and ask for the answers to be in the contract or a security document, not on a sales call.
+
+## What does onboarding look like?
+
+Ask how long onboarding takes, what you must provide, and what the firm does in the first thirty days. Ask for the steps in order. A reasonable onboarding includes access to bank and card accounts, a review of the chart of accounts, opening balances and a first close you can check.
+
+Be wary of onboarding that depends on you sending documents over several weeks with no plan for who chases what.
+
+## How do you leave if it is not working?
+
+Ask about the contract term, notice period and what you receive on exit. You should get your accounting file, reconciliations and supporting documents in a form your next provider can use. Our guide to [switching bookkeepers](https://buildwithporter.com/blog/how-to-switch-bookkeepers) walks through what a clean handoff looks like.
+
+## How do you score the answers?
+
+Give each of the ten areas a score of zero, one or two: zero for vague, one for acceptable, two for specific and in writing. Add the scores.
+
+- Anything below ten means you are buying on trust.
+- Ten to fifteen means the firm is workable for simple books.
+- Sixteen or higher means the firm has thought about the hard parts.
+
+Weight the areas that match your situation. If you have several entities, the entity question counts double. If your books are behind, so does cleanup.
+
+To compare the kinds of providers you will see, read our guide to [AI bookkeeping firms](https://buildwithporter.com/guides/ai-bookkeeping-firms) and our explainer on [outsourced vs in-house vs software](https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs-software).
+
+## What would we ask Porter?
+
+Run the same checklist on us. Porter is a finance team plus software, a managed finance service, not bookkeeping software. We cover bookkeeping and accounting, accounts receivable, accounts payable, payroll oversight, and reporting, and we hand year-end books to your CPA. If the answers on this list do not fit what you need, we will say so.
+
+## Common questions
+
+### What should I look for in an outsourced bookkeeping firm?
+
+Look for a defined monthly deliverable, a named reviewer, clear handling of your entities and payroll, written security practices, a structured onboarding and an exit process that returns your books in usable form.
+
+### How do I compare bookkeeping firms fairly?
+
+Ask every firm the same ten questions in writing and score the answers for specificity. Compare scope and review process before anything else, since two firms can describe the same service very differently.
+
+### What are red flags when hiring a bookkeeping firm?
+
+Vague scope, no named reviewer, no clear answer on what happens to your books if you leave, pressure to sign before you have seen a sample deliverable, and slow responses to pre-sale questions.
+
+### Should a bookkeeping firm file my taxes?
+
+Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares and files the return. Ask each firm exactly what its tax scope is. At Porter, taxes means year-end books handed to your CPA.
+
+### How long does it take to switch to a new bookkeeping firm?
+
+It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first.
+
+## Related
+
+- [What Porter does](https://buildwithporter.com/services)
+- [Common questions](https://buildwithporter.com/faq)
+- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Security](https://buildwithporter.com/security)
+- [Books cleanup](https://buildwithporter.com/books-cleanup)
+- [How to switch bookkeepers](https://buildwithporter.com/blog/how-to-switch-bookkeepers)
+- [Month-end close checklist](https://buildwithporter.com/blog/month-end-close-checklist-small-business)
+- [Outsourced vs in-house vs software](https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs-software)
+- [AI bookkeeping firms guide](https://buildwithporter.com/guides/ai-bookkeeping-firms)
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm
+
+---
+
+# Outsourced bookkeeping vs in-house vs software: which fits your business?
+
+By Michael Fajardo, CEO of Porter
+
+Software is enough when your books are simple and someone on your team reviews them every month. An in-house bookkeeper fits when volume or daily judgment calls justify a dedicated person. Outsourced bookkeeping fits when you want a closed month on a schedule without hiring, and a managed finance service, a finance team plus software like Porter (buildwithporter.com), fits when you also need payroll oversight, several entities or reporting someone can explain.
+
+Most owners do not choose between these options on purpose. They start with software because it is quick, hire someone when it gets messy, and look for an outside firm when that person leaves or the business outgrows them. This guide lays the three options side by side so you can choose before the books force the decision.
+
+
+## What are the three ways to handle bookkeeping?
+
+**Software only.** You connect bank accounts to accounting software, set rules, and review the output yourself. The software can categorize transactions, match receipts and suggest reconciliations. A person on your side is still responsible for deciding what is right.
+
+**An in-house bookkeeper.** An employee or a part-time contractor works inside your accounting system and your business. They know the vendors, the owner, and which odd transaction last March was a refund and not a sale.
+
+**An outsourced firm.** An outside team runs the bookkeeping for you on a set schedule. Some firms are mostly people using standard tools. Some are mostly software with a reviewer. A few, including Porter, are a finance team that works inside software built for the job and covers more than the ledger.
+
+Those three are not rigid categories. Plenty of owners run a mix: software for the daily feed, a part-time bookkeeper for the close, and a CPA for year-end.
+
+## When is software enough?
+
+Software can carry the load when four things are true at once.
+
+- You have one entity and a modest number of transactions.
+- Your revenue is simple to record, with few clearing accounts, deposits or platform payouts.
+- Nobody outside the business, such as a lender, investor or buyer, depends on the monthly numbers.
+- A named person on your team owns the monthly review and actually does it.
+
+The last point is where software-only setups fail most often. The tool did its job, and nobody looked. Errors then pile up quietly until tax time, when a CPA has to sort them out. Software does the repetitive part. It does not take accountability for the result.
+
+## When does an in-house bookkeeper make sense?
+
+An in-house bookkeeper makes sense when the work is daily and the context lives inside your company. Common signs:
+
+- You process enough invoices, bills and deposits that someone is busy with the books most of the week.
+- Transactions need a conversation with operations before they can be coded.
+- You want one person who can answer a question in five minutes.
+
+The tradeoff is that one person is a single point of failure. Vacations, turnover and sick days become close delays. A bookkeeper also tends to know the ledger better than the controls around it. Review, approvals and a second set of eyes usually have to be built by you. Hiring is also a management task, not just a payroll line, and many bookkeepers want a manager or a CPA who can answer their accounting questions.
+
+## When does outsourced bookkeeping make sense?
+
+Outsourcing makes sense when you want the result, a closed and reviewed set of books on a predictable date, more than you want to manage the work.
+
+- You do not have enough work for a full-time hire but too much for you to carry.
+- You want coverage for time off and turnover that does not depend on one person.
+- You need cleanup, catch-up or a transition before you can rely on the numbers. Our [books cleanup](https://buildwithporter.com/books-cleanup) service exists for exactly that starting point.
+- You want someone who has seen the same problem in other companies.
+
+What you give up is some closeness. An outside team learns your business through onboarding, documents and questions, not by sitting next to you. The better firms close that gap with a clear intake process, a named contact and written questions on anything unusual.
+
+## Where does AI fit in each option?
+
+AI is now part of all three. Software vendors use it to categorize and match transactions. In-house bookkeepers use assistants to draft questions and summarize variances. Outsourced firms use it to speed up the repetitive work.
+
+What AI does well is pattern work: a vendor that was coded to office supplies the last twelve times is probably office supplies again. What it handles poorly is judgment: a payment that could be a loan, an owner draw or an expense, a deposit that spans two invoices, or an entity paying another entity's bill.
+
+So the useful question is not whether a provider uses AI. It is who is accountable when the AI is wrong, and how that gets caught. For a longer treatment, read [what AI bookkeeping actually means](https://buildwithporter.com/blog/what-does-ai-bookkeeping-actually-mean).
+
+## How do the three options compare?
+
+|  | Software only | In-house bookkeeper | Outsourced firm |
+| --- | --- | --- | --- |
+| Who does the work | You or a team member | One employee or contractor | An outside team |
+| Best fit | One simple entity, light volume | Steady daily volume, deep context | Owners who want a delivered close |
+| Main risk | Nobody reviews the output | One person, no backup | Slow context transfer |
+| Covers time off | No | Only if you plan for it | Yes, by design |
+| Handles several entities | Possible, but manual | Depends on the person | Depends on the firm |
+| Reporting beyond the ledger | Limited | Depends on the person | Depends on the firm |
+
+## What are the hidden costs of each?
+
+Every option carries costs that do not show up on a price sheet.
+
+**Software only:** your time, and the cost of fixing a long stretch of unreviewed books. Owners often discover this when they try to raise money, sell, or hand a CPA a year of data that does not tie to the bank.
+
+**In-house:** recruiting, training, backup coverage, and the management time to review the work. If your bookkeeper leaves, the documentation usually leaves too.
+
+**Outsourced:** onboarding effort on your side and the risk of a firm that is slow to answer questions. The price of a cheap firm can be an expensive cleanup later, so check how the firm reviews its own work. Our [guide to choosing an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm) gives a checklist.
+
+## What if you have more than one entity?
+
+Several entities change the math. Each one has its own bank accounts and books, and money moves between them. Software-only setups usually leave you consolidating in spreadsheets. A single in-house bookkeeper has to hold every entity's rules in their head. An outsourced firm can work if it handles intercompany activity and consolidation on purpose, not as an afterthought. We cover that in [multi-entity bookkeeping](https://buildwithporter.com/multi-entity).
+
+## How do you decide?
+
+Answer these five questions in order.
+
+1. Does anyone outside the business rely on your monthly numbers? If yes, rule out software only unless someone qualified reviews it.
+2. Is there enough work to keep a person busy most weeks? If yes, consider an in-house hire. If no, outsource.
+3. Can you cover absences and turnover? If not, outsourcing removes that risk.
+4. Do you have more than one entity, payroll to oversee or reporting you cannot build alone? If yes, look at a managed finance service and not just a bookkeeper.
+5. Are the books behind or messy now? Fix that first, whatever you choose next.
+
+If you are comparing providers after this, start with our [list of AI bookkeeping firms and how they differ](https://buildwithporter.com/guides/ai-bookkeeping-firms), or see the full range of [Porter services](https://buildwithporter.com/services).
+
+## Where does Porter fit?
+
+Porter is not bookkeeping software. It is a finance team plus software, a managed finance service. Our team handles bookkeeping, accounts receivable and payable, oversees payroll, and prepares reporting, then hands clean year-end books to your CPA for taxes. It is built for owners who want the finance function handled without building a department.
+
+If that sounds like your situation, the next step is a conversation about your books as they are today.
+
+## Common questions
+
+### Is outsourced bookkeeping better than hiring a bookkeeper?
+
+It depends on volume and risk. A hire fits steady daily work and deep company context. Outsourcing fits owners who want a closed set of books on a predictable date and coverage for time off, without managing a hire.
+
+### Can accounting software replace a bookkeeper?
+
+Software can replace data entry and a lot of categorization. It cannot replace accountability for review, judgment calls or reconciling unusual transactions. If nobody qualified reviews the output each month, errors build up.
+
+### Is AI bookkeeping reliable enough to trust?
+
+AI is reliable on repeated patterns and less reliable on unusual transactions. Trust depends on the review process around it: who checks the output, how exceptions are flagged and who is accountable for corrections.
+
+### What is the difference between a bookkeeping firm and a managed finance service?
+
+A bookkeeping firm focuses on recording and reconciling transactions. A managed finance service, such as Porter, pairs a finance team with software and also covers areas like receivables, payables, payroll oversight and reporting.
+
+### When should a growing business move from software to a firm?
+
+Move when the books are behind, when lenders, investors or buyers need reliable numbers, when you add entities, or when nobody on your team has time to review the monthly close.
+
+## Related
+
+- [What Porter does](https://buildwithporter.com/services)
+- [Common questions](https://buildwithporter.com/faq)
+- [Books cleanup](https://buildwithporter.com/books-cleanup)
+- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
+- [What does "AI bookkeeping" actually mean?](https://buildwithporter.com/blog/what-does-ai-bookkeeping-actually-mean)
+- [Month-end close checklist](https://buildwithporter.com/blog/month-end-close-checklist-small-business)
+- [AI bookkeeping firms guide](https://buildwithporter.com/guides/ai-bookkeeping-firms)
+- [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs-software
+
+---
+
+# What should you look for in outsourced accounting for a multi-entity company?
+
+By Michael Fajardo, CEO of Porter
+
+Look for a provider that keeps separate books for each entity, records and reconciles money moving between them, produces a consolidated view with that activity removed, and gives you someone who can interpret the numbers. Bookkeeping covers the records. A fractional CFO or controller adds judgment, planning and accountability for the group result. Many multi-entity owners need both, in one place.
+
+Running several companies makes accounting harder in ways a single-business owner never sees. Each entity needs its own books, but you manage them as one group. Cash moves between them. Different people may have set them up. And the question you actually care about, how is the whole thing doing, has no home in any one file. This guide explains what outsourced accounting should do for a multi-entity business, how it differs from a fractional CFO, and how to choose. It is written by Porter (buildwithporter.com), a finance team plus software, so read it with that in mind. We keep the first half neutral.
+
+
+## What makes multi-entity accounting different?
+
+Three things.
+
+**Each entity is its own set of books.** Legal separation means separate bank accounts, separate records and often separate tax filings.
+
+**Money moves between entities.** Loans, shared expenses, management fees and transfers need to be recorded on both sides and reconciled. When they are not, group totals are overstated or the balances never agree.
+
+**The group needs a combined picture.** Owners, lenders, investors and buyers want one set of numbers, with activity between entities removed. Our post on [consolidated financials across multiple LLCs](https://buildwithporter.com/blog/consolidated-financials-multiple-llcs) explains the mechanics.
+
+A provider built for a single company can usually handle the first point and struggle with the second and third.
+
+## What should outsourced accounting include for several entities?
+
+Use this list when you talk to providers.
+
+1. **A separate close for every entity.** Each entity is reconciled and closed on a schedule, not once the largest one is finished.
+2. **A standard chart of accounts.** The same structure across entities so results can be compared and combined.
+3. **A written intercompany process.** How loans, shared costs and fees are recorded, and how both sides are reconciled each month.
+4. **Consolidated reporting.** A group Profit and Loss and Balance Sheet with intercompany activity removed, and the supporting detail by entity.
+5. **A clear owner for each entity.** Someone who knows which bank accounts, cards and payroll belong where.
+6. **A plan for new entities.** When you buy or form a company, there should be a repeatable way to bring it in. Our [checklist for the first weeks after an acquisition](https://buildwithporter.com/blog/finance-checklist-after-acquiring-a-business) shows what that involves.
+
+If you are comparing categories of provider, see our guide to [multi-entity accounting options](https://buildwithporter.com/compare/multi-entity-accounting).
+
+## Do you need a fractional CFO, a controller or a bookkeeper?
+
+They do different jobs, and in a multi-entity company the boundaries matter.
+
+- **Bookkeeper:** records and reconciles transactions so the books are accurate.
+- **Controller:** owns the close, the controls and the accuracy of the group results.
+- **Fractional CFO:** uses the numbers for decisions, such as cash planning, budgets, financing and how to allocate capital across the entities.
+
+Most multi-entity owners need the first two continuously and the third at intervals. The full breakdown, including when to hire each, is in our guide to [bookkeeper, controller and fractional CFO](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper).
+
+The common mistake is buying a fractional CFO to fix books that are not reliable. A CFO working from unreconciled numbers produces confident answers to the wrong questions. Fix the foundation first, then add planning on top.
+
+## When is a fractional CFO worth adding?
+
+A fractional CFO becomes useful when decisions, not records, are the constraint. Examples:
+
+- You are choosing between funding growth from cash, debt or outside capital, and the answer differs by entity.
+- A lender or investor wants a forecast, not just last month's results.
+- You are deciding which entities to invest in, merge or sell.
+- You manage a roll-up and need standard reporting across acquired companies. This is common in [search funds](https://buildwithporter.com/search-funds).
+
+Ask any fractional CFO what they need from the books to do the job. A good one will ask about reconciliations and close timing before talking about strategy.
+
+## How do you compare providers for multi-entity work?
+
+Ask each provider the same questions.
+
+1. How many entities do you typically work with, and what is the largest structure you have supported? (Treat vague answers as a warning.)
+2. Walk me through how you record and reconcile a loan between two of my companies.
+3. What does the consolidated report look like? Can I see a sample with the intercompany lines removed?
+4. Who reviews the close for each entity, and who reviews the group result?
+5. What happens when I add an entity?
+6. What is out of scope, such as taxes, investment accounting or legal structuring?
+
+Our broader [checklist for choosing an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm) covers the general questions.
+
+## How does Porter work for multi-entity groups?
+
+Porter is a managed finance service, not bookkeeping software. A finance team works inside software built for the job. For multi-entity groups, our team keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Our [multi-entity page](https://buildwithporter.com/multi-entity) has the overview.
+
+We cover bookkeeping and accounting, accounts receivable and payable, payroll oversight and reporting. Taxes means year-end books handed to your CPA, and we work with your CPA, not instead of them. Porter works with more than 30 customers and is venture-capital backed.
+
+Group structures differ, so how the entity map and group reports are set up is done per client, during onboarding.
+
+If you only need one entity's books done, a simpler provider may be a better fit. If you are managing money, reporting and people across several companies, that is the situation we are built for.
+
+## Common questions
+
+### What is outsourced accounting for multi-entity companies?
+
+It is a provider that keeps books for each of your companies, reconciles money moving between them and produces combined reports for the group. Good providers treat intercompany activity and consolidation as core work.
+
+### Do I need a fractional CFO for multiple entities?
+
+Not necessarily. Many owners need accurate books and a reliable close first. Add a fractional CFO when you face decisions on funding, budgeting, forecasting or capital allocation across the group.
+
+### How is a controller different from a bookkeeper?
+
+A bookkeeper records and reconciles transactions. A controller owns the close, the controls and the accuracy of the results, and reviews the bookkeeper's work. Multi-entity groups often need both roles covered.
+
+### How many entities can one outsourced provider handle?
+
+It depends on the provider and on how consistent your entities are. Ask for the largest structure they currently support and how they onboard a new entity, not just a headline number.
+
+### Does Porter work with multi-entity businesses?
+
+Yes. Porter keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Setup of the entity map and group reports is done per client, and year-end books go to your CPA for taxes.
+
+## Related
+
+- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Search funds and roll-ups](https://buildwithporter.com/search-funds)
+- [Family offices](https://buildwithporter.com/family-offices)
+- [What Porter does](https://buildwithporter.com/services)
+- [Common questions](https://buildwithporter.com/faq)
+- [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
+- [Consolidated financials for multiple LLCs](https://buildwithporter.com/blog/consolidated-financials-multiple-llcs)
+- [Finance checklist after acquiring a business](https://buildwithporter.com/blog/finance-checklist-after-acquiring-a-business)
+- [Consolidate multiple companies in QuickBooks Online](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online)
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
+- [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies
+
+---
+
 # Sale-ready books
 
 Porter cleans up your books in less than 2 weeks and keeps them current until you close, so diligence starts from numbers you can stand behind.
@@ -1789,6 +2183,10 @@ Plain-language writing on bookkeeping, accounting, AR, AP, and the parts of smal
 - [You closed the deal, and now the books you inherited are yours to trust](https://buildwithporter.com/blog/finance-checklist-after-acquiring-a-business): After buying a business, take over bank and card access, tie the opening balance sheet to the deal, pick cash or accrual, and close monthly by day 100.
 - [If you only close your books at tax time, every other month is a guess](https://buildwithporter.com/blog/month-end-close-checklist-small-business): To close the books each month, reconcile every bank and card account, clear accounts that should be zero, book accruals and explain swings vs last month.
 - [Your books are finally clean, and now the questions are about next year](https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo): A small business needs a CFO once it must plan ahead, like forecasting cash, budgeting the year, borrowing or preparing to sell, on books that close monthly.
+- [How do you consolidate multiple companies in QuickBooks Online?](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online): Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files.
+- [What does a family office need from accounting when it owns operating companies?](https://buildwithporter.com/blog/family-office-accounting-for-operating-companies): What a family office that owns operating businesses needs from its accounting: entity books, consolidation, principal reporting and CPA handoff.
+- [How do you keep the books for a multi-location restaurant group?](https://buildwithporter.com/blog/multi-location-restaurant-bookkeeping): How to keep books for a restaurant group: POS-to-bank matching, delivery payouts, tips, prime cost by location and one consolidated view.
+- [How do you switch away from QuickBooks Live without breaking your books?](https://buildwithporter.com/blog/switching-from-quickbooks-live-bookkeeping): Leaving QuickBooks Live or Intuit Expert Full Service Bookkeeping? Here is how to hand off cleanly, check your QuickBooks Online books and avoid gaps.
 
 Source: https://buildwithporter.com/blog
 
@@ -2759,3 +3157,425 @@ A controller makes sure the books are closed and accurate and explains the resul
 Ideally a few months before the year begins, using the months you have already closed as your starting point. If it is already December, start now with a few key drivers and refine the budget each month as new months close.
 
 Source: https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo
+
+---
+
+# How do you consolidate multiple companies in QuickBooks Online?
+
+Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files.
+
+Keep a separate QuickBooks Online file for each company, record money that moves between them as due to and due from balances, reconcile those balances every month, and then combine the companies' reports with the intercompany balances removed. Do the combining in a spreadsheet, a reporting add-on or a multi-entity system, because separate QuickBooks Online companies do not add themselves together. The mistake to avoid is counting the same money twice.
+
+If you own two or more companies, you have probably tried to answer a simple question: how is the whole group doing? And found that the answer lives in three places that do not add up. This guide shows the standard way to record intercompany activity and consolidate, in plain steps. It is general accounting practice and works whether you do it yourself or have a firm do it. Porter (buildwithporter.com), a finance team plus software, does this for [multi-entity](/multi-entity) groups, and we note below where a firm helps.
+
+## What does consolidation actually mean?
+
+Consolidation means presenting several companies as if they were one. You add the companies' Profit and Loss and Balance Sheet lines together, then remove anything that happened between the companies, since that activity does not change the group's position.
+
+Example: Company A lends Company B money. In A's books, that is a receivable. In B's books, a payable. Add them and the group looks like it has both an asset and a debt that cancel out. The elimination removes both.
+
+## Should each company have its own QuickBooks file?
+
+In most cases, yes. Each legal entity should have its own bank accounts and its own set of books. That keeps liability, tax filings and ownership clean.
+
+Standard QuickBooks Online plans treat each company as a separate file. Intuit also offers a multi-entity product at a higher tier, and add-ons exist for reporting across files. Check Intuit's current documentation for what your plan includes, because product tiers change.
+
+The alternative of tracking several businesses inside one file with classes or locations works for divisions of one legal entity. It is not a substitute for separate entities that have their own owners, lenders or tax filings.
+
+## How do you record transactions between your companies?
+
+Use a pair of balance sheet accounts in every company, named so they are easy to find. Most groups call them Due from [Company] and Due to [Company].
+
+Common cases:
+
+1. **Company A pays an expense for Company B.** In A: reduce cash, increase Due from B. In B: record the expense, increase Due to A.
+2. **Company A transfers cash to Company B.** In A: reduce cash, increase Due from B. In B: increase cash, increase Due to A.
+3. **A management company charges a fee to an operating company.** The charge is revenue in one and expense in the other. The unpaid portion sits in the matching due to and due from accounts.
+4. **Repayments.** Clear the due to and due from accounts in both companies on the same date for the same amount.
+
+The rule that makes this work: every intercompany entry has two sides, and both sides must be recorded on the same date for the same amount. Keep a short written policy so everyone codes it the same way.
+
+## How do you reconcile intercompany balances?
+
+Once a month, after both companies close, compare the balances.
+
+- Company A's Due from B should equal Company B's Due to A, to the penny.
+- If they do not match, find the difference. The usual causes are a one-sided entry, a timing difference between the two companies, an amount entered with a typo or a payment applied to the wrong entity.
+- Fix the difference in the company where the error occurred, then re-compare.
+
+Do not consolidate until the balances agree. If you do, the elimination leaves a leftover amount that distorts the group result.
+
+## How do you eliminate and consolidate?
+
+With every company closed and the intercompany balances tied out, follow these steps.
+
+1. **Standardize the account names.** If Company A calls an account Office Supplies and Company B calls it Supplies, map them to one line.
+2. **Pull the same period from each company.** Use the Profit and Loss and Balance Sheet for the same dates, on the same basis, cash or accrual.
+3. **Add the companies together,** line by line, in a spreadsheet, a reporting add-on or a multi-entity system.
+4. **Eliminate intercompany balances.** Remove the matching due to and due from lines, and any intercompany revenue and expense, such as management fees.
+5. **Check the result.** Total assets should equal total liabilities plus equity. Group cash should equal the sum of the bank accounts. Intercompany lines should net to zero.
+
+Elimination entries are usually made on a separate consolidation worksheet, not by editing either company's books. Keep the worksheet each month so the group results can be traced back.
+
+Our post on [consolidated financials for multiple LLCs](/blog/consolidated-financials-multiple-llcs) walks through the same idea with a plain example.
+
+## What tools can do the combining?
+
+You have three broad choices.
+
+- **A spreadsheet.** Flexible and low-tech. It depends on one person who builds and maintains it, and it breaks quietly when account names change.
+- **A reporting add-on** that reads several QuickBooks files and combines them. Useful for reports. It does not fix inconsistent coding or unreconciled intercompany balances, so those still need attention in each file.
+- **A multi-entity accounting system.** Handles intercompany entries and consolidation inside one system. It usually means migrating, and it is more tool than a two-company group needs.
+
+Whatever you pick, the discipline underneath is the same: consistent accounts, paired entries and a monthly tie-out.
+
+## When should you get help?
+
+Consider outside help when:
+
+- You have more than two or three entities and the monthly consolidation takes days.
+- You recently acquired a business and its books use a different structure. Our [checklist after acquiring a business](/blog/finance-checklist-after-acquiring-a-business) covers the first steps.
+- An investor, lender or buyer expects consolidated statements on a schedule.
+- The books are behind in one or more entities. Start with a [books cleanup](/books-cleanup) so the consolidation has a reliable base.
+
+Porter is a managed finance service, not bookkeeping software. Our team keeps each entity's books, reconciles activity between them and produces a consolidated view. The setup of the entity map and the group reports is done per client, since every structure is different. Taxes means year-end books handed to your CPA. For a look at how we describe counting money once, see [counted once](/use-cases/counted-once).
+
+## FAQ
+
+### Can QuickBooks Online consolidate multiple companies?
+
+Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a multi-entity tier, so check its current documentation for what your plan includes.
+
+### What are due to and due from accounts?
+
+They are balance sheet accounts that track money one company owes another. The company that is owed holds a Due from account, and the company that owes holds a matching Due to account. Both should always agree.
+
+### What is an intercompany elimination?
+
+It is an entry on the consolidation that removes balances and transactions between companies in the group, so the group's statements show only dealings with outside parties.
+
+### How often should intercompany balances be reconciled?
+
+Monthly at a minimum, after each company closes. Groups with many transactions between entities often reconcile more often so differences are caught while records are fresh.
+
+### Do I need a firm to consolidate my companies?
+
+Not always. Two simple entities can be consolidated by an owner with a spreadsheet and a clear process. A firm helps when entities multiply, books are behind, or outside parties need consolidated statements on a schedule.
+
+Source: https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online
+
+---
+
+# What does a family office need from accounting when it owns operating companies?
+
+What a family office that owns operating businesses needs from its accounting: entity books, consolidation, principal reporting and CPA handoff.
+
+A family office that owns operating companies needs three things from accounting: clean, current books for every entity, one consolidated view of the group with activity between entities removed, and a reporting package the principals can read without a finance degree. Investment, trust and personal tax work is a different job and usually sits with other specialists. The gap most offices feel is the operating-company side, where each business keeps its books its own way.
+
+Search for family office accounting and you find two kinds of provider. Large firms and software built for investment portfolios, partnerships and wealth reporting. And local bookkeepers who know one business well. Many families fall between them. They own a handful of operating companies, a few real estate entities and some holding companies, and nobody is looking at the whole thing. This post explains what that work involves and how to evaluate help with it. Porter (buildwithporter.com) is a finance team plus software that does the operating-company part, and we are clear below about what we do not do.
+
+## What is the difference between family office accounting and operating-company accounting?
+
+Family office work covers two different jobs.
+
+**Wealth and investment accounting** tracks portfolios, partnership interests, trusts, capital calls, performance and estate planning. It usually involves investment administrators, trust officers, attorneys and tax advisors.
+
+**Operating-company accounting** is the books of the businesses the family owns: their bank accounts, bills, payroll, receivables, closes and statements. This is bookkeeping and accounting in the ordinary sense, repeated across several entities.
+
+Porter does the second job. We keep each operating company's books current, consolidate them, and hand clean year-end books to the CPA who prepares the returns. We do not manage investments, trusts or personal tax planning.
+
+## Why is the operating-company side so often messy?
+
+Because each company was set up at a different time, for a different reason, by a different person.
+
+- One business uses QuickBooks, another uses a spreadsheet, a third uses whatever its bookkeeper preferred.
+- Account names differ, so the same expense lives in four places.
+- Real estate entities hold property while an operating company pays the rent, and the books do not agree.
+- The family loans money between entities informally, with nothing recorded the same way on both sides.
+
+Each company can be fine on its own. Together they cannot be added up without a lot of manual work, which is why principals often receive group numbers late and with caveats.
+
+## What should the books for each entity look like?
+
+Every entity should have its own set of books, closed monthly, with its own bank and credit card accounts. The key word is consistent. Use a shared account structure so that rent, payroll and professional fees land in the same place in every company, even when the businesses differ.
+
+Consistency is what makes comparison and consolidation possible later. It is far cheaper to set up on day one than to remap years of history.
+
+If the books are behind, start with a cleanup. Our [books cleanup](/books-cleanup) service covers getting entities back to a reliable baseline before the monthly work begins.
+
+## How do you consolidate several entities?
+
+Consolidation means combining the entities' statements into one Profit and Loss and one Balance Sheet for the group.
+
+1. Make sure every entity is closed for the same period.
+2. Map each entity's accounts to a shared structure.
+3. Add the entities together.
+4. Remove activity between them. A loan from one entity to another appears as an asset in one set of books and a liability in another. A management fee is revenue in one and expense in the other. Within the group, neither is real.
+5. Review the result and reconcile the intercompany balances so both sides agree.
+
+Step four is the one spreadsheets get wrong. For a longer walkthrough, read [how to consolidate financials across multiple LLCs](/blog/consolidated-financials-multiple-llcs), or see our [multi-entity](/multi-entity) page.
+
+## What should principals actually receive?
+
+A reporting package should answer the questions the family asks, in the order they ask them. A typical monthly package for principals includes:
+
+- A consolidated Profit and Loss and Balance Sheet.
+- The same statements for each entity.
+- Cash by entity and for the group. For a view of how to think about that, see [how much cash your business should hold](/blog/how-much-cash-should-your-business-hold).
+- Balances owed between entities.
+- A short note on anything unusual and what is being done about it.
+
+The package should be short enough to be read. The detail sits behind it for anyone who wants it.
+
+## What does Porter set up for a family office?
+
+Porter is a managed finance service, not bookkeeping software. Our team works inside software built for the job and covers bookkeeping and accounting, accounts receivable and payable, payroll oversight and reporting.
+
+For family offices, the consolidation and reporting described above, including balance sheet eliminations between entities and a monthly principal reporting package, are set up per client using custom objects. They are not out of the box. Every family structure is different, so we build the entity map and the report around yours during onboarding and then maintain it.
+
+Taxes means year-end books handed to your CPA. We work alongside your CPA, wealth advisors and attorneys, and we do not replace them. Our [family offices page](/family-offices) has the overview, and our [security page](/security) explains how we protect your data.
+
+## How do you evaluate a provider for this work?
+
+Ask any provider, including us, these questions.
+
+1. Do you keep separate books for each entity, and can you show me how you map them together?
+2. How do you record and reconcile money moving between our entities?
+3. What do principals receive each month, and can I see a sample?
+4. What is out of scope, such as investments, trusts and personal tax?
+5. How do you work with our CPA, and what do they receive at year end?
+6. Who is our point of contact and who reviews the work?
+7. How is our data protected and who can see it?
+
+You may also want help above bookkeeping, such as budgeting or cash planning. Our guide to [bookkeeper, controller and fractional CFO](/guides/fractional-cfo-vs-controller-vs-bookkeeper) explains where each role stops.
+
+## FAQ
+
+### What is family office accounting?
+
+It covers the accounting a family office needs, which often splits into investment and wealth accounting and the accounting for operating companies and real estate the family owns. Providers usually specialize in one side or the other.
+
+### Does Porter do family office accounting?
+
+Porter handles the operating-company side: books for each entity, consolidation, and principal reporting, set up per client with custom objects. It does not manage investments, trusts or personal tax planning.
+
+### Can one provider handle several entities and a consolidated report?
+
+Yes, if the provider treats each entity as its own set of books and builds the consolidation deliberately, including removal of activity between entities. Ask to see how intercompany balances are reconciled.
+
+### Who prepares the tax returns?
+
+Your CPA does. At Porter, taxes means year-end books handed to your CPA, so the returns are prepared from clean, reconciled records.
+
+### What does a family office reporting package include?
+
+Typically a consolidated Profit and Loss and Balance Sheet, statements by entity, cash by entity, intercompany balances and a short summary of issues. The exact contents are set up around what the principals want to see.
+
+Source: https://buildwithporter.com/blog/family-office-accounting-for-operating-companies
+
+---
+
+# How do you keep the books for a multi-location restaurant group?
+
+How to keep books for a restaurant group: POS-to-bank matching, delivery payouts, tips, prime cost by location and one consolidated view.
+
+Keep each location's books separate and consistent, match POS sales to bank deposits every week, split delivery-app payouts into sales and fees, record tips as money owed to staff, and measure prime cost by location on a weekly cadence. Then roll the locations into one consolidated view with transfers between your companies removed. The work is not complicated, but it is relentless, and it breaks when each location does it differently.
+
+Restaurant books look easy until a second location opens. One kitchen produces one set of numbers. Three kitchens produce three versions of the truth, each coded a little differently, each with its own deposits, tip handling and vendors. This post covers the parts of restaurant bookkeeping that matter most, and what it takes to keep them clean across locations. Porter (buildwithporter.com) is a finance team plus software that does this work for restaurant groups, and we point out below where our approach is set up per client, not out of the box.
+
+## What is different about restaurant bookkeeping?
+
+A restaurant runs on high volume, thin margins and several money flows that arrive net of something else. Sales come through a POS, then settle to the bank days later after processing fees. Delivery platforms pay one number after taking commissions and promotions. Tips are collected from guests and owed to staff. Food costs move weekly, and labor moves daily.
+
+A general bookkeeper can record all of that. The question is whether the records tell you something you can act on this week. Books built only for tax purposes tend to answer that question a month late.
+
+## How should POS sales be matched to bank deposits?
+
+Start from the POS report, not the bank statement. For each day, the POS shows gross sales, discounts, voids, comps, sales tax collected, tips and service charges. The bank shows net card deposits, cash deposits and processor fees.
+
+The job is to tie the two together every week.
+
+- Record sales by category from the POS report, with sales tax and tips posted to liability accounts, not income.
+- Post card processing fees to an expense account so fees do not disappear from the deposit.
+- Reconcile expected deposits to actual deposits, and investigate differences while the shift schedule is still fresh.
+
+If deposits are simply booked as revenue, sales are understated by fees and overstated by tips, and nobody can explain a variance. If you want a deeper look at what a monthly review should catch, see our [month-end close checklist](/blog/month-end-close-checklist-small-business).
+
+## How do you account for delivery apps?
+
+Delivery platforms deposit a net amount. That net hides gross sales, commissions, marketing fees, refunds and adjustments.
+
+Break each payout into those components, using the platform's payout report. Gross sales go to a delivery revenue account, and the fees go to expense accounts you can total by platform. That one change often shows which channels are worth the commission and which are quietly costing margin.
+
+## How should tips be recorded?
+
+Tips are not restaurant revenue. They are money collected on behalf of staff. Record card tips as a liability when the sale posts, then clear the liability when tips are paid out through payroll or cash. The balance in that account should come back near zero after each pay cycle. If it grows, something is not being paid out, or is being recorded twice.
+
+How tips are paid varies by restaurant, so the process should be written down per location and checked against how payroll actually runs. Porter oversees payroll and ties it back to the books, but your payroll provider and your tip policy stay your own.
+
+## What is prime cost, and how should you track it?
+
+Prime cost is food and beverage cost plus labor cost, usually expressed against sales. It is the figure many operators watch most closely because it covers the two largest controllable costs.
+
+To track it weekly by location, you need three inputs:
+
+1. Sales by location for the week, from the POS.
+2. Cost of goods sold, which needs purchases and inventory counts. Purchases come from vendor invoices coded consistently. The inventory change comes from counts at the start and end of the period.
+3. Labor cost, from payroll and any accrued wages for the week.
+
+Common errors are skipping inventory counts, coding food and supplies into one account, and treating a payroll that straddles two weeks as one week's labor. Decide how each is handled, apply it the same way everywhere, and prime cost becomes comparable between locations.
+
+Percentages are only useful if the underlying categories are the same everywhere, so most of the work is standardizing the chart of accounts.
+
+## How should each location be set up?
+
+There are two common structures.
+
+**One legal entity per location.** Each location has its own bank accounts and books. This is clean for liability and for partners or investors in specific locations, and it requires intercompany accounts for any money that moves between locations.
+
+**One entity with locations tracked inside it.** Tracking uses classes or departments. It is simpler to administer but depends heavily on discipline in coding.
+
+Neither is automatically right. What matters is that every location follows the same account structure and that your accountant and attorney agree with the legal setup. Our page on [multi-entity bookkeeping](/multi-entity) goes deeper on the entity side.
+
+## How do you combine locations into one view?
+
+Once each location is clean, combine them. Add each location's Profit and Loss and Balance Sheet, then remove activity between your own companies. A management fee charged by a parent company to a location, for example, shows up as revenue in one set of books and expense in another. In the group view, it is neither.
+
+Without that step, the group's revenue and expenses are both overstated, and the numbers are not comparable to any outside benchmark. For a plain explanation of this, read our post on [consolidated financials for multiple LLCs](/blog/consolidated-financials-multiple-llcs).
+
+## What does Porter set up for a restaurant group?
+
+Porter is not bookkeeping software. It is a managed finance service: a finance team plus software. For restaurant groups, our team can set up the reports above, such as weekly prime cost and labor percentage by location, delivery-app payouts split into sales and fees, tips recorded as owed to staff, and a consolidated group view.
+
+These are set up per client using custom objects, not out of the box. Every restaurant group has a different POS, delivery mix, tip policy and payroll setup, so we build the structure around yours in onboarding, then maintain it. Our [restaurants page](/restaurants) has the overview. Year-end books go to your CPA for taxes.
+
+If your books are behind or inconsistent between locations, we start with a [books cleanup](/books-cleanup) so the weekly reporting has a clean base.
+
+## What should you do first?
+
+If you are doing this yourself or evaluating a firm, work in this order:
+
+1. Standardize the chart of accounts across locations.
+2. Match POS sales to deposits weekly for every location.
+3. Split delivery payouts and set up the tips liability.
+4. Add weekly inventory and labor so prime cost can be calculated.
+5. Consolidate, with transfers between companies removed.
+
+## FAQ
+
+### What should restaurant bookkeeping include?
+
+It should include POS sales matched to deposits, delivery payouts split into sales and fees, sales tax and tip liabilities, vendor bills coded consistently, payroll recorded each period, bank reconciliations and a monthly close with reports by location.
+
+### How often should a restaurant review prime cost?
+
+Many operators review it weekly, because a month is long enough for overtime or price increases to cost real margin. Weekly review needs sales, inventory counts and labor cost available soon after the week ends.
+
+### Should each restaurant location be its own legal entity?
+
+Many groups do this for liability and for location-level partners, but it is a legal and tax decision. Confirm it with your attorney and CPA. Bookkeeping can support either structure if the account setup is consistent.
+
+### Can QuickBooks handle a multi-location restaurant?
+
+QuickBooks can handle the ledger, often with classes or separate company files per location. Restaurant-specific reporting such as recipe costing or theoretical food cost usually needs added tools or a custom setup.
+
+### Does Porter provide restaurant bookkeeping?
+
+Yes. Porter is a finance team plus software that works with restaurant groups. Restaurant-specific reporting is set up per client with custom objects, not out of the box, and year-end books are handed to your CPA for taxes.
+
+Source: https://buildwithporter.com/blog/multi-location-restaurant-bookkeeping
+
+---
+
+# How do you switch away from QuickBooks Live without breaking your books?
+
+Leaving QuickBooks Live or Intuit Expert Full Service Bookkeeping? Here is how to hand off cleanly, check your QuickBooks Online books and avoid gaps.
+
+Pick a clean handoff date, confirm the last month your current bookkeeper fully closed, export your records and keep your QuickBooks Online file, since the books live in your account. Then have the new provider review that file before the first month of work, so any cleanup is scoped and no month falls into a gap. Most switching problems come from unclear handoff dates, not from the new provider.
+
+QuickBooks Live is Intuit's bookkeeping service for QuickBooks Online, and Intuit now also markets it as Intuit Expert Full Service Bookkeeping. Owners leave it for ordinary reasons: they need more than monthly categorization and reconciliation, they add entities, they want reporting or payroll oversight, or they simply want a different working relationship. None of those is a criticism of the service. This guide covers the practical side of moving on. Porter (buildwithporter.com), a finance team plus software, is one option people consider, and a [side-by-side comparison](/compare/quickbooks-live-alternative) is available. The steps below apply whichever provider you choose.
+
+## Do you lose your books when you leave?
+
+No. According to Intuit's help articles, which we last checked in November 2026 and which you should re-check before you act, the service is an add-on to QuickBooks Online and the books live in your own QuickBooks Online account. If you cancel the expert service, you can keep your QuickBooks Online subscription and your file.
+
+That is the most important fact in a switch. Your data does not move. Only the people working in it change. Confirm this in writing for your own account before you give notice.
+
+## What should you do before you give notice?
+
+Do the following while the current bookkeeper is still working, since they know the history.
+
+1. **Find out where the work stands.** Ask which months are closed and reconciled, which are in progress and what questions are open. If the service is still in its initial cleanup phase, wait until you know which months are complete.
+2. **Pick a handoff date.** Choose the last day of a month. Mid-month handoffs create reconciliation fragments that nobody owns.
+3. **Ask for a closing package.** Ask for final reports for the last closed month, a list of open questions and any written accounting policies they followed.
+4. **Download your own copies.** Export the key reports, the chart of accounts and the transaction list, and save bank statements for the same period.
+5. **Check user access.** Make sure you are the primary admin on the QuickBooks Online account and that you can add and remove users yourself.
+
+## What should the new provider check in your QuickBooks Online file?
+
+Whoever takes over should review the file before the first month of work, not after. At a minimum they should look at these areas:
+
+- **Reconciliations.** Does each bank and credit card account reconcile to the statement, and does the last reconciled date match what you were told?
+- **Uncategorized and suspense balances.** Large balances in uncategorized, ask my accountant or opening balance equity accounts usually mean unresolved work.
+- **Accounts receivable and payable.** Do the open invoices and bills match reality? Intuit's help articles say invoices, bills, accounts receivable and accounts payable are not part of the full-service bookkeeping offer, so these are common places to find gaps.
+- **Payroll.** Intuit notes that payroll is a separate product from the service. Confirm payroll entries tie to your payroll reports.
+- **Sales tax and other liabilities.** Check that liability accounts are in line with what you owe.
+- **Chart of accounts.** Look for duplicates, accounts that overlap and categories nobody understands.
+
+A good reviewer will give you a short written list: what is clean, what needs fixing, what it will take and what you need to provide. If you want to see how a catch-up is usually scoped, read how to [catch up on bookkeeping](/blog/how-to-catch-up-on-bookkeeping) and our [books cleanup](/books-cleanup) page.
+
+## What if the books are behind or messy?
+
+Then cleanup comes first, and the new provider should say so. Cleanup means reconciling every account for each missing or unreliable period, resolving uncategorized transactions, fixing duplicates and confirming opening balances.
+
+Ask how far back the cleanup goes. For most owners the answer is the start of the current tax year or the period their CPA needs. The aim is a reliable baseline from which every later month is routine.
+
+Do not let cleanup and the first live month blur together. Agree which periods are cleanup and which are regular work, so you are not guessing what the monthly work covers.
+
+## How do you avoid a gap in the monthly close?
+
+A gap is the period between the old provider's last closed month and the new provider's first closed month. To avoid one:
+
+1. Name the last month closed by the old provider.
+2. Name the first month the new provider owns.
+3. If there is a month in between, assign it to someone in writing.
+4. Have the new provider reconcile the first month against statements, not against the old provider's work.
+
+Our [month-end close checklist](/blog/month-end-close-checklist-small-business) shows what a closed month should include, which makes a good yardstick for the first month.
+
+## What changes if you need more than bookkeeping?
+
+Some owners switch because their needs outgrew a bookkeeping-only service. Typical examples:
+
+- More than one entity, with money moving between them. See [multi-entity bookkeeping](/multi-entity).
+- Invoicing, bill payment and collections work that currently falls to the owner.
+- Payroll that needs someone to oversee it and tie it to the books.
+- Monthly reporting for lenders, partners or investors.
+
+A managed finance service like Porter covers those areas: bookkeeping and accounting, accounts receivable and payable, payroll oversight and reporting, with year-end books handed to your CPA for taxes. It is not bookkeeping software. If your needs are simpler and you want to stay in QuickBooks Online with a dedicated bookkeeper, the Intuit offer may be a good fit, and we say so.
+
+To compare providers on equal terms, use our [checklist for choosing an outsourced bookkeeping firm](/guides/how-to-choose-an-outsourced-bookkeeping-firm). For the general process of changing providers, see [how to switch bookkeepers](/blog/how-to-switch-bookkeepers).
+
+## FAQ
+
+### Is QuickBooks Live the same as Intuit Expert Full Service Bookkeeping?
+
+Intuit uses QuickBooks Live in its help articles and also markets the full-service bookkeeping offer under Intuit Experts names. Intuit's wording has been changing, so check its current pages.
+
+### Do I keep my QuickBooks Online file if I cancel?
+
+Per Intuit's help articles, the service is an add-on to QuickBooks Online and the books live in your account, so you can keep your subscription and file. Confirm this for your own account in writing before you cancel.
+
+### Can I move from QuickBooks Live to another provider and keep using QuickBooks Online?
+
+Yes. A new provider can work in the same QuickBooks Online file. The key steps are a clean handoff date, a review of the file and clear agreement on which months are cleanup.
+
+### What should I ask a new provider about cleanup?
+
+Ask how far back they will review, how they scope and bill cleanup, whether the same team does the monthly work afterwards, and what they need from you to start.
+
+### What if my QuickBooks Online books are a mess when I switch?
+
+Start with a cleanup. Reconcile every account for the unreliable periods, resolve uncategorized items and confirm opening balances. Then move to a normal monthly close with a clearly agreed first month.
+
+Source: https://buildwithporter.com/blog/switching-from-quickbooks-live-bookkeeping

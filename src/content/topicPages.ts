@@ -3,6 +3,8 @@ const ORIGIN = "https://buildwithporter.com";
 // Reason: the guide's Article JSON-LD needs its production publish date. Set this to the
 // production publish day (ISO) when the page ships.
 export const GUIDE_PUBLISH_DATE = "2026-12-14";
+// Reason: the content batch 2 guides (Michael, Dec 13) publish on their own go-live day.
+export const BATCH_2_PUBLISH_DATE = "2026-12-14";
 
 export type TopicLink = { href: string; label: string };
 export type TopicFaq = { q: string; a: string; more?: TopicLink };
@@ -59,6 +61,15 @@ const invoices = { href: "/use-cases/invoice-nobody-billed", label: "The invoice
 const switchBookkeepers = { href: "/blog/how-to-switch-bookkeepers", label: "How to switch bookkeepers" };
 const quickbooksLive = { href: "/compare/quickbooks-live-alternative", label: "QuickBooks Live alternative" };
 const multiEntityCompared = { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting compared" };
+const faqLink = { href: "/faq", label: "Common questions" };
+const aiGuide = { href: "/guides/ai-bookkeeping-firms", label: "AI bookkeeping firms guide" };
+const aiBlog = { href: "/blog/what-does-ai-bookkeeping-actually-mean", label: "What does \"AI bookkeeping\" actually mean?" };
+const monthEnd = { href: "/blog/month-end-close-checklist-small-business", label: "Month-end close checklist" };
+const consolidatedLlcs = { href: "/blog/consolidated-financials-multiple-llcs", label: "Consolidated financials for multiple LLCs" };
+const afterAcquisition = { href: "/blog/finance-checklist-after-acquiring-a-business", label: "Finance checklist after acquiring a business" };
+const consolidateQbo = { href: "/blog/consolidate-multiple-companies-quickbooks-online", label: "Consolidate multiple companies in QuickBooks Online" };
+const chooseFirm = { href: "/guides/how-to-choose-an-outsourced-bookkeeping-firm", label: "How to choose an outsourced bookkeeping firm" };
+const outsourcedVsInHouse = { href: "/guides/outsourced-bookkeeping-vs-in-house-vs-software", label: "Outsourced vs in-house vs software" };
 
 export const MULTI_ENTITY_PAGE: TopicPage = {
   path: "/multi-entity",
@@ -1563,6 +1574,315 @@ export const TOPIC_PAGES: TopicPage[] = [
       { href: "/developers", label: "Developers" },
       { href: "/support", label: "Support" },
     ],
+  },
+  {
+    path: "/guides/how-to-choose-an-outsourced-bookkeeping-firm",
+    label: "How to choose an outsourced bookkeeping firm",
+    title: "How to Choose an Outsourced Bookkeeping Firm",
+    description: "A practical checklist for choosing an outsourced bookkeeping firm: scope, review process, entities, payroll, security, onboarding and exit terms.",
+    h1: "How to choose an outsourced bookkeeping firm: a 10-question checklist",
+    lede: "Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.",
+    intro: ["Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    sections: [
+      {
+        kind: "blocks",
+        title: "What should an outsourced bookkeeping firm deliver every month?",
+        blocks: [
+          { p: "Ask for the monthly deliverables as a list, not a promise." },
+          { p: "A reasonable baseline is bank and card reconciliations, categorized transactions, a closed period, a Profit and Loss, a Balance Sheet and a short note on anything unusual. Beyond that, ask whether the scope includes bill pay and invoicing, payroll, sales tax, and reporting such as cash flow or budget versus actual." },
+          { p: "The red flag is vague scope. If the firm cannot tell you what you get on the tenth of the month, you will find out on the twentieth." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "Who actually reviews the work?",
+        blocks: [
+          { p: "This is the most useful question on the list. Ask who does the work, who reviews it, and what a review means." },
+          { ul: ["Is the work done by a person, by software, or by software with a person checking the exceptions?", "Is the reviewer a different person from the preparer?", "Can you see what was changed and why?"] },
+          { p: "AI and automation are now common in this category, and that is fine. The point is accountability. When a transaction is miscategorized, someone should be responsible for catching it. For more on separating real AI work from marketing, see [what AI bookkeeping actually means](/blog/what-does-ai-bookkeeping-actually-mean)." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How does the firm handle more than one entity?",
+        blocks: [
+          { p: "If you have, or expect to have, more than one company, ask this early. Many firms are built for a single entity and treat the rest as extra work." },
+          { p: "Ask how they record money moving between your companies, whether each entity keeps its own books, and whether they can produce a consolidated report with activity between your companies removed. Our page on [multi-entity bookkeeping](/multi-entity) explains the approach we take, and our comparison of [multi-entity accounting options](/compare/multi-entity-accounting) covers the categories of provider you will meet." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What is included for payroll and taxes?",
+        blocks: [
+          { p: "These two words mean very different things in different contracts." },
+          { p: "For payroll, ask whether the firm runs it, oversees it, or only records it. At Porter, we oversee payroll. Ask any firm to define its verb in the contract." },
+          { p: "For taxes, ask whether the firm files returns or hands clean books to your CPA. At Porter, taxes means year-end books handed to your CPA. If a firm says \"tax-ready,\" ask what that includes." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How does the firm treat messy or behind books?",
+        blocks: [
+          { p: "If your books are behind, ask how cleanup is scoped and billed, how long it takes, and whether the same team does cleanup and the monthly work. Some firms hand cleanup to a separate team. The risk is a gap in context between the two." },
+          { p: "Also ask what the firm will not fix. A good answer names limits, such as records you must supply or a CPA decision it will not make for you. If you are catching up, our [books cleanup](/books-cleanup) page and the guide to [catching up on bookkeeping](/blog/how-to-catch-up-on-bookkeeping) show what a sensible process looks like." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "Who is your point of contact, and how fast do questions get answered?",
+        blocks: [
+          { p: "Ask for a named contact, a response time and a channel. Then test it before you sign. Send a real question to the sales contact and see how long it takes to get a real answer." },
+          { p: "Also ask what happens when your contact is out. Firms that rely on one person per client can stall." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How will you see your numbers?",
+        blocks: [
+          { p: "Ask to see a sample monthly package and the dashboard or reporting you would actually use. A financial statement that arrives as a PDF a month late is not the same as numbers you can ask questions of during the month." },
+          { p: "Ask whether you can see the underlying transactions and whether you own the data. You should be able to export your books, in a usable form, at any time." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How does the firm protect your data?",
+        blocks: [
+          { p: "You are handing over bank connections, vendor details and sometimes payroll data. Ask about access controls, who can see your data, how credentials are stored and how access is removed when someone leaves the firm. Look for a written security overview, like the one on our [security page](/security), and ask for the answers to be in the contract or a security document, not on a sales call." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What does onboarding look like?",
+        blocks: [
+          { p: "Ask how long onboarding takes, what you must provide, and what the firm does in the first thirty days. Ask for the steps in order. A reasonable onboarding includes access to bank and card accounts, a review of the chart of accounts, opening balances and a first close you can check." },
+          { p: "Be wary of onboarding that depends on you sending documents over several weeks with no plan for who chases what." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How do you leave if it is not working?",
+        blocks: [
+          { p: "Ask about the contract term, notice period and what you receive on exit. You should get your accounting file, reconciliations and supporting documents in a form your next provider can use. Our guide to [switching bookkeepers](/blog/how-to-switch-bookkeepers) walks through what a clean handoff looks like." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How do you score the answers?",
+        blocks: [
+          { p: "Give each of the ten areas a score of zero, one or two: zero for vague, one for acceptable, two for specific and in writing. Add the scores." },
+          { ul: ["Anything below ten means you are buying on trust.", "Ten to fifteen means the firm is workable for simple books.", "Sixteen or higher means the firm has thought about the hard parts."] },
+          { p: "Weight the areas that match your situation. If you have several entities, the entity question counts double. If your books are behind, so does cleanup." },
+          { p: "To compare the kinds of providers you will see, read our guide to [AI bookkeeping firms](/guides/ai-bookkeeping-firms) and our explainer on [outsourced vs in-house vs software](/guides/outsourced-bookkeeping-vs-in-house-vs-software)." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What would we ask Porter?",
+        blocks: [
+          { p: "Run the same checklist on us. Porter is a finance team plus software, a managed finance service, not bookkeeping software. We cover bookkeeping and accounting, accounts receivable, accounts payable, payroll oversight, and reporting, and we hand year-end books to your CPA. If the answers on this list do not fit what you need, we will say so." },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What should I look for in an outsourced bookkeeping firm?", a: "Look for a defined monthly deliverable, a named reviewer, clear handling of your entities and payroll, written security practices, a structured onboarding and an exit process that returns your books in usable form." },
+      { q: "How do I compare bookkeeping firms fairly?", a: "Ask every firm the same ten questions in writing and score the answers for specificity. Compare scope and review process before anything else, since two firms can describe the same service very differently." },
+      { q: "What are red flags when hiring a bookkeeping firm?", a: "Vague scope, no named reviewer, no clear answer on what happens to your books if you leave, pressure to sign before you have seen a sample deliverable, and slow responses to pre-sale questions." },
+      { q: "Should a bookkeeping firm file my taxes?", a: "Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares and files the return. Ask each firm exactly what its tax scope is. At Porter, taxes means year-end books handed to your CPA." },
+      { q: "How long does it take to switch to a new bookkeeping firm?", a: "It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first." },
+    ],
+    related: [services, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
+  },
+  {
+    path: "/guides/outsourced-bookkeeping-vs-in-house-vs-software",
+    label: "Outsourced vs in-house vs software",
+    title: "Outsourced vs In-House Bookkeeping vs Software",
+    description: "Software, an in-house bookkeeper or an outsourced firm? See how each option compares on cost drivers, control, risk and fit, and how to pick.",
+    h1: "Outsourced bookkeeping vs in-house vs software: which fits your business?",
+    lede: "Software is enough when your books are simple and someone on your team reviews them every month. An in-house bookkeeper fits when volume or daily judgment calls justify a dedicated person. Outsourced bookkeeping fits when you want a closed month on a schedule without hiring, and a managed finance service, a finance team plus software like Porter (buildwithporter.com), fits when you also need payroll oversight, several entities or reporting someone can explain.",
+    intro: ["Most owners do not choose between these options on purpose. They start with software because it is quick, hire someone when it gets messy, and look for an outside firm when that person leaves or the business outgrows them. This guide lays the three options side by side so you can choose before the books force the decision.\n"],
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    sections: [
+      {
+        kind: "blocks",
+        title: "What are the three ways to handle bookkeeping?",
+        blocks: [
+          { p: "**Software only.** You connect bank accounts to accounting software, set rules, and review the output yourself. The software can categorize transactions, match receipts and suggest reconciliations. A person on your side is still responsible for deciding what is right." },
+          { p: "**An in-house bookkeeper.** An employee or a part-time contractor works inside your accounting system and your business. They know the vendors, the owner, and which odd transaction last March was a refund and not a sale." },
+          { p: "**An outsourced firm.** An outside team runs the bookkeeping for you on a set schedule. Some firms are mostly people using standard tools. Some are mostly software with a reviewer. A few, including Porter, are a finance team that works inside software built for the job and covers more than the ledger." },
+          { p: "Those three are not rigid categories. Plenty of owners run a mix: software for the daily feed, a part-time bookkeeper for the close, and a CPA for year-end." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "When is software enough?",
+        blocks: [
+          { p: "Software can carry the load when four things are true at once." },
+          { ul: ["You have one entity and a modest number of transactions.", "Your revenue is simple to record, with few clearing accounts, deposits or platform payouts.", "Nobody outside the business, such as a lender, investor or buyer, depends on the monthly numbers.", "A named person on your team owns the monthly review and actually does it."] },
+          { p: "The last point is where software-only setups fail most often. The tool did its job, and nobody looked. Errors then pile up quietly until tax time, when a CPA has to sort them out. Software does the repetitive part. It does not take accountability for the result." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "When does an in-house bookkeeper make sense?",
+        blocks: [
+          { p: "An in-house bookkeeper makes sense when the work is daily and the context lives inside your company. Common signs:" },
+          { ul: ["You process enough invoices, bills and deposits that someone is busy with the books most of the week.", "Transactions need a conversation with operations before they can be coded.", "You want one person who can answer a question in five minutes."] },
+          { p: "The tradeoff is that one person is a single point of failure. Vacations, turnover and sick days become close delays. A bookkeeper also tends to know the ledger better than the controls around it. Review, approvals and a second set of eyes usually have to be built by you. Hiring is also a management task, not just a payroll line, and many bookkeepers want a manager or a CPA who can answer their accounting questions." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "When does outsourced bookkeeping make sense?",
+        blocks: [
+          { p: "Outsourcing makes sense when you want the result, a closed and reviewed set of books on a predictable date, more than you want to manage the work." },
+          { ul: ["You do not have enough work for a full-time hire but too much for you to carry.", "You want coverage for time off and turnover that does not depend on one person.", "You need cleanup, catch-up or a transition before you can rely on the numbers. Our [books cleanup](/books-cleanup) service exists for exactly that starting point.", "You want someone who has seen the same problem in other companies."] },
+          { p: "What you give up is some closeness. An outside team learns your business through onboarding, documents and questions, not by sitting next to you. The better firms close that gap with a clear intake process, a named contact and written questions on anything unusual." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "Where does AI fit in each option?",
+        blocks: [
+          { p: "AI is now part of all three. Software vendors use it to categorize and match transactions. In-house bookkeepers use assistants to draft questions and summarize variances. Outsourced firms use it to speed up the repetitive work." },
+          { p: "What AI does well is pattern work: a vendor that was coded to office supplies the last twelve times is probably office supplies again. What it handles poorly is judgment: a payment that could be a loan, an owner draw or an expense, a deposit that spans two invoices, or an entity paying another entity's bill." },
+          { p: "So the useful question is not whether a provider uses AI. It is who is accountable when the AI is wrong, and how that gets caught. For a longer treatment, read [what AI bookkeeping actually means](/blog/what-does-ai-bookkeeping-actually-mean)." },
+        ],
+      },
+      {
+        kind: "table",
+        title: "How do the three options compare?",
+        columns: ["", "Software only", "In-house bookkeeper", "Outsourced firm"],
+        rows: [
+          ["Who does the work", "You or a team member", "One employee or contractor", "An outside team"],
+          ["Best fit", "One simple entity, light volume", "Steady daily volume, deep context", "Owners who want a delivered close"],
+          ["Main risk", "Nobody reviews the output", "One person, no backup", "Slow context transfer"],
+          ["Covers time off", "No", "Only if you plan for it", "Yes, by design"],
+          ["Handles several entities", "Possible, but manual", "Depends on the person", "Depends on the firm"],
+          ["Reporting beyond the ledger", "Limited", "Depends on the person", "Depends on the firm"]
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What are the hidden costs of each?",
+        blocks: [
+          { p: "Every option carries costs that do not show up on a price sheet." },
+          { p: "**Software only:** your time, and the cost of fixing a long stretch of unreviewed books. Owners often discover this when they try to raise money, sell, or hand a CPA a year of data that does not tie to the bank." },
+          { p: "**In-house:** recruiting, training, backup coverage, and the management time to review the work. If your bookkeeper leaves, the documentation usually leaves too." },
+          { p: "**Outsourced:** onboarding effort on your side and the risk of a firm that is slow to answer questions. The price of a cheap firm can be an expensive cleanup later, so check how the firm reviews its own work. Our [guide to choosing an outsourced bookkeeping firm](/guides/how-to-choose-an-outsourced-bookkeeping-firm) gives a checklist." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What if you have more than one entity?",
+        blocks: [
+          { p: "Several entities change the math. Each one has its own bank accounts and books, and money moves between them. Software-only setups usually leave you consolidating in spreadsheets. A single in-house bookkeeper has to hold every entity's rules in their head. An outsourced firm can work if it handles intercompany activity and consolidation on purpose, not as an afterthought. We cover that in [multi-entity bookkeeping](/multi-entity)." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How do you decide?",
+        blocks: [
+          { p: "Answer these five questions in order." },
+          { ol: ["Does anyone outside the business rely on your monthly numbers? If yes, rule out software only unless someone qualified reviews it.", "Is there enough work to keep a person busy most weeks? If yes, consider an in-house hire. If no, outsource.", "Can you cover absences and turnover? If not, outsourcing removes that risk.", "Do you have more than one entity, payroll to oversee or reporting you cannot build alone? If yes, look at a managed finance service and not just a bookkeeper.", "Are the books behind or messy now? Fix that first, whatever you choose next."] },
+          { p: "If you are comparing providers after this, start with our [list of AI bookkeeping firms and how they differ](/guides/ai-bookkeeping-firms), or see the full range of [Porter services](/services)." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "Where does Porter fit?",
+        blocks: [
+          { p: "Porter is not bookkeeping software. It is a finance team plus software, a managed finance service. Our team handles bookkeeping, accounts receivable and payable, oversees payroll, and prepares reporting, then hands clean year-end books to your CPA for taxes. It is built for owners who want the finance function handled without building a department." },
+          { p: "If that sounds like your situation, the next step is a conversation about your books as they are today." },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is outsourced bookkeeping better than hiring a bookkeeper?", a: "It depends on volume and risk. A hire fits steady daily work and deep company context. Outsourcing fits owners who want a closed set of books on a predictable date and coverage for time off, without managing a hire." },
+      { q: "Can accounting software replace a bookkeeper?", a: "Software can replace data entry and a lot of categorization. It cannot replace accountability for review, judgment calls or reconciling unusual transactions. If nobody qualified reviews the output each month, errors build up." },
+      { q: "Is AI bookkeeping reliable enough to trust?", a: "AI is reliable on repeated patterns and less reliable on unusual transactions. Trust depends on the review process around it: who checks the output, how exceptions are flagged and who is accountable for corrections." },
+      { q: "What is the difference between a bookkeeping firm and a managed finance service?", a: "A bookkeeping firm focuses on recording and reconciling transactions. A managed finance service, such as Porter, pairs a finance team with software and also covers areas like receivables, payables, payroll oversight and reporting." },
+      { q: "When should a growing business move from software to a firm?", a: "Move when the books are behind, when lenders, investors or buyers need reliable numbers, when you add entities, or when nobody on your team has time to review the monthly close." },
+    ],
+    related: [services, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
+  },
+  {
+    path: "/guides/outsourced-accounting-for-multi-entity-companies",
+    label: "Outsourced accounting for multi-entity companies",
+    title: "Outsourced Accounting for Multi-Entity Companies",
+    description: "What to look for in outsourced accounting when you run several companies, and when a fractional CFO adds value on top of bookkeeping.",
+    h1: "What should you look for in outsourced accounting for a multi-entity company?",
+    lede: "Look for a provider that keeps separate books for each entity, records and reconciles money moving between them, produces a consolidated view with that activity removed, and gives you someone who can interpret the numbers. Bookkeeping covers the records. A fractional CFO or controller adds judgment, planning and accountability for the group result. Many multi-entity owners need both, in one place.",
+    intro: ["Running several companies makes accounting harder in ways a single-business owner never sees. Each entity needs its own books, but you manage them as one group. Cash moves between them. Different people may have set them up. And the question you actually care about, how is the whole thing doing, has no home in any one file. This guide explains what outsourced accounting should do for a multi-entity business, how it differs from a fractional CFO, and how to choose. It is written by Porter (buildwithporter.com), a finance team plus software, so read it with that in mind. We keep the first half neutral.\n"],
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE },
+    sections: [
+      {
+        kind: "blocks",
+        title: "What makes multi-entity accounting different?",
+        blocks: [
+          { p: "Three things." },
+          { p: "**Each entity is its own set of books.** Legal separation means separate bank accounts, separate records and often separate tax filings." },
+          { p: "**Money moves between entities.** Loans, shared expenses, management fees and transfers need to be recorded on both sides and reconciled. When they are not, group totals are overstated or the balances never agree." },
+          { p: "**The group needs a combined picture.** Owners, lenders, investors and buyers want one set of numbers, with activity between entities removed. Our post on [consolidated financials across multiple LLCs](/blog/consolidated-financials-multiple-llcs) explains the mechanics." },
+          { p: "A provider built for a single company can usually handle the first point and struggle with the second and third." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "What should outsourced accounting include for several entities?",
+        blocks: [
+          { p: "Use this list when you talk to providers." },
+          { ol: ["**A separate close for every entity.** Each entity is reconciled and closed on a schedule, not once the largest one is finished.", "**A standard chart of accounts.** The same structure across entities so results can be compared and combined.", "**A written intercompany process.** How loans, shared costs and fees are recorded, and how both sides are reconciled each month.", "**Consolidated reporting.** A group Profit and Loss and Balance Sheet with intercompany activity removed, and the supporting detail by entity.", "**A clear owner for each entity.** Someone who knows which bank accounts, cards and payroll belong where.", "**A plan for new entities.** When you buy or form a company, there should be a repeatable way to bring it in. Our [checklist for the first weeks after an acquisition](/blog/finance-checklist-after-acquiring-a-business) shows what that involves."] },
+          { p: "If you are comparing categories of provider, see our guide to [multi-entity accounting options](/compare/multi-entity-accounting)." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "Do you need a fractional CFO, a controller or a bookkeeper?",
+        blocks: [
+          { p: "They do different jobs, and in a multi-entity company the boundaries matter." },
+          { ul: ["**Bookkeeper:** records and reconciles transactions so the books are accurate.", "**Controller:** owns the close, the controls and the accuracy of the group results.", "**Fractional CFO:** uses the numbers for decisions, such as cash planning, budgets, financing and how to allocate capital across the entities."] },
+          { p: "Most multi-entity owners need the first two continuously and the third at intervals. The full breakdown, including when to hire each, is in our guide to [bookkeeper, controller and fractional CFO](/guides/fractional-cfo-vs-controller-vs-bookkeeper)." },
+          { p: "The common mistake is buying a fractional CFO to fix books that are not reliable. A CFO working from unreconciled numbers produces confident answers to the wrong questions. Fix the foundation first, then add planning on top." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "When is a fractional CFO worth adding?",
+        blocks: [
+          { p: "A fractional CFO becomes useful when decisions, not records, are the constraint. Examples:" },
+          { ul: ["You are choosing between funding growth from cash, debt or outside capital, and the answer differs by entity.", "A lender or investor wants a forecast, not just last month's results.", "You are deciding which entities to invest in, merge or sell.", "You manage a roll-up and need standard reporting across acquired companies. This is common in [search funds](/search-funds)."] },
+          { p: "Ask any fractional CFO what they need from the books to do the job. A good one will ask about reconciliations and close timing before talking about strategy." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How do you compare providers for multi-entity work?",
+        blocks: [
+          { p: "Ask each provider the same questions." },
+          { ol: ["How many entities do you typically work with, and what is the largest structure you have supported? (Treat vague answers as a warning.)", "Walk me through how you record and reconcile a loan between two of my companies.", "What does the consolidated report look like? Can I see a sample with the intercompany lines removed?", "Who reviews the close for each entity, and who reviews the group result?", "What happens when I add an entity?", "What is out of scope, such as taxes, investment accounting or legal structuring?"] },
+          { p: "Our broader [checklist for choosing an outsourced bookkeeping firm](/guides/how-to-choose-an-outsourced-bookkeeping-firm) covers the general questions." },
+        ],
+      },
+      {
+        kind: "blocks",
+        title: "How does Porter work for multi-entity groups?",
+        blocks: [
+          { p: "Porter is a managed finance service, not bookkeeping software. A finance team works inside software built for the job. For multi-entity groups, our team keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Our [multi-entity page](/multi-entity) has the overview." },
+          { p: "We cover bookkeeping and accounting, accounts receivable and payable, payroll oversight and reporting. Taxes means year-end books handed to your CPA, and we work with your CPA, not instead of them. Porter works with more than 30 customers and is venture-capital backed." },
+          { p: "Group structures differ, so how the entity map and group reports are set up is done per client, during onboarding." },
+          { p: "If you only need one entity's books done, a simpler provider may be a better fit. If you are managing money, reporting and people across several companies, that is the situation we are built for." },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is outsourced accounting for multi-entity companies?", a: "It is a provider that keeps books for each of your companies, reconciles money moving between them and produces combined reports for the group. Good providers treat intercompany activity and consolidation as core work." },
+      { q: "Do I need a fractional CFO for multiple entities?", a: "Not necessarily. Many owners need accurate books and a reliable close first. Add a fractional CFO when you face decisions on funding, budgeting, forecasting or capital allocation across the group." },
+      { q: "How is a controller different from a bookkeeper?", a: "A bookkeeper records and reconciles transactions. A controller owns the close, the controls and the accuracy of the results, and reviews the bookkeeper's work. Multi-entity groups often need both roles covered." },
+      { q: "How many entities can one outsourced provider handle?", a: "It depends on the provider and on how consistent your entities are. Ask for the largest structure they currently support and how they onboard a new entity, not just a headline number." },
+      { q: "Does Porter work with multi-entity businesses?", a: "Yes. Porter keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Setup of the entity map and group reports is done per client, and year-end books go to your CPA for taxes." },
+    ],
+    related: [multiEntity, searchFunds, familyOffices, services, faqLink, guide, consolidatedLlcs, afterAcquisition, consolidateQbo, multiEntityCompared, chooseFirm],
   },
 ];
 

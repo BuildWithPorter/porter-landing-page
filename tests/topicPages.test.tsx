@@ -85,7 +85,7 @@ describe("topic pages", () => {
     expect(multi).not.toContain("your finance stack");
     expect(multi).not.toContain("Get a tailored recommendation");
     expect(multi).toContain("Split shared bills");
-    expect(multi).toContain('href="/faq"');
+    expect(multi).toContain('href="https://buildwithporter.com/faq"');
   });
 
   it("serves HTML, never 406, when text/markdown is listed but not preferred", async () => {

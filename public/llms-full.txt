@@ -490,6 +490,142 @@ Source: https://buildwithporter.com/multi-entity
 
 ---
 
+# AI bookkeeping with a team behind it.
+
+Porter uses AI to help categorize transactions and match payments. The team reviews exceptions, reconciles accounts and closes the books each month.
+
+## What happens when a payment looks unfamiliar?
+
+A payment to the same supplier might be inventory one month and equipment the next. Porter can flag an unfamiliar purchase for review before it changes your reports.
+
+## Who approves the work?
+
+The Porter team reviews the books. You provide business context and keep control of payment approvals.
+
+## Common questions
+
+### Which tasks can AI handle?
+
+AI can suggest categories and match payments to invoices. A person still needs to decide how to handle unusual transactions and review the close.
+
+### How can I check a suggested match?
+
+Compare the amount, date and customer with the open invoice. A single deposit may include several invoices or a processing fee.
+
+## Related
+
+- [Watch the demo](https://buildwithporter.com/use-cases/learns-your-way)
+- [How AI bookkeeping works](https://buildwithporter.com/blog/what-does-ai-bookkeeping-actually-mean)
+- [How to choose an AI bookkeeping firm](https://buildwithporter.com/guides/ai-bookkeeping-firms)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/ai-bookkeeping
+
+---
+
+# Bookkeeping software that knows your business.
+
+Porter combines accounting software with a team that maintains your books. Ask a question in plain English and follow the answer back to the transactions.
+
+## Why did gross profit fall?
+
+Compare this month with last month. Open the expense that changed, then check the underlying charges. You can ask a follow-up without rebuilding a spreadsheet.
+
+## Do I have to switch from QuickBooks?
+
+No. Porter can work with QuickBooks Online or serve as your accounting system. The right setup depends on what you already use.
+
+## Common questions
+
+### What is included with the software?
+
+Porter combines a ledger and reporting tools with a team that maintains the books. You can ask questions about the figures and review the transactions behind them.
+
+### How is this different from a spreadsheet?
+
+A spreadsheet captures a set of figures at a point in time. A report connected to the ledger can reflect a correction to a transaction without copying it to a second file.
+
+## Related
+
+- [Watch the demo](https://buildwithporter.com/use-cases/ask-your-books)
+- [Software or outsourced bookkeeping?](https://buildwithporter.com/guides/outsourced-bookkeeping-vs-in-house-vs-software)
+- [Compare QuickBooks Live](https://buildwithporter.com/compare/quickbooks-live-alternative)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/bookkeeping-software
+
+---
+
+# Controller support for a reliable close.
+
+A controller oversees the accuracy of the books. Porter helps manage reconciliations, outstanding items and monthly reporting so you can see what still needs attention.
+
+## What is holding up the close?
+
+A customer payment cleared the bank but the invoice still looks unpaid. Match the deposit to the invoice before reporting receivables or following up with the customer.
+
+## When does a bookkeeper need help from a controller?
+
+Look for recurring corrections, unexplained balances or a close that depends on one person’s spreadsheet. These are signs that the process needs more oversight.
+
+## Common questions
+
+### What does a controller review at month-end?
+
+A controller reviews reconciliations, unpaid invoices, outstanding bills and unusual changes before the team shares the financial statements.
+
+### What should I expect to see after close?
+
+Ask for a balance sheet, a profit and loss statement and an explanation of unresolved items. A useful close also identifies who will follow up on each item.
+
+## Related
+
+- [Watch the demo](https://buildwithporter.com/use-cases/month-end-handled)
+- [Compare finance roles](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
+- [Month-end close checklist](https://buildwithporter.com/blog/month-end-close-checklist-small-business)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/controller-services
+
+---
+
+# CFO planning for your next decision.
+
+A fractional CFO helps owners weigh decisions about cash, hiring and growth. Porter brings forecasts, budgets and actual results together so you can compare options.
+
+## Can we afford a new hire?
+
+Compare two cash forecasts. In one, the hire starts next month. In the other, the start date moves back one quarter. Look at the lowest cash balance in each scenario before choosing.
+
+## How does a CFO differ from a controller?
+
+A controller checks that the financial statements are reliable. A CFO uses those statements to weigh the costs and risks of the next decision.
+
+## Common questions
+
+### What does a fractional CFO do?
+
+A fractional CFO helps a business forecast cash and evaluate decisions such as hiring or expansion on a part-time basis.
+
+### What should a cash forecast include?
+
+Start with available cash. Add expected receipts by collection date and subtract payroll, vendor payments and other commitments when they fall due. Test the effect of a late payment.
+
+## Related
+
+- [Watch the demo](https://buildwithporter.com/use-cases/before-you-hire)
+- [When do you need a CFO?](https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo)
+- [How much cash should you hold?](https://buildwithporter.com/blog/how-much-cash-should-your-business-hold)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/fractional-cfo
+
+---
+
 # Accounting and finance for search funds, ETA operators and PE roll-ups
 
 Porter gives search fund, ETA and PE roll-up operators a finance team plus accounting software: we clean up the books of each company you acquire, keep every entity closed monthly, and roll them into one consolidated view with investor reports ready when you need them. You stay on QuickBooks Online or move your books into Porter.

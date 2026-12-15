@@ -149,3 +149,52 @@ section[id], [id="why"] { scroll-margin-top: calc(var(--nav-height) + 16px); }
  .nav__links { height: 42px; overflow: hidden; }
  .nav__link { flex: 1 1 0; min-width: 0; white-space: normal; text-align: center; font-size: 8px; line-height: 1.3; letter-spacing: .06em; padding-inline: 6px; }
 }
+
+.nav__primary { position: relative; display: flex; min-width: 0; }
+.nav__resources { cursor: pointer; gap: 9px; }
+.nav__resources::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-1px) rotate(45deg);
+}
+.nav__resources[aria-expanded="true"] { background: var(--surface); color: var(--ink); }
+.nav__resources[aria-expanded="true"]::after { transform: translateY(1px) rotate(225deg); }
+.nav__link:focus-visible { outline: 1px solid var(--ink); outline-offset: -4px; }
+.nav__index:not([hidden]) {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(440px, 100%);
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  padding: 24px 28px 18px;
+  background: var(--surface);
+  border: 1px solid var(--hair-subtle);
+  border-radius: 16px;
+  max-height: calc(100dvh - var(--nav-height) - 20px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.nav__index > div + div { border-left: 1px solid var(--hair-subtle); padding-left: 26px; }
+.nav__index h2 { font: 400 22px/1.2 var(--serif); margin: 0 0 10px; color: var(--ink); }
+.nav__index a { display: block; padding: 8px 0; font: 400 14px/1.4 var(--sans); color: var(--ink-2); }
+.nav__index a:is(:hover, :focus-visible, [aria-current]) { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1080px) {
+  .nav__link { padding-inline: 8px; letter-spacing: .06em; }
+  .nav__cta .pill { padding-inline: 13px; }
+}
+@media (max-width: 860px) {
+  .nav__primary { order: 3; width: 100%; }
+  .nav__link { padding-inline: 4px; }
+  .nav__resources::after { display: none; }
+}
+@media (max-width: 600px) {
+  .nav__resources { flex: 1.35 1 0; }
+  .nav__index:not([hidden]) { padding: 18px 14px 12px; grid-template-columns: 42% 58%; }
+  .nav__index > div + div { padding-left: 14px; }
+  .nav__index h2 { font-size: 19px; }
+  .nav__index a { font-size: 13px; padding: 10px 4px 10px 0; }
+}

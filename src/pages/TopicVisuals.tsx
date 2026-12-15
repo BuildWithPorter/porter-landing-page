@@ -235,6 +235,17 @@ export function HeroVisual({ path }: { path: string }) {
       return <ReportingCard />;
     case "/guides/outsourced-accounting-for-multi-entity-companies":
       return <ConsolidationDiagram />;
+    case "/ai-bookkeeping":
+    case "/controller-services":
+    case "/bookkeeping-software":
+    case "/fractional-cfo": {
+      const [art, alt] = path === "/bookkeeping-software"
+        ? ["proof-5", "Example of a financial report in Porter"]
+        : path === "/fractional-cfo"
+          ? ["service-6", "Example of financial planning in Porter"]
+          : ["service-1", "Matching bank activity to the books"];
+      return <figure className="topic-viz"><img role="img" src={`/editorial/${art}.svg`} alt={alt} style={{ width: "100%", height: "auto" }} /><figcaption>Illustrative example</figcaption></figure>;
+    }
     case "/compare/quickbooks-live-alternative":
       return <ReportingCard />;
     case "/compare/multi-entity-accounting":

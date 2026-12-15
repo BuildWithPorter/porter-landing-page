@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Pill } from "./Pill";
 import { useWaitlist } from "../components/WaitlistDialog";
 import { useLocation } from "react-router-dom";
@@ -11,13 +11,48 @@ const HOME_LINKS = [
   { href: "/#software", label: "Our software", page: "/use-cases" },
   { href: "/#why", label: "Why Porter", page: "/why-porter" },
   { href: "/whats-new", label: "What's New", page: "/whats-new" },
-  { href: "/blog", label: "Blog", page: "/blog" },
+];
+
+const RESOURCES = [
+  { title: "Reading", links: [
+    ["/blog", "Blog"], ["/guides", "Guides"],
+    ["/compare", "Comparisons"], ["/faq", "Common questions"],
+  ] },
+  { title: "Featured examples", links: [
+    ["/search-funds", "Search funds, ETA & PE"],
+    ["/family-offices", "Family offices"],
+    ["/restaurants", "Restaurants"],
+    ["/multi-entity", "Multi-entity businesses"],
+  ] },
 ];
 
 export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
   const { pathname } = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [section, setSection] = useState("");
+  const [expanded, setExpanded] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const navigation = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!expanded) return;
+    const dismiss = (event: Event) => {
+      if (!navigation.current?.contains(event.target as Node)) setExpanded(false);
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setExpanded(false);
+        trigger.current?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", dismiss);
+    document.addEventListener("focusin", dismiss);
+    document.addEventListener("keydown", escape);
+    return () => {
+      document.removeEventListener("pointerdown", dismiss);
+      document.removeEventListener("focusin", dismiss);
+      document.removeEventListener("keydown", escape);
+    };
+  }, [expanded]);
   const { open } = useWaitlist();
 
   useEffect(() => {
@@ -46,12 +81,31 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
           <a className="nav__brand" href={multiEntity ? "https://buildwithporter.com/" : "/"} aria-label="Porter home">
             <img src="/porter-icon.svg" alt="Porter" />
           </a>
-          <nav className="nav__links" aria-label="Primary">
-            {HOME_LINKS.map((l) => (
-              // Reason: The campaign host does not contain the homepage's
-              // section IDs. Its navigation must reach the actual main site.
-              <a key={l.href} className="nav__link" href={multiEntity ? `https://buildwithporter.com${l.page}` : l.href} aria-current={multiEntity ? undefined : pathname === "/" ? (section === l.href ? "location" : undefined) : (pathname === l.page || pathname.startsWith(l.page + "/") ? "page" : undefined)}>{l.label}</a>
-            ))}
+          <nav className="nav__primary" aria-label="Primary" ref={navigation}>
+            <div className="nav__links">
+              {HOME_LINKS.map((l) => (
+                // Reason: The campaign host does not contain the homepage's
+                // section IDs. Its navigation must reach the actual main site.
+                <a key={l.href} onClick={() => setExpanded(false)} onFocus={() => setExpanded(false)} className="nav__link" href={multiEntity ? `https://buildwithporter.com${l.page}` : l.href} aria-current={multiEntity ? undefined : pathname === "/" ? (section === l.href ? "location" : undefined) : (pathname === l.page || pathname.startsWith(l.page + "/") ? "page" : undefined)}>{l.label}</a>
+              ))}
+              <button type="button" ref={trigger} className="nav__link nav__resources"
+                aria-expanded={expanded} aria-controls="resource-links"
+                onClick={() => setExpanded(value => !value)}>
+                Resources
+              </button>
+            </div>
+            <div className="nav__index" id="resource-links" hidden={!expanded}>
+              {RESOURCES.map(group => (
+                <div key={group.title}>
+                  <h2>{group.title}</h2>
+                  {group.links.map(([path, label]) => (
+                    <a key={path} href={multiEntity ? `https://buildwithporter.com${path}` : path}
+                      aria-current={!multiEntity && pathname === path ? "page" : undefined}
+                      onClick={() => setExpanded(false)}>{label}</a>
+                  ))}
+                </div>
+              ))}
+            </div>
           </nav>
         </div>
         <div className="nav__cta">

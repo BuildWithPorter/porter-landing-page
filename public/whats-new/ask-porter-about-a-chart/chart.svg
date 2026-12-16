@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+<rect width="960" height="540" fill="#103e34"/><rect x="104" y="63" width="752" height="414" rx="24" fill="#f8f9f5"/>
+<g font-family="Arial,sans-serif" fill="#123d32"><text x="149" y="126" font-size="23" font-weight="bold">Expenses</text>
+<path stroke="#dce6de" d="M150 171H810M150 240H810M150 309H810"/>
+<path fill="none" stroke="#23765a" stroke-linecap="round" stroke-width="7" d="M151 295L282 256 414 278 546 217 678 242 809 156"/>
+<circle cx="809" cy="156" r="10" fill="#23765a"/>
+<rect x="143" y="357" width="674" height="83" rx="41" fill="#e1eee6"/><text x="178" y="408" font-size="26">Which costs changed the most?</text>
+<circle cx="773" cy="398" r="28" fill="#103e34"/><path d="M773 411V385M762 396L773 385 784 396" stroke="white" stroke-width="3" fill="none"/></g></svg>

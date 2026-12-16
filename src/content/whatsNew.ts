@@ -13,7 +13,7 @@ export type Release = {
   dek: string;
   /** Short label shown above the title. */
   label: string;
-  video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number };
+  video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number } | { poster: string; embed: string; watch: string };
   /** Two or three sentences: what the feature does. */
   summary: string;
   headings?: { summary: string; benefits: string; try: string; path: string };
@@ -28,6 +28,61 @@ export type Release = {
 };
 
 export const RELEASES: Release[] = [
+  {
+    slug: "ask-porter-about-a-chart",
+    title: "Ask Porter about a chart",
+    date: "2026-12-16",
+    label: "New in Porter",
+    dek: "Select a chart on your dashboard and ask Porter what changed. Compare months, see which costs moved the most and check the transactions behind the numbers.",
+    video: {
+      poster: "/whats-new/ask-porter-about-a-chart/chart.svg",
+      embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7538984038410379266?compact=1",
+      watch: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538984038410379266"
+    },
+    summary: "Hover over a chart on your dashboard and select the icon that adds it to chat. The chart stays beside the conversation, so you can ask a question without copying numbers or describing what you’re looking at.",
+    headings: {
+      summary: "Add a chart to your conversation",
+      benefits: "What you can ask Porter",
+      try: "How to follow up",
+      path: "Next steps"
+    },
+    compare: {
+      without: [
+        "Find the report",
+        "Copy the numbers",
+        "Explain what you’re looking at"
+      ],
+      with: [
+        "Add the chart to chat",
+        "Ask what changed",
+        "Check the transactions"
+      ]
+    },
+    benefits: [
+      {
+        title: "Compare two periods",
+        body: "Ask “How did this month compare with last month?” to see the difference in dollars and as a percentage."
+      },
+      {
+        title: "Find what drove a change",
+        body: "Ask “Which categories account for most of the increase?” to see where to look first."
+      },
+      {
+        title: "Check the details",
+        body: "Ask “Which vendors and transactions make up that amount?” to check the individual charges behind a total."
+      }
+    ],
+    examples: [
+      {
+        question: "Did any of those charges appear last month too?",
+        path: [
+          "The same conversation",
+          "A comparison of charges across both months"
+        ]
+      }
+    ],
+    useCaseSlug: "ask-your-books"
+  },
   {
     slug: "automation-library",
     title: "Introducing Automations in Porter",

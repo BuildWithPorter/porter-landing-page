@@ -2267,7 +2267,7 @@ With Porter: Add the chart to chat, Ask what changed, Check the transactions.
 ## Try it
 - "Did any of those charges appear last month too?"
 
-[Watch the video](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538984038410379266)
+[Watch the video](https://buildwithporter.com/whats-new/ask-porter-about-a-chart/walkthrough.mp4)
 
 [See everything new in Porter](https://buildwithporter.com/whats-new)
 

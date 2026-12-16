@@ -2241,10 +2241,37 @@ Source: https://buildwithporter.com/design
 
 > New in Porter: product releases, what each one does, and how it helps you run your finances.
 
+- [Ask Porter about a chart](https://buildwithporter.com/whats-new/ask-porter-about-a-chart) (2026-12-16): Select a chart on your dashboard and ask Porter what changed. Compare months, see which costs moved the most and check the transactions behind the numbers.
 - [Introducing Automations in Porter](https://buildwithporter.com/whats-new/automation-library) (2026-12-13): Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.
 - [Ask Porter where anything is. It takes you there.](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way) (2026-12-03): Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
 
 Source: https://buildwithporter.com/whats-new
+
+---
+
+# Ask Porter about a chart
+
+Select a chart on your dashboard and ask Porter what changed. Compare months, see which costs moved the most and check the transactions behind the numbers.
+
+## What it does
+Hover over a chart on your dashboard and select the icon that adds it to chat. The chart stays beside the conversation, so you can ask a question without copying numbers or describing what you’re looking at.
+
+Without Porter: Find the report, Copy the numbers, Explain what you’re looking at.
+With Porter: Add the chart to chat, Ask what changed, Check the transactions.
+
+## What it helps you do
+- **Compare two periods.** Ask “How did this month compare with last month?” to see the difference in dollars and as a percentage.
+- **Find what drove a change.** Ask “Which categories account for most of the increase?” to see where to look first.
+- **Check the details.** Ask “Which vendors and transactions make up that amount?” to check the individual charges behind a total.
+
+## Try it
+- "Did any of those charges appear last month too?"
+
+[Watch the video](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538984038410379266)
+
+[See everything new in Porter](https://buildwithporter.com/whats-new)
+
+Source: https://buildwithporter.com/whats-new/ask-porter-about-a-chart
 
 ---
 

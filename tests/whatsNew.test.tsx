@@ -29,8 +29,13 @@ describe("What's New", () => {
   it("renders a release with its video, captions and linked demonstration", () => {
     const release = RELEASES[0];
     render(<MemoryRouter initialEntries={[`/whats-new/${release.slug}`]}><Routes><Route path="/whats-new/:slug" element={<WhatsNewReleasePage />} /></Routes></MemoryRouter>);
+    if ("embed" in release.video) {
+      expect(document.querySelector("iframe")?.getAttribute("src")).toBe(release.video.embed);
+      expect(document.querySelector(`a[href="${release.video.watch}"]`)).toBeTruthy();
+    } else {
     expect(document.querySelector("video source")?.getAttribute("src")).toBe(release.video.mp4);
     expect(document.querySelector("video track")?.getAttribute("src")).toBe(release.video.captions);
+    }
     for (const benefit of release.benefits) expect(screen.getByRole("heading", { level: 3, name: benefit.title })).toBeTruthy();
     for (const example of release.examples) expect(screen.getByText(example.question)).toBeTruthy();
     expect(USE_CASES.some(item => item.slug === release.useCaseSlug)).toBe(true);
@@ -38,7 +43,7 @@ describe("What's New", () => {
 
   it("ships the release assets, sitemap entries and Markdown alternates", () => {
     for (const release of RELEASES) {
-      for (const file of [release.video.mp4, release.video.poster, release.video.captions]) expect(() => read(`public${file}`)).not.toThrow();
+      for (const file of "embed" in release.video ? [release.video.poster] : [release.video.mp4, release.video.poster, release.video.captions]) expect(() => read(`public${file}`)).not.toThrow();
       expect(read("public/sitemap.xml")).toContain(`<loc>https://buildwithporter.com/whats-new/${release.slug}</loc>`);
       expect(read("public/llms-full.txt")).toContain(`Source: https://buildwithporter.com/whats-new/${release.slug}`);
       expect(markdownDocument(`/whats-new/${release.slug}`)).toContain(release.title);

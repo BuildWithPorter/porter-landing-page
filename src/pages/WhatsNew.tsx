@@ -76,7 +76,7 @@ function ReleaseDetail({ release }: { release?: Release }) {
         image={`${ORIGIN}${release.video.poster}`}
         jsonLd={[
           { "@context": "https://schema.org", "@type": "Article", headline: release.title, description: release.dek, datePublished: release.date, dateModified: release.date, image: `${ORIGIN}${release.video.poster}`, mainEntityOfPage: url, publisher: { "@id": `${ORIGIN}/#organization` } },
-          { "@context": "https://schema.org", "@type": "VideoObject", name: release.title, description: release.dek, thumbnailUrl: `${ORIGIN}${release.video.poster}`, contentUrl: `${ORIGIN}${release.video.mp4}`, uploadDate: `${release.date}T00:00:00-05:00`, duration: `PT${release.video.durationSeconds}S` },
+          "embed" in release.video ? { "@context": "https://schema.org", "@type": "VideoObject", name: release.title, description: release.dek, thumbnailUrl: ORIGIN + release.video.poster, embedUrl: release.video.embed, uploadDate: release.date } : { "@context": "https://schema.org", "@type": "VideoObject", name: release.title, description: release.dek, thumbnailUrl: `${ORIGIN}${release.video.poster}`, contentUrl: `${ORIGIN}${release.video.mp4}`, uploadDate: `${release.date}T00:00:00-05:00`, duration: `PT${release.video.durationSeconds}S` },
           { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Porter", item: `${ORIGIN}/` }, { "@type": "ListItem", position: 2, name: "What's New", item: `${ORIGIN}/whats-new` }, { "@type": "ListItem", position: 3, name: release.title, item: url }] },
         ]}
       />
@@ -90,6 +90,10 @@ function ReleaseDetail({ release }: { release?: Release }) {
             <p className="whats-new-post__dek">{release.dek}</p>
           </header>
           <figure className="whats-new-post__video">
+            {"embed" in release.video ? <>
+              <iframe title={release.title} src={release.video.embed} allowFullScreen loading="lazy" style={{width:"100%",aspectRatio:"16/9",border:0}} />
+              <figcaption><a href={release.video.watch}>Watch the walkthrough on LinkedIn</a></figcaption>
+            </> : <>
             <video
               controls
               playsInline
@@ -103,6 +107,7 @@ function ReleaseDetail({ release }: { release?: Release }) {
               <track kind="captions" src={release.video.captions} srcLang="en" label="English" default={release.slug !== "automation-library"} />
             </video>
             {release.slug !== "automation-library" && <figcaption>{release.videoNote ?? "Shown on a demo company with illustrative data."}</figcaption>}
+            </>}
           </figure>
           <section className="wn-what" aria-labelledby="wn-what">
             <div className="wn-what__copy">

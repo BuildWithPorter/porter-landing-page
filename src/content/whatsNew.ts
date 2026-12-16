@@ -13,7 +13,7 @@ export type Release = {
   dek: string;
   /** Short label shown above the title. */
   label: string;
-  video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number } | { poster: string; embed: string; watch: string };
+  video: { mp4: string; poster: string; captions: string; width: number; height: number; durationSeconds: number };
   /** Two or three sentences: what the feature does. */
   summary: string;
   headings?: { summary: string; benefits: string; try: string; path: string };
@@ -35,9 +35,12 @@ export const RELEASES: Release[] = [
     label: "New in Porter",
     dek: "Select a chart on your dashboard and ask Porter what changed. Compare months, see which costs moved the most and check the transactions behind the numbers.",
     video: {
-      poster: "/whats-new/ask-porter-about-a-chart/chart.svg",
-      embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7538984038410379266?compact=1",
-      watch: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538984038410379266"
+      mp4: "/whats-new/ask-porter-about-a-chart/walkthrough.mp4",
+      poster: "/whats-new/ask-porter-about-a-chart/walkthrough.jpg",
+      captions: "/whats-new/ask-porter-about-a-chart/walkthrough.vtt",
+      width: 1920,
+      height: 1080,
+      durationSeconds: 48.3,
     },
     summary: "Hover over a chart on your dashboard and select the icon that adds it to chat. The chart stays beside the conversation, so you can ask a question without copying numbers or describing what you’re looking at.",
     headings: {

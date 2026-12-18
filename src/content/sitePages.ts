@@ -11,7 +11,7 @@ export const SERVICES = [
 export const SITE_PAGES = {
   "/what-we-solve": { label: "What we solve", title: "Finance should do more for your business.", description: "For startups and small businesses, finance can feel like another chore: reports without guidance, providers who don’t know the business, and work that still falls to the owner." },
   "/services": { label: "What Porter does", title: "Your finance team. The work, handled.", description: "Porter provides bookkeeping, accounting, accounts receivable, accounts payable, payroll, tax, and financial planning and analysis services for startups and small businesses." },
-  "/use-cases": { label: "Our software", title: "Your numbers. Within reach.", description: "Explore Porter's modern accounting software through 20 product demonstrations. Ask questions, manage cash, and work with your books in Porter, ChatGPT, Claude or Slack." },
+  "/use-cases": { label: "Our software", title: "Your numbers. Within reach.", description: "See how Porter's finance team and modern accounting software work together in 20 demos. Ask questions, manage cash and run your books in Porter, ChatGPT, Claude or Slack." },
   "/why-porter": { label: "Why Porter", title: "A finance team that grows with you.", description: "See how Porter scales from your first transaction to a full finance function. Explore customer stories across startups, home services, professional services and company groups." },
 };
 export const SITE_LINKS = Object.entries(SITE_PAGES).map(([href,page]) => ({href,label:page.label}));

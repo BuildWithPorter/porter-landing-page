@@ -79,3 +79,24 @@ all('.tasks').forEach(panel=>{
  const inputs=[...panel.querySelectorAll('input')],update=()=>panel.querySelector('output').textContent=inputs.filter(el=>el.checked).length+' of '+inputs.length
  panel.addEventListener('change',update);update()
 })
+
+const reel = q('.reel')
+if (reel) {
+  const slides = all('.example')
+  const [prev, next] = all('.reel-controls button')
+  const count = q('.reel-controls span')
+  const number = n => String(n).padStart(2, '0')
+  const current = () => Math.round(reel.scrollLeft / reel.clientWidth)
+  const move = delta => {
+    const target = (current() + delta + slides.length) % slides.length
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+    reel.scrollTo({left: target * reel.clientWidth, behavior: reduced ? 'instant' : 'smooth'})
+  }
+  prev.onclick = () => move(-1)
+  next.onclick = () => move(1)
+  reel.addEventListener('scroll', () => {
+    const i = Math.min(slides.length - 1, Math.max(0, current()))
+    const label = number(i+1) + ' / ' + number(slides.length)
+    if (count.textContent !== label) count.textContent = label
+  }, {passive: true})
+}

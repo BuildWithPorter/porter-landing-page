@@ -212,3 +212,38 @@ footer{background:linear-gradient(115deg,#101713,#162721)}
 }
 
 main .intro { max-width: 61ch; margin: 20px 0 0; font-size: clamp(16px,1.25vw,19px); line-height: 1.55; }
+
+#examples { background: radial-gradient(ellipse 54% 46% at 78% 56%, #345c474d, transparent); }
+#examples h2 { max-width: 24ch; }
+.showcase { margin-top: clamp(22px,5svh,58px); border-top: 1px solid #bbdcc83d; }
+.reel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.reel::-webkit-scrollbar { display: none; }
+.example {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+  padding-block: clamp(24px,4svh,48px);
+}
+.example h3 { font-size: clamp(32px,3.5vw,56px); line-height: 1.05; }
+.example p { max-width: 43ch; margin: 18px 0; }
+.example a { display: inline-block; padding: 9px 0 5px; border-bottom: 1px solid #aec8b9; font-size: 15px; }
+.example svg { width: 100%; max-height: 34svh; fill: #c7ddcf; font-family: "DM Sans",sans-serif; }
+.trace { fill: none; stroke: #b2dfc7; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.reel-controls { display: flex; gap: 18px; align-items: center; color: #bfd5c8; font-variant-numeric: tabular-nums; font-size: 13px; }
+.reel-controls button { width: 46px; height: 46px; border: 1px solid #bbdcc84d; border-radius: 50%; font-size: 22px; }
+.reel-controls button:hover { background: #bbdcc81a; }
+@media(max-width: 700px) {
+  .example { grid-template-columns: minmax(0,1fr); gap: 14px; padding-block: 22px 10px; align-items: start; }
+  .example svg { max-height: 23svh; align-self: end; }
+  .example p { margin: 12px 0 6px; }
+  .reel-controls { justify-content: center; }
+}

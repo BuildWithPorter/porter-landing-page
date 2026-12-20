@@ -38,7 +38,6 @@ function draw(animate=true){
  function tick(now){const t=Math.max(0,Math.min(1,(now-start)/3800));paint(t*(1.45-.45*t));if(t<1)frame=requestAnimationFrame(tick)}
  tick(start)
 }
-q('.replay').onclick=()=>draw()
 
 draw()
 let width=svg.clientWidth,height=svg.clientHeight;new ResizeObserver(()=>{if(width!==svg.clientWidth||height!==svg.clientHeight){width=svg.clientWidth;height=svg.clientHeight;draw(false)}}).observe(svg)

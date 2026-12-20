@@ -210,3 +210,5 @@ footer{background:linear-gradient(115deg,#101713,#162721)}
 @media (max-width: 600px) {
   #services .job img { aspect-ratio: 420 / 440; }
 }
+
+main .intro { max-width: 61ch; margin: 20px 0 0; font-size: clamp(16px,1.25vw,19px); line-height: 1.55; }

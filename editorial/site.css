@@ -257,3 +257,87 @@ main .intro { max-width: 61ch; margin: 20px 0 0; font-size: clamp(16px,1.25vw,19
   @keyframes draw-example { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
   @keyframes enter-art { from { opacity: .25; transform: translateY(9px); } to { opacity: 1; transform: none; } }
 }
+
+/* The five desktop destinations share one frame. Keep the dropdown outside its edge. */
+@media (min-width: 1031px) {
+  header > nav {
+    --nav-space: clamp(12px, calc(2vw - 9px), 22px);
+    gap: 0;
+    padding: 3px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background:
+      linear-gradient(175deg, #1e2924 0%, #151d19 68%, #16211c) padding-box,
+      linear-gradient(158deg, #536359, #303c35 34%, #26322c 68%, #46574e) border-box;
+    box-shadow: inset 0 1px #f2fff709, 0 5px 16px #020d081f;
+  }
+  header > nav > a, header > nav .resources > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 38px;
+    padding: 0 var(--nav-space);
+    font: 500 clamp(11px, .84vw, 12px)/1.25 "DM Sans", sans-serif;
+    letter-spacing: .105em;
+    text-transform: uppercase;
+    color: #dde5dd;
+    border-radius: 999px;
+    transition: color 180ms ease, background-color 180ms ease;
+  }
+  header > nav > a + a::before, header > nav .resources::before {
+    content: "";
+    position: absolute;
+    inset: 29% auto 29% 0;
+    width: 1px;
+    background: #c9e6d327;
+    transition: opacity 180ms ease;
+  }
+  header > nav > a:is(:hover,:focus-visible),
+  header > nav .resources > summary:is(:hover,:focus-visible),
+  header > nav .resources[open] > summary {
+    opacity: 1;
+    color: #faf9f2;
+    background: #a9dfc21c;
+    outline-offset: -2px;
+  }
+  header > nav > :is(:hover,:focus-within,[open])::before,
+  header > nav > :is(:hover,:focus-within,[open]) + *::before { opacity: 0; }
+  header > nav .resources > summary::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    margin-left: 10px;
+    background: linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat,
+                linear-gradient(currentColor,currentColor) center / 1px 100% no-repeat;
+  }
+  header > nav .resources[open] > summary::after { content: ""; background-size: 100% 1px, 1px 0; }
+  header .pill {
+    padding: 11px 24px;
+    line-height: 24px;
+    background: linear-gradient(170deg, #fffef8, #edece1);
+    box-shadow: inset 0 1px #fff, inset 0 -1px #29372f24, 0 3px 10px #08170d24;
+    transition: box-shadow 180ms ease;
+  }
+  header .pill:hover, header .pill:focus-visible {
+    opacity: 1;
+    box-shadow: inset 0 1px #fff, 0 0 0 3px #f4f2e927;
+  }
+  header > nav .resources div a {
+    font-size: 15px;
+    padding: 11px 0;
+    color: #e8ede6;
+  }
+  header > nav .resources div a:nth-child(3) { border-bottom: 1px solid #bbdcc829; padding-bottom: 16px; margin-bottom: 5px; }
+  header > nav .resources div a:is(:hover,:focus-visible) { opacity: 1; color: #b2dfc7; }
+  header > nav .resources div {
+    top: calc(100% + 14px);
+    right: -4px;
+    min-width: 236px;
+    padding: 12px 24px;
+    border-radius: 18px;
+    background: linear-gradient(155deg, #1e2c25, #121a16);
+    border-color: #b6d9c430;
+    box-shadow: 0 18px 48px #05090752;
+  }
+}

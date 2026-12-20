@@ -100,3 +100,15 @@ if (reel) {
     if (count.textContent !== label) count.textContent = label
   }, {passive: true})
 }
+
+// Reveal once per illustration. Never drive layout or scroll position from animation.
+if ('IntersectionObserver' in window && q('.hero')) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.intersectionRatio < 0.35) continue
+      entry.target.classList.add('in-view')
+      reveal.unobserve(entry.target)
+    }
+  }, {threshold: 0.35})
+  all('.example, .job, .sws__story').forEach(el => reveal.observe(el))
+}

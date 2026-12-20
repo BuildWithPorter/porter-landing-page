@@ -247,3 +247,13 @@ main .intro { max-width: 61ch; margin: 20px 0 0; font-size: clamp(16px,1.25vw,19
   .example p { margin: 12px 0 6px; }
   .reel-controls { justify-content: center; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .in-view .trace { stroke-dasharray: 1; animation: draw-example 1.25s ease-out both; }
+  .in-view .trace:nth-of-type(2) { animation-delay: .16s; }
+  .in-view .trace:nth-of-type(3) { animation-delay: .32s; }
+  .in-view .trace:nth-of-type(n+4) { animation-delay: .48s; }
+  .job.in-view picture, .sws__story.in-view picture { animation: enter-art .62s ease-out both; }
+  @keyframes draw-example { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes enter-art { from { opacity: .25; transform: translateY(9px); } to { opacity: 1; transform: none; } }
+}

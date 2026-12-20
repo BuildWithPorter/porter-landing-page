@@ -198,3 +198,15 @@ footer{background:linear-gradient(115deg,#101713,#162721)}
  radial-gradient(ellipse 92% 33% at 8% 98%,#305244,transparent 92%),
  linear-gradient(118deg,#172b24,#0e1613 51%,#192f27)
 }
+
+/* Browser chrome expands and retracts during touch scroll. Keep section heights stable. */
+@media (pointer: coarse), (max-width: 850px) {
+  main > section, main > .hero { min-height: 100svh; }
+}
+@media (max-width: 850px) and (orientation: portrait) {
+  .hero article { padding-bottom: 24svh; }
+}
+#services .job img { aspect-ratio: 960 / 380; }
+@media (max-width: 600px) {
+  #services .job img { aspect-ratio: 420 / 440; }
+}

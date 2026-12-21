@@ -17,7 +17,10 @@ for (const file of ['index.html',...pages]) {
   const content = read(file==='index.html'?'editorial/main.html':'editorial/pages/'+file)
   const start = source.indexOf('<div id="root"')
   if (start < 0 || !source.includes('rel="canonical"') || !styles.length) throw Error(file)
+  // Keep the encoding ahead of the metadata injected by SSG for offline viewing.
   const shell = source.slice(0,start)
+    .replace(/<meta charset="utf-8">/i, '')
+    .replace('<head>', '<head><meta charset="UTF-8">')
     .replace(/<script type="module"[^>]*><\/script>/g,'')
     .replace(/<link [^>]*rel="(?:stylesheet|modulepreload)"[^>]*>/g,'')
     .replace('</head>',styles.map(o=>'<link rel="stylesheet" href="/'+o.fileName+'">').join('')+'</head>')

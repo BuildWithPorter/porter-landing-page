@@ -38,7 +38,6 @@ function draw(animate=true){
  function tick(now){const t=Math.max(0,Math.min(1,(now-start)/3800));paint(t*(1.45-.45*t));if(t<1)frame=requestAnimationFrame(tick)}
  tick(start)
 }
-q('.replay').onclick=()=>draw()
 
 draw()
 let width=svg.clientWidth,height=svg.clientHeight;new ResizeObserver(()=>{if(width!==svg.clientWidth||height!==svg.clientHeight){width=svg.clientWidth;height=svg.clientHeight;draw(false)}}).observe(svg)
@@ -79,3 +78,65 @@ all('.tasks').forEach(panel=>{
  const inputs=[...panel.querySelectorAll('input')],update=()=>panel.querySelector('output').textContent=inputs.filter(el=>el.checked).length+' of '+inputs.length
  panel.addEventListener('change',update);update()
 })
+
+// The owner’s selected problem sets the starting point for the Porter chapter.
+function chapters(section, follow) {
+  const choices=[...section.querySelectorAll('.choices button')]
+  const groups=[...section.querySelectorAll('.entries')]
+  const [prev,next]=section.querySelectorAll('.browse button')
+  const count=section.querySelector('.browse span')
+  const positions=[0,0]
+  let active=0
+  const number=n=>String(n).padStart(2,'0')
+  function select(g,i=positions[g]) {
+    active=g
+    const slides=groups[g].children
+    positions[g]=(i+slides.length)%slides.length
+    groups.forEach((group,k)=>{
+      choices[k].setAttribute('aria-pressed',g===k)
+      group.hidden=k!==g
+    })
+    Array.from(slides).forEach((slide,k)=>slide.hidden=k!==positions[g])
+    const film=section.querySelector('video')
+    if(film?.closest('[hidden]'))film.pause()
+    count.textContent=number(positions[g]+1)+' / '+number(slides.length)
+    follow?.(g,positions[g])
+  }
+  const move=step=>select(active,positions[active]+step)
+  choices.forEach((button,g)=>button.onclick=()=>select(g))
+  prev.onclick=()=>move(-1)
+  next.onclick=()=>move(1)
+  let start
+  section.addEventListener('touchstart',e=>{
+    start=e.touches.length===1&&!e.target.closest('video,button')?e.touches[0]:null
+  },{passive:true})
+  section.addEventListener('touchend',e=>{
+    if(!start)return
+    const end=e.changedTouches[0], dx=end.clientX-start.clientX
+    if(Math.abs(dx)>48&&Math.abs(dx)>2*Math.abs(end.clientY-start.clientY))move(dx<0?1:-1)
+    start=null
+  },{passive:true})
+  return select
+}
+if(q('#examples')&&q('#difference'))chapters(q('#examples'),chapters(q('#difference')))
+
+if ('IntersectionObserver' in window && q('.hero')) {
+  const reveal=new IntersectionObserver(entries=>{
+    for(const entry of entries) {
+      if(!entry.isIntersecting)continue
+      entry.target.classList.add('in-view')
+      reveal.unobserve(entry.target)
+    }
+  },{threshold:.25})
+  all('.feature .wrap, .job, .sws__story, .movie').forEach(el=>reveal.observe(el))
+}
+
+const toTop=document.createElement('a')
+toTop.className='return-top'
+toTop.href=q('.hero')?'#top':'/#top'
+toTop.setAttribute('aria-label','Return to Porter homepage')
+toTop.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 20V4M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
+document.body.append(toTop)
+function showReturn(){toTop.hidden=window.scrollY<window.innerHeight*.65}
+showReturn()
+window.addEventListener('scroll',showReturn,{passive:true})

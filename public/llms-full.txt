@@ -2241,11 +2241,37 @@ Source: https://buildwithporter.com/design
 
 > New in Porter: product releases, what each one does, and how it helps you run your finances.
 
+- [Custom dashboards in Porter](https://buildwithporter.com/whats-new/custom-dashboards) (2026-12-22): You can now describe the dashboard you want in plain English and have Porter build it for you.
 - [Ask Porter about a chart](https://buildwithporter.com/whats-new/ask-porter-about-a-chart) (2026-12-16): Select a chart on your dashboard and ask Porter what changed. Compare months, see which costs moved the most and check the transactions behind the numbers.
 - [Introducing Automations in Porter](https://buildwithporter.com/whats-new/automation-library) (2026-12-13): Tell Porter AI what you want to automate, in plain English. You decide what Porter checks, when it runs and what you want back. Watch how to set it up and run it, then explore six examples.
 - [Ask Porter where anything is. It takes you there.](https://buildwithporter.com/whats-new/ask-porter-shows-you-the-way) (2026-12-03): Ask Porter where something is or how to do something, and Porter takes you to the right screen and walks you through it, with your conversation open beside you.
 
 Source: https://buildwithporter.com/whats-new
+
+---
+
+# Custom dashboards in Porter
+
+You can now describe the dashboard you want in plain English and have Porter build it for you.
+
+## What it does
+Open Porter from your dashboard. Name the view, give it a reporting period and describe what you want to see. Try this request from the video.
+
+Without Porter: Collect reports, Arrange totals, Create a chart.
+With Porter: Name the dashboard, Describe your metrics, Open the saved view.
+
+## What it helps you do
+- **Compare months.** Compare the bars for July and August. Sales grew, but the gap between revenue and delivery costs nearly disappeared.
+- **Return to the same view.** Open the dashboard menu to find Agency Review again. If you want a different period, specify the new dates when you ask Porter to update it.
+
+## Try it
+- "Create a new dashboard called Agency Review for January through September 2026. Show revenue, gross profit and gross margin at the top. Below, chart monthly revenue against cost of goods sold." Porter takes you to Dashboards, then Agency Review.
+
+[Watch the video](https://buildwithporter.com/whats-new/custom-dashboards/walkthrough.mp4)
+
+[See everything new in Porter](https://buildwithporter.com/whats-new)
+
+Source: https://buildwithporter.com/whats-new/custom-dashboards
 
 ---
 

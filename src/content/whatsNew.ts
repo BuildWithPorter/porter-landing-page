@@ -29,6 +29,60 @@ export type Release = {
 
 export const RELEASES: Release[] = [
   {
+    slug: "custom-dashboards",
+    title: "Custom dashboards in Porter",
+    date: "2026-12-22",
+    label: "New in Porter",
+    dek: "You can now describe the dashboard you want in plain English and have Porter build it for you.",
+    video: {
+      mp4: "/whats-new/custom-dashboards/walkthrough.mp4",
+      poster: "/whats-new/custom-dashboards/walkthrough.jpg",
+      captions: "/whats-new/custom-dashboards/walkthrough.vtt",
+      width: 1920,
+      height: 1080,
+      durationSeconds: 54.5
+    },
+    summary: "Open Porter from your dashboard. Name the view, give it a reporting period and describe what you want to see. Try this request from the video.",
+    headings: {
+      summary: "Build a dashboard by describing the meeting you want to run",
+      benefits: "Use your dashboard",
+      try: "Try this request",
+      path: "Where to find it"
+    },
+    compare: {
+      without: [
+        "Collect reports",
+        "Arrange totals",
+        "Create a chart"
+      ],
+      with: [
+        "Name the dashboard",
+        "Describe your metrics",
+        "Open the saved view"
+      ]
+    },
+    benefits: [
+      {
+        title: "Compare months",
+        body: "Compare the bars for July and August. Sales grew, but the gap between revenue and delivery costs nearly disappeared."
+      },
+      {
+        title: "Return to the same view",
+        body: "Open the dashboard menu to find Agency Review again. If you want a different period, specify the new dates when you ask Porter to update it."
+      }
+    ],
+    examples: [
+      {
+        question: "Create a new dashboard called Agency Review for January through September 2026. Show revenue, gross profit and gross margin at the top. Below, chart monthly revenue against cost of goods sold.",
+        path: [
+          "Dashboards",
+          "Agency Review"
+        ]
+      }
+    ],
+    useCaseSlug: "reports-by-asking"
+  },
+  {
     slug: "ask-porter-about-a-chart",
     title: "Ask Porter about a chart",
     date: "2026-12-16",

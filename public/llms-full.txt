@@ -30,7 +30,7 @@ Source: https://buildwithporter.com/services
 
 # Our software: See Porter work
 
-Explore Porter's modern accounting software through 20 product demonstrations. Ask questions, manage cash, and work with your books in Porter, ChatGPT, Claude or Slack.
+See how Porter's finance team and modern accounting software work together in 20 demos. Ask questions, manage cash and run your books in Porter, ChatGPT, Claude or Slack.
 - [Do your books by text](https://buildwithporter.com/use-cases/text-your-books): Booked, and remembered next time.
 - [Ask your books anything](https://buildwithporter.com/use-cases/ask-your-books): The reason, and a chart if you want one.
 - [The invoice nobody sent](https://buildwithporter.com/use-cases/invoice-nobody-billed): Money you're owed, on its way.

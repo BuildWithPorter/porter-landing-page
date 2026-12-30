@@ -49,6 +49,7 @@ export type TopicPage = {
 };
 
 const services = { href: "/services", label: "What Porter does" };
+const outsourcedServices = { href: "/services", label: "Outsourced bookkeeping and accounting services" };
 const multiEntity = { href: "/multi-entity", label: "Multi-entity accounting" };
 const booksCleanup = { href: "/books-cleanup", label: "Books cleanup" };
 const saleReady = { href: "/sale-ready", label: "Sale-ready books" };
@@ -177,7 +178,7 @@ export const MULTI_ENTITY_PAGE: TopicPage = {
     everyCompany,
     countedOnce,
     { href: "/use-cases/split-shared-bills", label: "Split shared bills" },
-    multiEntityCompared,
+    { href: "/compare/multi-entity-accounting", label: "Compare multi-entity accounting firms" },
     services,
   ],
 };
@@ -350,6 +351,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       booksCleanup,
       everyCompany,
       countedOnce,
+      { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting firms compared" },
       { href: "/use-cases/investor-updates", label: "Investor updates" },
       guide,
     ],
@@ -544,7 +546,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         a: "No. Porter can work alongside each company's QuickBooks Online file, or the books can move into Porter.",
       },
     ],
-    related: [multiEntity, searchFunds, everyCompany, countedOnce, security],
+    related: [multiEntity, searchFunds, everyCompany, countedOnce, { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting firms compared" }, security],
     nextStep: {
       title: "Tell us about the companies the family owns and what you want handled.",
       body: "The Porter team will recommend a plan and a scope.",
@@ -841,6 +843,8 @@ export const TOPIC_PAGES: TopicPage[] = [
     ],
     related: [
       services,
+      { href: "/fractional-cfo", label: "Fractional CFO services" },
+      { href: "/controller-services", label: "Fractional controller services" },
       multiEntity,
       { href: "/use-cases/before-you-hire", label: "Before you hire" },
       switchBookkeepers,
@@ -1175,11 +1179,12 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/compare/multi-entity-accounting",
     label: "Multi-entity accounting compared",
-    title: "Multi-Entity Accounting Firms Compared | Porter",
-    description: "Compare Porter with Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation, QuickBooks Online, FP&A, AR/AP, payroll and tax.",
+    title: "Best Outsourced Bookkeeping and Accounting Firms for Multi-Entity Businesses Compared | Porter",
+    description: "Compare outsourced bookkeeping and accounting firms for a multi-entity business: how each handles consolidation, intercompany activity, software and scope.",
     h1: "Multi-entity accounting compared: Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot",
-    lede: "Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.",
+    lede: "The best outsourced bookkeeping and accounting firm for a multi-entity business keeps separate books for each entity, reconciles intercompany activity, and produces consolidated reports with that activity removed. The comparison below shows how Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot handle this work.",
     intro: [
+      "Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.",
       "This page compares those providers on scope, consolidation, QuickBooks Online support, financial planning and CFO coverage, accounts receivable and payable, payroll, tax, and best fit. It uses only what each provider states on its own public site. It does not include prices.",
     ],
     sections: [
@@ -1355,6 +1360,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         q: "Is Porter software or a service?",
         a: "Both. Porter is a finance team that does the work, plus software you use to see the numbers and ask questions, in the Porter app, Slack, text, ChatGPT, or Claude.",
       },
+      {"q": "What is the best outsourced accounting firm for a multi-entity business?", "a": "It depends on your entities and needs. Look for separate closes for each entity, reconciled intercompany balances, consolidated reports with eliminations, and a team that can explain the group result. The comparison on this page shows how six providers approach this."},
     ],
     related: [multiEntity, searchFunds, familyOffices, services, guide, { href: "/faq", label: "Common questions" }],
     nextStep: {
@@ -1397,7 +1403,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         q: "What services does Porter provide?",
         a: "Bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Start with what you need and add more as you grow.",
-        more: services,
+        more: outsourcedServices,
       },
       {
         q: "Does Porter replace QuickBooks?",
@@ -1664,12 +1670,12 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/guides/how-to-choose-an-outsourced-bookkeeping-firm",
     label: "How to choose an outsourced bookkeeping firm",
-    title: "How to Choose an Outsourced Bookkeeping Firm",
-    description: "A practical checklist for choosing an outsourced bookkeeping firm: scope, review process, entities, payroll, security, onboarding and exit terms.",
-    h1: "How to choose an outsourced bookkeeping firm: a 10-question checklist",
-    lede: "Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.",
-    intro: ["Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
+    title: "Best Outsourced Bookkeeping for Small Business: How to Choose | Porter",
+    description: "How to find the best outsourced bookkeeping for a small business: what a firm should deliver each month, who reviews the work, and 10 questions to ask.",
+    h1: "How to choose the best outsourced bookkeeping for your small business: a 10-question checklist",
+    lede: "The best outsourced bookkeeping for a small business is a firm that reconciles every account every month, has a named person review the close, answers questions quickly, and hands clean year-end books to your CPA. The checklist below gives 10 questions to test any firm against those basics.",
+    intro: ["Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.", "Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, dateModified: WAVE_2_UPDATE_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
     sections: [
       {
         kind: "blocks",
@@ -1776,8 +1782,9 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "What are red flags when hiring a bookkeeping firm?", a: "Vague scope, no named reviewer, no clear answer on what happens to your books if you leave, pressure to sign before you have seen a sample deliverable, and slow responses to pre-sale questions." },
       { q: "Should a bookkeeping firm file my taxes?", a: "Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares and files the return. Ask each firm exactly what its tax scope is. At Porter, taxes means year-end books handed to your CPA." },
       { q: "How long does it take to switch to a new bookkeeping firm?", a: "It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first." },
+      {"q": "What is the best outsourced bookkeeping service for a small business?", "a": "There is no single best firm for every business. Compare firms on monthly reconciliations, who reviews the work, response time, scope beyond the books, how they handle behind books, and how you get your data if you leave."},
     ],
-    related: [services, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
+    related: [outsourcedServices, quickbooksLive, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
   },
   {
     path: "/guides/outsourced-bookkeeping-vs-in-house-vs-software",
@@ -1890,7 +1897,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "What is the difference between a bookkeeping firm and a managed finance service?", a: "A bookkeeping firm focuses on recording and reconciling transactions. A managed finance service, such as Porter, pairs a finance team with software and also covers areas like receivables, payables, payroll oversight and reporting." },
       { q: "When should a growing business move from software to a firm?", a: "Move when the books are behind, when lenders, investors or buyers need reliable numbers, when you add entities, or when nobody on your team has time to review the monthly close." },
     ],
-    related: [services, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
+    related: [outsourcedServices, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
   },
   {
     path: "/guides/outsourced-accounting-for-multi-entity-companies",
@@ -1968,7 +1975,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "How many entities can one outsourced provider handle?", a: "It depends on the provider and on how consistent your entities are. Ask for the largest structure they currently support and how they onboard a new entity, not just a headline number." },
       { q: "Does Porter work with multi-entity businesses?", a: "Yes. Porter keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Setup of the entity map and group reports is done per client, and year-end books go to your CPA for taxes." },
     ],
-    related: [multiEntity, searchFunds, familyOffices, services, faqLink, guide, consolidatedLlcs, afterAcquisition, consolidateQbo, multiEntityCompared, chooseFirm],
+    related: [multiEntity, searchFunds, familyOffices, services, faqLink, guide, consolidatedLlcs, afterAcquisition, consolidateQbo, { href: "/compare/multi-entity-accounting", label: "Outsourced bookkeeping and accounting firm for a multi-entity business" }, chooseFirm],
   },
 ];
 
@@ -1981,38 +1988,42 @@ function absoluteLinks(text: string) {
   return text.replace(/\]\((\/[^)]+)\)/g, `](${ORIGIN}$1)`);
 }
 
+export function sectionMarkdown(section: TopicSection): string[] {
+  const lines: string[] = [];
+  lines.push(`## ${section.title}`, "");
+  if (section.kind === "prose") {
+    for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
+  } else if (section.kind === "list") {
+    for (const item of section.items) lines.push(`- ${item}`);
+    lines.push("");
+  } else if (section.kind === "points") {
+    for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
+    lines.push("");
+  } else if (section.kind === "steps") {
+    section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
+    lines.push("");
+  } else if (section.kind === "blocks") {
+    for (const block of section.blocks) {
+      if ("p" in block) lines.push(absoluteLinks(block.p), "");
+      else if ("h3" in block) lines.push(`### ${block.h3}`, "");
+      else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
+      else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
+    }
+  } else {
+    lines.push(`| ${section.columns.join(" | ")} |`);
+    lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
+    for (const row of section.rows) lines.push(`| ${row.join(" | ")} |`);
+    lines.push("");
+  }
+  return lines;
+}
+
 export function topicMarkdownBody(page: TopicPage): string[] {
   const lines: string[] = [];
   if (page.article) lines.push(articleByline(page.article), "");
   lines.push(page.lede, "");
   for (const paragraph of page.intro ?? []) lines.push(absoluteLinks(paragraph), "");
-  for (const section of page.sections) {
-    lines.push(`## ${section.title}`, "");
-    if (section.kind === "prose") {
-      for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
-    } else if (section.kind === "list") {
-      for (const item of section.items) lines.push(`- ${item}`);
-      lines.push("");
-    } else if (section.kind === "points") {
-      for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
-      lines.push("");
-    } else if (section.kind === "steps") {
-      section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
-      lines.push("");
-    } else if (section.kind === "blocks") {
-      for (const block of section.blocks) {
-        if ("p" in block) lines.push(absoluteLinks(block.p), "");
-        else if ("h3" in block) lines.push(`### ${block.h3}`, "");
-        else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
-        else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
-      }
-    } else {
-      lines.push(`| ${section.columns.join(" | ")} |`);
-      lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
-      for (const row of section.rows) lines.push(`| ${row.join(" | ")} |`);
-      lines.push("");
-    }
-  }
+  for (const section of page.sections) lines.push(...sectionMarkdown(section));
   lines.push("## Common questions", "");
   for (const faq of page.faqs) {
     lines.push(`### ${faq.q}`, "", faq.a, "");

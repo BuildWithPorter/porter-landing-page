@@ -4,7 +4,7 @@
 
 # What Porter does
 
-Porter provides bookkeeping, accounting, accounts receivable, accounts payable, payroll, tax, and financial planning and analysis services for startups and small businesses.
+Outsourced bookkeeping and accounting services from a finance team plus modern accounting software: monthly close, receivables, payables, payroll oversight and planning.
 
 ## Bookkeeping & accounting
 Current books, a clean monthly close, and financial reports you can use.
@@ -23,6 +23,37 @@ Tax preparation and filing coordinated, with the supporting records in order.
 
 ## Financial planning & analysis
 Budgets, cash forecasts and financial models to help you plan your next move.
+
+## Outsourced bookkeeping and accounting services for small businesses
+
+Outsourced bookkeeping and accounting services hand the books, and often more of the finance work, to an outside team. Porter is an outsourced finance team plus modern accounting software for startups and small businesses. The team keeps your books, closes them every month, and can also handle receivables, payables, payroll oversight, year-end books for your CPA, and financial planning and analysis.
+
+**What the team handles**
+
+- Bookkeeping and accounting, with a monthly close.
+- Accounts receivable: invoices, follow-up on money you are owed, and payment matching.
+- Accounts payable.
+- Payroll oversight.
+- Taxes: year-end books handed to your CPA.
+- Financial planning and analysis.
+
+**Who we work with** Owner-operators, startups, multi-entity companies, restaurants, family offices, search funds and PE roll-ups, and executive recruiting firms.
+
+**QuickBooks Online** Connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter.
+
+## Common questions
+
+### What does an outsourced bookkeeping service include?
+At minimum, categorizing transactions, reconciling accounts and monthly reports. Porter also offers receivables, payables, payroll oversight, year-end books for your CPA and planning from the same team.
+
+### Does Porter work with QuickBooks Online?
+Yes. Porter can work alongside your QuickBooks Online account, or your books can move into Porter.
+
+### Can Porter catch up books that are behind?
+Yes. Cleanup takes less than 2 weeks from the day Porter has access to your books and documents.
+
+### Does Porter replace my CPA?
+No. Porter prepares year-end books and hands them to your CPA.
 
 Source: https://buildwithporter.com/services
 
@@ -481,7 +512,7 @@ Both. Porter is a finance team that does the work plus software you use to see t
 - [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
 - [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once)
 - [Split shared bills](https://buildwithporter.com/use-cases/split-shared-bills)
-- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
+- [Compare multi-entity accounting firms](https://buildwithporter.com/compare/multi-entity-accounting)
 - [What Porter does](https://buildwithporter.com/services)
 
 Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
@@ -765,6 +796,7 @@ Porter is a finance team plus software. The team covers bookkeeping, receivables
 - [Books cleanup](https://buildwithporter.com/books-cleanup)
 - [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
 - [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once)
+- [Multi-entity accounting firms compared](https://buildwithporter.com/compare/multi-entity-accounting)
 - [Investor updates](https://buildwithporter.com/use-cases/investor-updates)
 - [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
 
@@ -900,6 +932,7 @@ No. Porter can work alongside each company's QuickBooks Online file, or the book
 - [Search funds and roll-ups](https://buildwithporter.com/search-funds)
 - [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
 - [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once)
+- [Multi-entity accounting firms compared](https://buildwithporter.com/compare/multi-entity-accounting)
 - [Security](https://buildwithporter.com/security)
 
 Tell us about the companies the family owns and what you want handled. The Porter team will recommend a plan and a scope.
@@ -1106,6 +1139,8 @@ Often yes. Consolidation and intercompany activity are controller-level work, wh
 ## Related
 
 - [What Porter does](https://buildwithporter.com/services)
+- [Fractional CFO services](https://buildwithporter.com/fractional-cfo)
+- [Fractional controller services](https://buildwithporter.com/controller-services)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
 - [Before you hire](https://buildwithporter.com/use-cases/before-you-hire)
 - [How to switch bookkeepers](https://buildwithporter.com/blog/how-to-switch-bookkeepers)
@@ -1415,6 +1450,8 @@ Source: https://buildwithporter.com/compare/quickbooks-live-alternative
 
 # Multi-entity accounting compared: Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot
 
+The best outsourced bookkeeping and accounting firm for a multi-entity business keeps separate books for each entity, reconciles intercompany activity, and produces consolidated reports with that activity removed. The comparison below shows how Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot handle this work.
+
 Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.
 
 This page compares those providers on scope, consolidation, QuickBooks Online support, financial planning and CFO coverage, accounts receivable and payable, payroll, tax, and best fit. It uses only what each provider states on its own public site. It does not include prices.
@@ -1517,6 +1554,10 @@ Pilot says it can provide US entities that have foreign subsidiaries with consol
 
 Both. Porter is a finance team that does the work, plus software you use to see the numbers and ask questions, in the Porter app, Slack, text, ChatGPT, or Claude.
 
+### What is the best outsourced accounting firm for a multi-entity business?
+
+It depends on your entities and needs. Look for separate closes for each entity, reconciled intercompany balances, consolidated reports with eliminations, and a team that can explain the group result. The comparison on this page shows how six providers approach this.
+
 ## Related
 
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
@@ -1564,7 +1605,7 @@ Founders and operators who want their finances handled. Porter works with startu
 
 Bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Start with what you need and add more as you grow.
 
-[What Porter does](https://buildwithporter.com/services)
+[Outsourced bookkeeping and accounting services](https://buildwithporter.com/services)
 
 ### Does Porter replace QuickBooks?
 
@@ -1828,9 +1869,11 @@ Source: https://buildwithporter.com/connect
 
 ---
 
-# How to choose an outsourced bookkeeping firm: a 10-question checklist
+# How to choose the best outsourced bookkeeping for your small business: a 10-question checklist
 
 By Michael Fajardo, The CFO Playbook
+
+The best outsourced bookkeeping for a small business is a firm that reconciles every account every month, has a named person review the close, answers questions quickly, and hands clean year-end books to your CPA. The checklist below gives 10 questions to test any firm against those basics.
 
 Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.
 
@@ -1939,9 +1982,14 @@ Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares
 
 It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first.
 
+### What is the best outsourced bookkeeping service for a small business?
+
+There is no single best firm for every business. Compare firms on monthly reconciliations, who reviews the work, response time, scope beyond the books, how they handle behind books, and how you get your data if you leave.
+
 ## Related
 
-- [What Porter does](https://buildwithporter.com/services)
+- [Outsourced bookkeeping and accounting services](https://buildwithporter.com/services)
+- [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative)
 - [Common questions](https://buildwithporter.com/faq)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
 - [Security](https://buildwithporter.com/security)
@@ -2084,7 +2132,7 @@ Move when the books are behind, when lenders, investors or buyers need reliable 
 
 ## Related
 
-- [What Porter does](https://buildwithporter.com/services)
+- [Outsourced bookkeeping and accounting services](https://buildwithporter.com/services)
 - [Common questions](https://buildwithporter.com/faq)
 - [Books cleanup](https://buildwithporter.com/books-cleanup)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
@@ -2213,7 +2261,7 @@ Yes. Porter keeps separate books for each entity, reconciles activity between th
 - [Consolidated financials for multiple LLCs](https://buildwithporter.com/blog/consolidated-financials-multiple-llcs)
 - [Finance checklist after acquiring a business](https://buildwithporter.com/blog/finance-checklist-after-acquiring-a-business)
 - [Consolidate multiple companies in QuickBooks Online](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online)
-- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
+- [Outsourced bookkeeping and accounting firm for a multi-entity business](https://buildwithporter.com/compare/multi-entity-accounting)
 - [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm)
 
 Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
@@ -2482,11 +2530,11 @@ Plain-language writing on bookkeeping, accounting, AR, AP, and the parts of smal
 - [How much cash should your business actually hold? (A framework, not a rule of thumb.)](https://buildwithporter.com/blog/how-much-cash-should-your-business-hold): How much cash should a small business keep in the bank? The standard answer is three to six months of expenses, but that is a starting point, not an answer. Here is the honest framework for the right cash buffer for your specific business, accounting for seasonality, AR delays, and lumpy operating expenses.
 - [How to get paid on time without chasing your customers](https://buildwithporter.com/blog/get-paid-on-time): A simple weekly routine for owners who are tired of following up on late invoices, and how to keep the relationship intact when you do.
 - [How to get one clean set of numbers when you own many companies](https://buildwithporter.com/blog/consolidated-financials-multiple-llcs): To see combined financials for several LLCs, close each company's books, match intercompany activity, then eliminate it so the group isn't counted twice.
-- [When your books are months behind, catch up in the right order](https://buildwithporter.com/blog/how-to-catch-up-on-bookkeeping): To catch up on books that are months behind, reconcile every bank and card account first, clear stale bills and invoices, then close each month in order.
+- [Catch-up bookkeeping: how to catch up on books that are months behind](https://buildwithporter.com/blog/how-to-catch-up-on-bookkeeping): Catch-up bookkeeping for books that are months or a year behind: reconcile every account, clear stale items, close each month in order, then keep the books current.
 - [You closed the deal, and now the books you inherited are yours to trust](https://buildwithporter.com/blog/finance-checklist-after-acquiring-a-business): After buying a business, take over bank and card access, tie the opening balance sheet to the deal, pick cash or accrual, and close monthly by day 100.
 - [If you only close your books at tax time, every other month is a guess](https://buildwithporter.com/blog/month-end-close-checklist-small-business): To close the books each month, reconcile every bank and card account, clear accounts that should be zero, book accruals and explain swings vs last month.
 - [Your books are finally clean, and now the questions are about next year](https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo): A small business needs a CFO once it must plan ahead, like forecasting cash, budgeting the year, borrowing or preparing to sell, on books that close monthly.
-- [How do you consolidate multiple companies in QuickBooks Online?](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online): Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files.
+- [How to consolidate multiple companies in QuickBooks Online](https://buildwithporter.com/blog/consolidate-multiple-companies-quickbooks-online): How to consolidate multiple QuickBooks Online companies: keep separate files, map accounts, reconcile intercompany balances, eliminate them and combine reports.
 - [What does a family office need from accounting when it owns operating companies?](https://buildwithporter.com/blog/family-office-accounting-for-operating-companies): What a family office that owns operating businesses needs from its accounting: entity books, consolidation, principal reporting and CPA handoff.
 - [How do you keep the books for a multi-location restaurant group?](https://buildwithporter.com/blog/multi-location-restaurant-bookkeeping): How to keep books for a restaurant group: POS-to-bank matching, delivery payouts, tips, prime cost by location and one consolidated view.
 - [How do you switch away from QuickBooks Live without breaking your books?](https://buildwithporter.com/blog/switching-from-quickbooks-live-bookkeeping): Leaving QuickBooks Live or Intuit Expert Full Service Bookkeeping? Here is how to hand off cleanly, check your QuickBooks Online books and avoid gaps.
@@ -2789,6 +2837,8 @@ If you are shopping for AI bookkeeping for your business right now, the question
 **Porter is an AI-native ledger that scales with the business and speaks the operator's language, not the accountant's.** Categorization, reconciliation, AR follow-ups, AP capture, and anomaly detection run as AI agents inside the ledger. Human finance leads review every exception and approve anything that touches your bank accounts. Nothing posts without explicit human approval.
 
 For the four kinds of providers and the questions to ask each, see [AI bookkeeping firms: how they work and how to choose](/guides/ai-bookkeeping-firms).
+
+See [AI bookkeeping service for startups and small businesses](/ai-bookkeeping).
 
 If you are evaluating AI bookkeeping for your startup or small business, we are happy to be one of the products you put through the questions above. [Start here](/).
 
@@ -3172,6 +3222,8 @@ Before any group report leaves Porter, our team runs a set of checks on it. We c
 
 For the group above, that meant statements ready for their proposal in two weeks. The same setup works for [family offices](https://buildwithporter.com/family-offices) holding operating companies and property, and for [owners with several businesses](https://buildwithporter.com/multi-entity) who just want to know how the whole thing is doing.
 
+See [multi-entity accounting for holding companies](https://buildwithporter.com/multi-entity).
+
 If you own several companies and nobody can tell you how the group did last month, we'd be happy to talk. You can also start with a free [financial health audit](https://buildwithporter.com/financial-health-audit) to see where your books stand. [Talk to Porter](https://buildwithporter.com)
 
 ## Common questions
@@ -3195,11 +3247,13 @@ Source: https://buildwithporter.com/blog/consolidated-financials-multiple-llcs
 
 ---
 
-# When your books are months behind, catch up in the right order
+# Catch-up bookkeeping: how to catch up on books that are months behind
 
-To catch up on books that are months behind, reconcile every bank and card account first, clear stale bills and invoices, then close each month in order.
+Catch-up bookkeeping for books that are months or a year behind: reconcile every account, clear stale items, close each month in order, then keep the books current.
 
 How to rebuild the books you can file taxes from, then keep them current. The short answer: If your books are months behind, start by reconciling every bank and card account to its statements, because cash is the one number you can prove. Then clear the bills and invoices that are still showing open after they were paid, and close each month in order, so you end up with books you can file taxes from and keep current.
+
+Catch-up bookkeeping brings books that are months or years behind up to date by reconciling every bank and card account, recording missing transactions, clearing stale bills and invoices, and closing each month in order. Porter does catch-up bookkeeping in less than 2 weeks from the day it has access to your books and documents, whether you are two months behind or several years.
 
 Most owners don't put the books off on purpose. A busy stretch turns into a missed month, then another. The moment it finally can't wait is usually a tax deadline, a lender asking for statements, or an IRS payment plan that needs last year's numbers done. The usual approach is to wait until that deadline and recode everything at once, which usually means doing the work twice. A better order is to rebuild from the bank statements month by month, then keep closing so the backlog never builds again.
 
@@ -3229,6 +3283,8 @@ Catch-up without a monthly close is how the same pile comes back next year. Put 
 
 That monthly close is what our team takes on at Porter. We rebuild from the bank statements month by month, clear the stale bills and invoices, and keep closing so the backlog does not return. We work alongside your CPA, so they get books they can file from instead of a year-end cleanup. If a deadline is forcing the issue, we would be happy to talk. [Talk to Porter](https://buildwithporter.com)
 
+See [QuickBooks Online cleanup and catch-up bookkeeping](/books-cleanup).
+
 ## FAQ
 
 ### How long does it take to catch up?
@@ -3246,6 +3302,14 @@ Usually no, because your CPA needs books that tie to the bank and clear open ite
 ### Should I clean up one year at a time?
 
 Yes when more than one year is open. Finish and close the oldest year first, then move forward month by month.
+
+### Can catch-up bookkeeping fix books that are a year behind?
+
+Yes. The steps are the same whether you are three months or several years behind: gather statements, reconcile each account, record missing transactions and close each month in order.
+
+### What is the difference between catch-up and cleanup?
+
+Catch-up records months that were never done. Cleanup fixes months that were done incorrectly. Many businesses need both.
 
 Source: https://buildwithporter.com/blog/how-to-catch-up-on-bookkeeping
 
@@ -3463,11 +3527,21 @@ Source: https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo
 
 ---
 
-# How do you consolidate multiple companies in QuickBooks Online?
+# How to consolidate multiple companies in QuickBooks Online
 
-Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files.
+How to consolidate multiple QuickBooks Online companies: keep separate files, map accounts, reconcile intercompany balances, eliminate them and combine reports.
 
 Keep a separate QuickBooks Online file for each company, record money that moves between them as due to and due from balances, reconcile those balances every month, and then combine the companies' reports with the intercompany balances removed. Do the combining in a spreadsheet, a reporting add-on or a multi-entity system, because separate QuickBooks Online companies do not add themselves together. The mistake to avoid is counting the same money twice.
+
+To consolidate multiple entities in QuickBooks Online, keep a separate company file for each entity, use the same chart of accounts across files, record and reconcile intercompany transactions on both sides, then combine the reports and remove the intercompany activity. QuickBooks Online does not consolidate separate company files on its own, so the combining step happens in a spreadsheet, a reporting tool, or software that consolidates for you.
+
+1. Keep one QuickBooks Online company for each legal entity.
+2. Standardize the chart of accounts across companies.
+3. Record intercompany loans, fees and shared costs on both sides.
+4. Reconcile intercompany balances between companies each month.
+5. Close every company for the same period.
+6. Combine the reports and eliminate intercompany activity.
+7. Review unmatched amounts before sharing the group report.
 
 If you own two or more companies, you have probably tried to answer a simple question: how is the whole group doing? And found that the answer lives in three places that do not add up. This guide shows the standard way to record intercompany activity and consolidate, in plain steps. It is general accounting practice and works whether you do it yourself or have a firm do it. Porter (buildwithporter.com), a finance team plus software, does this for [multi-entity](/multi-entity) groups, and we note below where a firm helps.
 
@@ -3530,6 +3604,12 @@ You have three broad choices.
 - **A reporting add-on** that reads several QuickBooks files and combines them. Useful for reports. It does not fix inconsistent coding or unreconciled intercompany balances, so those still need attention in each file.
 - **A multi-entity accounting system.** Handles intercompany entries and consolidation inside one system. It usually means migrating, and it is more tool than a two-company group needs.
 
+| Method | How it works | Watch for |
+| --- | --- | --- |
+| Spreadsheet | Export each company's reports and combine them by hand | Manual mapping and eliminations each month |
+| Reporting tool | Connects company files and combines reports | Intercompany eliminations may need setup |
+| Porter | Finance team keeps each entity closed; software produces consolidated profit and loss and balance sheet reports with automated eliminations and expense allocations | Account mappings and intercompany balances still need to reconcile |
+
 Whatever you pick, the discipline underneath is the same: consistent accounts, paired entries and a monthly tie-out.
 
 For the categories of provider that handle this for you, see [multi-entity accounting compared](/compare/multi-entity-accounting).
@@ -3545,11 +3625,13 @@ Consider outside help when:
 
 Porter is a managed finance service, not bookkeeping software. Our team keeps each entity's books, reconciles activity between them and produces a consolidated view. The setup of the entity map and the group reports is done per client, since every structure is different. Taxes means year-end books handed to your CPA. For a look at how we describe counting money once, see [counted once](/use-cases/counted-once).
 
+See [multi-entity accounting](/multi-entity).
+
 ## FAQ
 
 ### Can QuickBooks Online consolidate multiple companies?
 
-Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes.
+QuickBooks Online keeps each company in its own file. Combining separate companies requires a spreadsheet, a reporting tool, or software that consolidates, after intercompany balances are reconciled.
 
 ### What are due to and due from accounts?
 

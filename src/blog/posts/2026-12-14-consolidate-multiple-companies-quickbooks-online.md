@@ -1,17 +1,28 @@
 ---
-title: "How do you consolidate multiple companies in QuickBooks Online?"
-seoTitle: "How to Consolidate Multiple Companies in QuickBooks"
+title: "How to consolidate multiple companies in QuickBooks Online"
+seoTitle: "How to Consolidate Multiple Companies in QuickBooks Online | Porter"
 slug: "consolidate-multiple-companies-quickbooks-online"
 date: "2026-12-14"
-dateModified: "2026-12-14"
-description: "Step by step: record intercompany transactions, reconcile due to and due from balances, eliminate them and consolidate several QuickBooks Online files."
+dateModified: "2026-12-30"
+description: "How to consolidate multiple QuickBooks Online companies: keep separate files, map accounts, reconcile intercompany balances, eliminate them and combine reports."
 summary: "Keep a separate QuickBooks Online file for each company, record money that moves between them as due to and due from balances, reconcile those balances every month, and then combine the companies' reports with the intercompany balances removed. Do the combining in a spreadsheet, a reporting add-on or a multi-entity system, because separate QuickBooks Online companies do not add themselves together. The mistake to avoid is counting the same money twice."
 cta: "talk-to-porter"
 pillar: "quickbooks"
 author: "Michael Fajardo"
 tags: ["how to consolidate multiple entities in QuickBooks Online", "intercompany transactions", "multi-entity accounting"]
-faqs: [{"q":"Can QuickBooks Online consolidate multiple companies?","a":"Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes."},{"q":"What are due to and due from accounts?","a":"They are balance sheet accounts that track money one company owes another. The company that is owed holds a Due from account, and the company that owes holds a matching Due to account. Both should always agree."},{"q":"What is an intercompany elimination?","a":"It is an entry on the consolidation that removes balances and transactions between companies in the group, so the group's statements show only dealings with outside parties."},{"q":"How often should intercompany balances be reconciled?","a":"Monthly at a minimum, after each company closes. Groups with many transactions between entities often reconcile more often so differences are caught while records are fresh."},{"q":"Do I need a firm to consolidate my companies?","a":"Not always. Two simple entities can be consolidated by an owner with a spreadsheet and a clear process. A firm helps when entities multiply, books are behind, or outside parties need consolidated statements on a schedule."}]
+faqs: [{"q":"Can QuickBooks Online consolidate multiple companies?","a":"QuickBooks Online keeps each company in its own file. Combining separate companies requires a spreadsheet, a reporting tool, or software that consolidates, after intercompany balances are reconciled."},{"q":"What are due to and due from accounts?","a":"They are balance sheet accounts that track money one company owes another. The company that is owed holds a Due from account, and the company that owes holds a matching Due to account. Both should always agree."},{"q":"What is an intercompany elimination?","a":"It is an entry on the consolidation that removes balances and transactions between companies in the group, so the group's statements show only dealings with outside parties."},{"q":"How often should intercompany balances be reconciled?","a":"Monthly at a minimum, after each company closes. Groups with many transactions between entities often reconcile more often so differences are caught while records are fresh."},{"q":"Do I need a firm to consolidate my companies?","a":"Not always. Two simple entities can be consolidated by an owner with a spreadsheet and a clear process. A firm helps when entities multiply, books are behind, or outside parties need consolidated statements on a schedule."}]
 ---
+
+To consolidate multiple entities in QuickBooks Online, keep a separate company file for each entity, use the same chart of accounts across files, record and reconcile intercompany transactions on both sides, then combine the reports and remove the intercompany activity. QuickBooks Online does not consolidate separate company files on its own, so the combining step happens in a spreadsheet, a reporting tool, or software that consolidates for you.
+
+1. Keep one QuickBooks Online company for each legal entity.
+2. Standardize the chart of accounts across companies.
+3. Record intercompany loans, fees and shared costs on both sides.
+4. Reconcile intercompany balances between companies each month.
+5. Close every company for the same period.
+6. Combine the reports and eliminate intercompany activity.
+7. Review unmatched amounts before sharing the group report.
+
 If you own two or more companies, you have probably tried to answer a simple question: how is the whole group doing? And found that the answer lives in three places that do not add up. This guide shows the standard way to record intercompany activity and consolidate, in plain steps. It is general accounting practice and works whether you do it yourself or have a firm do it. Porter (buildwithporter.com), a finance team plus software, does this for [multi-entity](/multi-entity) groups, and we note below where a firm helps.
 
 ## What does consolidation actually mean?
@@ -73,6 +84,12 @@ You have three broad choices.
 - **A reporting add-on** that reads several QuickBooks files and combines them. Useful for reports. It does not fix inconsistent coding or unreconciled intercompany balances, so those still need attention in each file.
 - **A multi-entity accounting system.** Handles intercompany entries and consolidation inside one system. It usually means migrating, and it is more tool than a two-company group needs.
 
+| Method | How it works | Watch for |
+| --- | --- | --- |
+| Spreadsheet | Export each company's reports and combine them by hand | Manual mapping and eliminations each month |
+| Reporting tool | Connects company files and combines reports | Intercompany eliminations may need setup |
+| Porter | Finance team keeps each entity closed; software produces consolidated profit and loss and balance sheet reports with automated eliminations and expense allocations | Account mappings and intercompany balances still need to reconcile |
+
 Whatever you pick, the discipline underneath is the same: consistent accounts, paired entries and a monthly tie-out.
 
 For the categories of provider that handle this for you, see [multi-entity accounting compared](/compare/multi-entity-accounting).
@@ -88,11 +105,13 @@ Consider outside help when:
 
 Porter is a managed finance service, not bookkeeping software. Our team keeps each entity's books, reconciles activity between them and produces a consolidated view. The setup of the entity map and the group reports is done per client, since every structure is different. Taxes means year-end books handed to your CPA. For a look at how we describe counting money once, see [counted once](/use-cases/counted-once).
 
+See [multi-entity accounting](/multi-entity).
+
 ## FAQ
 
 ### Can QuickBooks Online consolidate multiple companies?
 
-Standard QuickBooks Online treats each company as its own file, so you combine reports with a spreadsheet, an add-on or a multi-entity product. Intuit offers a separate multi-entity product, so check its current documentation for what your plan includes.
+QuickBooks Online keeps each company in its own file. Combining separate companies requires a spreadsheet, a reporting tool, or software that consolidates, after intercompany balances are reconciled.
 
 ### What are due to and due from accounts?
 

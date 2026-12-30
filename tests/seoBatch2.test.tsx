@@ -14,26 +14,26 @@ vi.mock("posthog-js", () => ({ default: { capture: vi.fn(), init: vi.fn() } }));
 
 const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 
-// Content batch 2 (Michael's DM of 2026-12-13): title tags and meta descriptions from the SEO spec's publishing queue.
+// Content batch 2 (Michael's DM of 2026-12-13): title tags and meta descriptions from the SEO spec's publishing queue, updated by the wave 2 spec (2026-12-29).
 const GUIDES = [
-  ["/guides/how-to-choose-an-outsourced-bookkeeping-firm", "How to Choose an Outsourced Bookkeeping Firm"],
-  ["/guides/outsourced-bookkeeping-vs-in-house-vs-software", "Outsourced vs In-House Bookkeeping vs Software"],
-  ["/guides/outsourced-accounting-for-multi-entity-companies", "Outsourced Accounting for Multi-Entity Companies"],
+  ["/guides/how-to-choose-an-outsourced-bookkeeping-firm", "Best Outsourced Bookkeeping for Small Business: How to Choose | Porter", 6],
+  ["/guides/outsourced-bookkeeping-vs-in-house-vs-software", "Outsourced vs In-House Bookkeeping vs Software", 5],
+  ["/guides/outsourced-accounting-for-multi-entity-companies", "Outsourced Accounting for Multi-Entity Companies", 5],
 ] as const;
 const POSTS = [
-  ["consolidate-multiple-companies-quickbooks-online", "How to Consolidate Multiple Companies in QuickBooks"],
+  ["consolidate-multiple-companies-quickbooks-online", "How to Consolidate Multiple Companies in QuickBooks Online | Porter"],
   ["switching-from-quickbooks-live-bookkeeping", "Switching From QuickBooks Live: A Handoff Checklist"],
   ["multi-location-restaurant-bookkeeping", "Multi-Location Restaurant Bookkeeping: A Guide"],
   ["family-office-accounting-for-operating-companies", "Family Office Accounting for Operating Companies"],
 ] as const;
 
 describe("content batch 2", () => {
-  it.each(GUIDES)("publishes guide %s with its queue title, byline and five FAQs", (path, title) => {
+  it.each(GUIDES)("publishes guide %s with its approved title, byline and FAQs", (path, title, faqCount) => {
     const page = TOPIC_PAGES.find((item) => item.path === path);
     expect(page?.title).toBe(title);
     expect(page?.article?.author).toBe("Michael Fajardo");
     expect(page?.article?.byline).toBe("By Michael Fajardo, The CFO Playbook");
-    expect(page?.faqs).toHaveLength(5);
+    expect(page?.faqs).toHaveLength(faqCount);
     expect(page?.description.length).toBeLessThanOrEqual(160);
   });
 

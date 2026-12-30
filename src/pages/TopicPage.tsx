@@ -105,7 +105,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
   );
 }
 
-function TopicBlock({ section }: { section: TopicSection }) {
+export function TopicBlock({ section }: { section: TopicSection }) {
   if (section.kind === "prose") {
     return (
       <div className="topic-page__prose">

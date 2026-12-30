@@ -18,7 +18,7 @@ export type TopicSection = { id?: string } & (
   | { kind: "blocks"; title: string; blocks: TopicBlock[] }
 );
 // Reason: long-form pages mix paragraphs, subheadings and lists inside one section.
-export type TopicBlock = { p: string } | { h3: string } | { ul: string[] } | { ol: string[] };
+export type TopicBlock = { p: string } | { h3: string } | { ul: string[] } | { ol: string[] } | { table: { columns: string[]; rows: string[][] } };
 
 export type TopicPage = {
   path: string;
@@ -35,6 +35,14 @@ export type TopicPage = {
   nextStep?: { title: string; body: string };
   /** Guides: author byline and Article JSON-LD. */
   article?: { author: string; jobTitle: string; datePublished: string; byline?: string };
+  /** Service JSON-LD name, when it differs from the label. */
+  serviceName?: string;
+  serviceType?: string;
+  areaServed?: string;
+  /** Adds WebPage JSON-LD. */
+  webPage?: boolean;
+  /** BreadcrumbList JSON-LD, from the site root to this page. */
+  breadcrumbs?: { name: string; path: string }[];
   campaign?: boolean;
   sections: TopicSection[];
   faqs: TopicFaq[];
@@ -166,7 +174,8 @@ export const MULTI_ENTITY_PAGE: TopicPage = {
   ],
   related: [
     searchFunds,
-    familyOffices,
+    { href: "/family-offices", label: "Family office accounting" },
+    { href: "/fractional-cfo", label: "Fractional CFO support" },
     everyCompany,
     countedOnce,
     { href: "/use-cases/split-shared-bills", label: "Split shared bills" },
@@ -193,7 +202,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     label: "Bookkeeping software",
     title: "Bookkeeping Software for Business Owners | Porter",
     description: "Porter combines accounting software with a team that maintains your books. Ask a question in plain English and follow the answer back to the transactions.",
-    h1: "Bookkeeping software that knows your business.",
+    h1: "Accounting software with a finance team that knows your business.",
     lede: "Porter combines accounting software with a team that maintains your books. Ask a question in plain English and follow the answer back to the transactions.",
     heroCta: true,
     sections: [{"kind":"prose","title":"Why did gross profit fall?","paragraphs":["Compare this month with last month. Open the expense that changed, then check the underlying charges. You can ask a follow-up without rebuilding a spreadsheet."]},{"kind":"prose","title":"Do I have to switch from QuickBooks?","paragraphs":["No. Porter can work with QuickBooks Online or serve as your accounting system. The right setup depends on what you already use."]}],
@@ -210,19 +219,44 @@ export const TOPIC_PAGES: TopicPage[] = [
     heroCta: true,
     sections: [{"kind":"prose","title":"What is holding up the close?","paragraphs":["A customer payment cleared the bank but the invoice still looks unpaid. Match the deposit to the invoice before reporting receivables or following up with the customer."]},{"kind":"prose","title":"When does a bookkeeper need help from a controller?","paragraphs":["Look for recurring corrections, unexplained balances or a close that depends on one person’s spreadsheet. These are signs that the process needs more oversight."]}],
     faqs: [{"q":"What does a controller review at month-end?","a":"A controller reviews reconciliations, unpaid invoices, outstanding bills and unusual changes before the team shares the financial statements."},{"q":"What should I expect to see after close?","a":"Ask for a balance sheet, a profit and loss statement and an explanation of unresolved items. A useful close also identifies who will follow up on each item."}],
-    related: [{"href":"/use-cases/month-end-handled","label":"Watch the demo"},{"href":"/guides/fractional-cfo-vs-controller-vs-bookkeeper","label":"Compare finance roles"},{"href":"/blog/month-end-close-checklist-small-business","label":"Month-end close checklist"}],
+    related: [{"href": "/fractional-cfo", "label": "Fractional CFO support"}, {"href":"/use-cases/month-end-handled","label":"Watch the demo"},{"href":"/guides/fractional-cfo-vs-controller-vs-bookkeeper","label":"Compare finance roles"},{"href":"/blog/month-end-close-checklist-small-business","label":"Month-end close checklist"}],
   },
   {
     path: "/fractional-cfo",
     label: "Fractional CFO",
-    title: "Fractional CFO Planning and Cash Forecasts | Porter",
-    description: "A fractional CFO helps owners weigh decisions about cash, hiring and growth. Porter brings forecasts, budgets and actual results together so you can compare options.",
-    h1: "CFO planning for your next decision.",
-    lede: "A fractional CFO helps owners weigh decisions about cash, hiring and growth. Porter brings forecasts, budgets and actual results together so you can compare options.",
+    title: "Fractional CFO for Small Business | Porter Finance Team",
+    description: "A fractional CFO for your small business, backed by a finance team and software. Cash forecasts, budgets, hiring and growth decisions, built on books that close every month.",
+    h1: "Fractional CFO services for small businesses",
+    lede: "A fractional CFO gives a small business senior financial leadership on a part-time basis: cash forecasts, budgets, and analysis for decisions such as hiring, pricing, borrowing and growth. Porter provides fractional CFO support as part of a managed finance service, an enterprise-grade finance team plus modern accounting software, so the planning is built on books that close every month.",
     heroCta: true,
-    sections: [{"kind":"prose","title":"Can we afford a new hire?","paragraphs":["Compare two cash forecasts. In one, the hire starts next month. In the other, the start date moves back one quarter. Look at the lowest cash balance in each scenario before choosing."]},{"kind":"prose","title":"How does a CFO differ from a controller?","paragraphs":["A controller checks that the financial statements are reliable. A CFO uses those statements to weigh the costs and risks of the next decision."]}],
-    faqs: [{"q":"What does a fractional CFO do?","a":"A fractional CFO helps a business forecast cash and evaluate decisions such as hiring or expansion on a part-time basis."},{"q":"What should a cash forecast include?","a":"Start with available cash. Add expected receipts by collection date and subtract payroll, vendor payments and other commitments when they fall due. Test the effect of a late payment."}],
-    related: [{"href":"/use-cases/before-you-hire","label":"Watch the demo"},{"href":"/blog/when-does-a-small-business-need-a-cfo","label":"When do you need a CFO?"},{"href":"/blog/how-much-cash-should-your-business-hold","label":"How much cash should you hold?"}],
+    serviceName: "Fractional CFO services",
+    areaServed: "US",
+    breadcrumbs: [{"name": "Porter", "path": "/"}, {"name": "Fractional CFO", "path": "/fractional-cfo"}],
+    sections: [
+      {"kind": "blocks", "title": "What does a fractional CFO do?", "blocks": [{"p": "A fractional CFO looks forward. The work usually includes:"}, {"ul": ["Cash flow forecasts that show whether cash will cover payroll, vendors and debt payments.", "An annual budget and monthly comparison of actual results against the budget.", "Scenario planning for hiring, pricing, new locations, equipment or expansion.", "Financial and operating models for lenders, investors or a sale.", "KPIs and commentary that explain what changed and why.", "Support with lenders, investors and board reporting."]}, {"p": "A fractional CFO does not replace the bookkeeping underneath. Forecasts are only as reliable as the books they start from."}]},
+      {"kind": "blocks", "title": "Fractional CFO vs controller vs bookkeeper", "blocks": [{"table": {"columns": ["Role", "Main job", "Question it answers"], "rows": [["Bookkeeper", "Records and reconciles transactions", "What happened?"], ["Controller", "Owns the monthly close, controls and accuracy of the financial statements", "Can I trust these numbers?"], ["Fractional CFO", "Uses reliable numbers to plan and weigh decisions", "What should we do next?"]]}}, {"p": "Most small businesses need accurate books and a reliable close before CFO planning adds value. Our guide to [fractional CFO vs controller vs bookkeeper](/guides/fractional-cfo-vs-controller-vs-bookkeeper) explains each role in more detail."}]},
+      {"kind": "blocks", "title": "When does a small business need a fractional CFO?", "blocks": [{"p": "Signs that a small business needs a fractional CFO:"}, {"ul": ["You make hiring, pricing or expansion decisions without a cash forecast.", "Cash feels tight even when the profit and loss statement shows a profit.", "A lender or investor asks for a budget or forecast you do not have.", "You run more than one company and cannot see the group clearly.", "You are preparing to borrow, raise money, buy a business or sell.", "You have outgrown a bookkeeper but do not need a full-time CFO."]}]},
+      {"kind": "blocks", "title": "What does Porter deliver as your fractional CFO?", "blocks": [{"p": "Porter combines the finance team that keeps your books with the planning work a fractional CFO does:"}, {"ul": ["Books that close every month, so forecasts start from reconciled numbers.", "Cash forecasts and budgets compared with actual results.", "Scenario comparisons, such as whether you can afford a new hire now or next quarter.", "Financial and operating models, including custom objects set up for how your business runs.", "Dashboards, and answers to questions about your numbers in the Porter app, by text, in Slack, or in ChatGPT or Claude.", "Consolidated financials across several entities, with automated eliminations and expense allocations.", "Receivables, payables and payroll oversight handled by the same team, so planning and day-to-day finance stay connected."]}, {"h3": "Can we afford a new hire?"}, {"p": "Compare two cash forecasts. In one, the hire starts next month. In the other, the start date moves back one quarter. Look at the lowest cash balance in each scenario before choosing."}, {"p": "If your books are behind, Porter catches them up in less than 2 weeks from the day it has access to your books and documents, then keeps them current."}]},
+      {"kind": "blocks", "title": "Who is Porter's fractional CFO support for?", "blocks": [{"ul": ["Owner-operators who want to plan ahead but do not have a finance leader.", "Multi-entity operators, family offices, search funds and PE roll-ups that need group forecasts and reporting.", "Restaurants and restaurant groups planning new locations or watching margins.", "Businesses that want bookkeeping, controller work and CFO planning from one team."]}]},
+      {"kind": "blocks", "title": "How to choose a fractional CFO", "blocks": [{"p": "Ask each provider:"}, {"ul": ["Will you work from my books, and who keeps them accurate?", "What will I receive every month, and how often will we meet?", "Can you build a forecast and model scenarios for my decisions?", "How do you handle more than one entity?", "What is out of scope, such as tax preparation or audits?"]}]},
+    ],
+    faqs: [
+      {"q": "What is a fractional CFO?", "a": "A fractional CFO is a senior finance leader who works with a business part-time. The role focuses on forecasting, budgeting, cash planning and decisions such as hiring, pricing, borrowing and growth."},
+      {"q": "What is the difference between a fractional CFO and a bookkeeper?", "a": "A bookkeeper records and reconciles transactions so the books are accurate. A fractional CFO uses those numbers to plan ahead and evaluate decisions."},
+      {"q": "Do I need clean books before working with a fractional CFO?", "a": "Yes, reliable books make forecasts trustworthy. If your books are behind, Porter catches them up in less than 2 weeks from the day it has access, then keeps them current with a monthly close."},
+      {"q": "Can Porter act as my fractional CFO and do my bookkeeping?", "a": "Yes. Porter is a finance team plus software. The same team can keep your books, close them monthly, and handle cash forecasts, budgets and planning."},
+      {"q": "Does Porter work with QuickBooks Online?", "a": "Yes. Connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter."},
+      {"q": "Can I ask Porter questions about my forecast?", "a": "Yes. You can ask questions in the Porter app, by text, in Slack, or in ChatGPT or Claude, and follow the answer back to the numbers behind it."},
+    ],
+    related: [
+      {"href": "/use-cases/before-you-hire", "label": "Watch the demo"},
+      {"href": "/guides/fractional-cfo-vs-controller-vs-bookkeeper", "label": "Fractional CFO vs controller vs bookkeeper"},
+      {"href": "/blog/when-does-a-small-business-need-a-cfo", "label": "When do you need a CFO?"},
+      {"href": "/controller-services", "label": "Controller services"},
+      {"href": "/books-cleanup", "label": "Books cleanup"},
+      {"href": "/guides/outsourced-accounting-for-multi-entity-companies", "label": "Outsourced accounting for multi-entity companies"},
+      {"href": "/blog/how-much-cash-should-your-business-hold", "label": "How much cash should you hold?"},
+    ],
   },
   {
     path: "/search-funds",
@@ -310,7 +344,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         a: "Porter is a finance team plus software. The team covers bookkeeping, receivables, payables, payroll, taxes, and financial planning and analysis, so many operators use it in place of hiring a finance department.",
       },
     ],
-    related: [
+    related: [{"href": "/fractional-cfo", "label": "Fractional CFO support"}, 
       multiEntity,
       saleReady,
       booksCleanup,
@@ -324,193 +358,37 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/family-offices",
     label: "Family offices",
-    title: "Family Office Bookkeeping and Consolidated Accounting | Porter",
-    description: "Porter gives family offices with operating companies a finance team plus AI-powered software: books for every entity, one consolidated view and clear reporting.",
-    h1: "Accounting and consolidated reporting for family offices that own operating companies",
-    lede: "Porter is a managed finance team plus software for family offices that own operating businesses. Our team keeps separate books for every company and entity, closes them every month, rolls them into one consolidated Profit and Loss and Balance Sheet with activity between your companies removed, and prepares a reporting package for principals and family members, set up around what they want to see. We work alongside the family's CPA, attorneys and investment advisors rather than replacing them.",
+    title: "Family Office Accounting Services and Software | Porter",
+    description: "Family office accounting from a finance team plus software: books for every entity, consolidated reporting for principals, intercompany balances reconciled.",
+    h1: "Family office accounting services, with software for every entity",
+    lede: "Family office accounting keeps accurate books for every entity a family owns, reconciles money moving between them, and produces consolidated reports that principals and their advisers can rely on. Porter provides family office accounting as a service and software together: a finance team does the work, and modern accounting software lets the office see every entity and the whole group.",
+    intro: ["Family offices are one of Porter's proven segments. Reporting for each family office is set up per client with custom objects, so it follows how the family and its entities are organized."],
     heroCta: true,
+    serviceName: "Family office accounting services",
+    breadcrumbs: [{"name": "Porter", "path": "/"}, {"name": "Family offices", "path": "/family-offices"}],
     sections: [
-      {
-        kind: "list",
-        title: "Who this is for",
-        items: [
-          "Single-family offices that hold several operating companies, often in very different industries.",
-          "Family holding companies where each business has its own LLC, bank accounts and books.",
-          "Offices where group numbers are rolled up by hand in spreadsheets before a family meeting or a lender call.",
-          "Principals who want current numbers for each company and for the whole group without waiting for quarter end.",
-        ],
-      },
-      {
-        kind: "prose",
-        title: "Where Porter fits, and where it does not",
-        paragraphs: [
-          "Family office work spans two different jobs. One is investment and wealth work: portfolios, partnership interests, trusts, estate planning and personal tax. The other is running the books of the operating companies the family owns. Porter does the second job. We keep each operating company's books current, consolidate them, and hand clean year-end books to the CPA who prepares the returns. Investment performance reporting, trust accounting and estate planning stay with the advisors who handle them today, and we work alongside them.",
-        ],
-      },
-      {
-        kind: "points",
-        title: "The challenges family offices with operating companies run into",
-        items: [
-          {
-            lead: "Every company keeps its books its own way",
-            body: "A manufacturing business, a property company and a services firm each have different software, different charts of accounts and a different bookkeeper. Adding them together gives a number, but not one anyone trusts.",
-          },
-          {
-            lead: "The group view lives in a spreadsheet",
-            body: "Someone exports each company's reports, pastes them into a workbook and adjusts by hand. It takes days, breaks when a company changes its accounts, and is out of date the moment it is finished.",
-          },
-          {
-            lead: "Money moving between your own companies clouds the picture",
-            body: "Management fees, intercompany loans, shared staff and rent between family companies show up as revenue in one set of books and an expense in another. Unless both sides are matched and removed, the group looks larger than it is and the balance sheet carries amounts that only exist inside the family.",
-          },
-          {
-            lead: "Principals ask questions nobody can answer quickly",
-            body: "\"Which company drove the drop in cash this quarter?\" should take a minute, not a week of emails between bookkeepers.",
-          },
-          {
-            lead: "Year end arrives with loose ends",
-            body: "When the CPA receives books that do not tie between companies, the return work slows down and the questions come back to the office.",
-          },
-        ],
-      },
-      {
-        kind: "blocks",
-        title: "What Porter does for a family office",
-        blocks: [
-          {
-            p: "Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Every family office is structured differently, so when you start, the Porter team sets up the books, entity mappings and reports around your companies. For a family office with operating companies, that means:",
-          },
-          {
-            h3: "Entity-level books for every company",
-          },
-          {
-            p: "Each company keeps its own books, in Porter or in QuickBooks Online. Our team reconciles every bank and card account and closes each company every month, on the same schedule, so the group reports are built from books that agree.",
-          },
-          {
-            h3: "One consolidated view",
-          },
-          {
-            p: "Porter rolls every company into consolidated Profit and Loss and Balance Sheet reports as the books update. You see each company and the whole group, and can drill from any group total into the company and the transactions behind it.",
-          },
-          {
-            h3: "Intercompany activity removed",
-          },
-          {
-            p: "During setup, the Porter team maps which counterparties are your own companies and how loans and fees between them are recorded, on both the Profit and Loss and the Balance Sheet. When both sides of a transaction match, it is removed from the group report, so nothing is counted twice. Amounts without a match stay visible for review instead of disappearing into a plug.",
-          },
-          {
-            h3: "Bills, invoices and payroll across entities",
-          },
-          {
-            p: "Our team pays bills on the schedule you approve, sends and follows up on invoices, and oversees payroll with each company's payroll provider. Approvals stay with the people you name.",
-          },
-          {
-            h3: "Reporting for principals and family members",
-          },
-          {
-            p: "The Porter team sets up a monthly reporting package around what your principals and family members want to see. Each month it includes the consolidated view and each company's results, and the same closed books feed any package for family meetings, lenders or co-investors, so every audience sees the same numbers.",
-          },
-          {
-            h3: "Planning and analysis",
-          },
-          {
-            p: "Budgets, forecasts and cash planning by company and for the group, so decisions about distributions, new investments or a company that needs support are made with current numbers.",
-          },
-          {
-            h3: "Year-end books for your CPA",
-          },
-          {
-            p: "At year end, each company's books are handed to the family's CPA, reconciled and tied between companies, ready for the returns. Porter does not replace the CPA.",
-          },
-        ],
-      },
-      {
-        kind: "blocks",
-        title: "Working alongside your CPA and advisors",
-        blocks: [
-          {
-            p: "Family offices already work with a CPA firm, attorneys and investment advisors. Porter is the team that keeps the operating companies' books current in between. In practice:",
-          },
-          {
-            ul: [
-              "Your CPA receives clean, reviewed books for each company, with intercompany balances that agree on both sides.",
-              "Your investment advisors keep their own reporting; Porter can provide current operating company results when they need them.",
-              "Questions from any advisor come to one team that knows every company, instead of to several bookkeepers.",
-            ],
-          },
-        ],
-      },
-      {
-        kind: "prose",
-        title: "How principals see the numbers",
-        paragraphs: [
-          "Principals and office staff see current numbers in the Porter app, in Slack, by text, or inside ChatGPT and Claude. Ask \"which company drove the change in group cash last month?\" and follow the answer to the chart or transaction behind it. People on the Porter team do and approve the work; the software is how you see it and ask about it.",
-        ],
-      },
-      {
-        kind: "prose",
-        title: "Privacy and security",
-        paragraphs: [
-          "Porter encrypts traffic in transit, relies on managed providers with platform encryption at rest, encrypts sensitive integration credentials at the application layer, and enforces company-scoped role-based access controls. Porter does not sell customer data, and its AI providers are contractually prohibited from training models on customer information. See [Security](/security).",
-        ],
-      },
-      {
-        kind: "prose",
-        title: "An anonymous example",
-        paragraphs: [
-          "One family office had dozens of operating companies in very different industries, each with its own books, rolled up by hand in spreadsheets. Porter brings every company into one place, rolls them into group numbers, and takes out the business the companies do with each other. (Anonymous customer story.)",
-        ],
-      },
-      {
-        kind: "steps",
-        title: "How getting started works",
-        items: [
-          "**Map the structure.** We write down which companies the family owns and how they roll up, so the consolidated view matches the legal one.",
-          "**Connect or move the books.** Porter works alongside existing QuickBooks Online files, or the books move into Porter.",
-          "**Catch up where needed.** Companies that are behind are cleaned up first; our cleanup work takes less than 2 weeks from the day we have access to the books and documents.",
-          "**Monthly close and group reporting.** Every company closed every month, consolidated, and reported to principals.",
-        ],
-      },
+      {"kind": "blocks", "title": "Family office accounting software or a service: which do you need?", "blocks": [{"p": "The query has two halves, and most family offices need both."}, {"table": {"columns": ["Option", "What it gives you", "What it leaves to you"], "rows": [["Accounting software only", "A ledger, entities and reports", "Entering, reconciling and reviewing the books, and preparing reports"], ["Accounting service only", "People who keep the books", "Seeing and asking about the numbers between reports"], ["Porter: finance team plus software", "A team that keeps and closes the books for each entity, plus software where the office can see, ask about and direct its finances", "Decisions and oversight"]]}}]},
+      {"kind": "blocks", "title": "What does family office accounting include?", "blocks": [{"ul": ["Separate books for each entity, such as operating companies, holding companies and real estate entities.", "A consistent chart of accounts so entities can be compared and combined.", "Intercompany loans, transfers, shared expenses and management fees recorded on both sides and reconciled.", "Consolidated profit and loss and balance sheet reports, with automated eliminations and expense allocations.", "Reporting for principals and their advisers.", "Receivables, payables and payroll oversight for operating companies.", "Year-end books handed to the family's CPA.", "Budgets, forecasts and financial and operating models."]}, {"h3": "Where did the cash move?"}, {"p": "When a holding company lends cash to an operating business, both ledgers need to agree. The group report removes the internal loan while the separate books retain each side."}]},
+      {"kind": "blocks", "title": "How does Porter work for a family office?", "blocks": [{"ul": ["The Porter team keeps the books for each entity and closes them every month.", "Balances between entities are reconciled, and matching activity between entities is removed from consolidated reports. Unmatched amounts stay visible for review.", "The office can move from the group result into any entity to see what drove a change.", "Principals and staff can see dashboards and ask questions in the Porter app, by text, in Slack, or in ChatGPT or Claude.", "Books that are behind are caught up in less than 2 weeks from the day Porter has access to the books and documents.", "Porter works with QuickBooks Online, or books can move into Porter. Porter can convert QuickBooks Desktop files to QuickBooks Online and then migrate them to Porter."]}]},
+      {"kind": "blocks", "title": "What Porter does not cover", "blocks": [{"p": "Porter handles operating-company and entity bookkeeping, accounting and reporting. Investment advisers and tax professionals keep their own responsibilities. Porter prepares year-end books and hands them to the family's CPA, who prepares and files returns."}, {"h3": "Does this include managing investments?"}, {"p": "This work covers operating-company bookkeeping and reporting. Your investment advisers and tax professionals retain their own responsibilities."}]},
+      {"kind": "blocks", "title": "Who is Porter's family office accounting for?", "blocks": [{"ul": ["Family offices that own operating companies and want reliable books for each one.", "Offices with holding companies, real estate entities or several LLCs that need consolidated reporting.", "Families whose books are kept by different people or systems and do not agree.", "Offices that want a finance team without building a full in-house department."]}]},
+      {"kind": "blocks", "title": "How to choose a family office accounting provider", "blocks": [{"p": "Ask each provider:"}, {"ul": ["How many entities can you support, and how do you bring in a new one?", "How do you record and reconcile loans and shared costs between entities?", "Can I see a consolidated report with intercompany activity removed?", "Who reviews the books, and how do principals get answers between reports?", "What is out of scope, such as investment accounting or tax preparation?"]}]},
     ],
     faqs: [
-      {
-        q: "Does Porter work with family offices?",
-        a: "Yes. Porter works with family offices that own operating companies. Our team keeps each company's books, closes them every month, and rolls them into consolidated group reports with intercompany activity removed.",
-      },
-      {
-        q: "Does Porter handle investment or trust accounting?",
-        a: "No. Porter focuses on the operating companies the family owns. Investment reporting, trust accounting and estate planning stay with your existing advisors, and we work alongside them.",
-      },
-      {
-        q: "How does consolidation work across very different businesses?",
-        a: "Each company keeps its own books. The Porter team maps each company's accounts into a consistent group view during setup, then Porter rolls every company into consolidated Profit and Loss and Balance Sheet reports, and removes matched transactions between your companies.",
-      },
-      {
-        q: "What happens to loans and fees between family companies?",
-        a: "During setup, the Porter team maps which counterparties are your own companies, on both the Profit and Loss and the Balance Sheet. When both sides match, the transaction is removed from the group report. Unmatched amounts stay visible for review.",
-      },
-      {
-        q: "Does Porter replace our CPA?",
-        a: "No. Porter keeps the books current and hands reconciled year-end books for each company to your CPA, ready for the returns.",
-      },
-      {
-        q: "Can each principal see only certain companies?",
-        a: "Yes. Access is company-scoped and role-based, so each person sees the companies they are permitted to see.",
-      },
-      {
-        q: "How do principals see the numbers?",
-        a: "In the Porter app, in Slack, by text, or inside ChatGPT or Claude. You can ask a question and follow the answer to the chart or transaction behind it.",
-      },
-      {
-        q: "Is family office data kept private?",
-        a: "Sensitive credentials are encrypted, access is company-scoped and role-based, and Porter does not sell customer data. Porter's AI providers are contractually prohibited from training on customer information.",
-      },
-      {
-        q: "Do our companies have to leave QuickBooks Online?",
-        a: "No. Porter can work alongside each company's QuickBooks Online file, or the books can move into Porter.",
-      },
+      {"q": "What is family office accounting?", "a": "Family office accounting is the bookkeeping, accounting and reporting for the entities a family owns. It includes keeping each entity's books, reconciling money moving between entities, and preparing consolidated reports for principals."},
+      {"q": "Should a family office use accounting software or an accounting service?", "a": "Most family offices need both: software to hold the books and reports, and people to keep them accurate. Porter provides a finance team plus software, so the office gets the work done and can see and ask about the numbers."},
+      {"q": "Can Porter consolidate several family entities?", "a": "Yes. Each entity keeps its own books, and Porter produces consolidated profit and loss and balance sheet reports with automated eliminations and expense allocations."},
+      {"q": "Does Porter manage investments for a family office?", "a": "No. Porter covers operating-company and entity bookkeeping and reporting. Investment advisers and tax professionals retain their own responsibilities."},
+      {"q": "Does Porter work with QuickBooks Online?", "a": "Yes. Connect existing QuickBooks Online accounts and have Porter work alongside them, or move the books into Porter."},
+      {"q": "How quickly can Porter clean up family office books that are behind?", "a": "Less than 2 weeks from the day Porter has access to the books and documents."},
     ],
-    related: [multiEntity, searchFunds, everyCompany, countedOnce, security],
+    related: [
+      {"href": "/use-cases/every-company", "label": "Watch the demo"},
+      {"href": "/blog/family-office-accounting-for-operating-companies", "label": "Family office accounting"},
+      {"href": "/blog/consolidated-financials-multiple-llcs", "label": "Consolidated financials for multiple LLCs"},
+      {"href": "/guides/outsourced-accounting-for-multi-entity-companies", "label": "Outsourced accounting for multi-entity companies"},
+      {"href": "/compare/multi-entity-accounting", "label": "Multi-entity accounting firms compared"},
+    ],
     nextStep: {
       title: "Tell us about the companies the family owns and what you want handled.",
       body: "The Porter team will recommend a plan and a scope.",
@@ -519,203 +397,37 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/restaurants",
     label: "Restaurants",
-    title: "Restaurant Bookkeeping and Accounting for Multi-Location Groups | Porter",
-    description: "Porter is a finance team plus AI-powered software for restaurant groups: POS sales matched to deposits, prime cost every week, and every location in one view.",
-    h1: "Bookkeeping and accounting for restaurant groups with more than one location",
-    lede: "Porter is a managed finance team plus software for restaurant owners and multi-location groups. Our team matches POS sales to bank deposits and sets up your books and reports around how your restaurants run: delivery-app payouts split into sales, commissions and refunds, tips tracked as money owed to staff, and a weekly prime cost and labor report for each location and for the whole group. Each location keeps its own books, and Porter rolls them into one consolidated view.",
+    title: "Restaurant Bookkeeping Services for Owners and Groups | Porter",
+    description: "Restaurant bookkeeping services from a finance team plus software: POS sales matched to deposits, delivery fees, tips, payroll oversight, prime cost by location.",
+    h1: "Restaurant bookkeeping services for owners and restaurant groups",
+    lede: "Restaurant bookkeeping services keep a restaurant's books accurate by matching point-of-sale sales to bank deposits, recording delivery platform fees, tips and sales tax correctly, tracking food and labor costs, and closing the books every month. Porter provides restaurant bookkeeping services through a finance team plus modern accounting software, for single restaurants and multi-location groups.",
+    intro: ["Restaurants are one of Porter's proven segments. Restaurant reporting is set up for each client with custom objects, so the books reflect how your restaurants actually run."],
     heroCta: true,
+    serviceName: "Restaurant bookkeeping services",
+    serviceType: "Bookkeeping and accounting for restaurants",
+    breadcrumbs: [{"name": "Porter", "path": "/"}, {"name": "Restaurants", "path": "/restaurants"}],
     sections: [
-      {
-        kind: "list",
-        title: "Who this is for",
-        items: [
-          "Owners running two or more restaurants, cafes or food concepts, each with its own books or its own LLC.",
-          "Operators who bought a restaurant, or are about to, and want numbers they can manage from every week instead of every quarter.",
-          "Groups whose location reports are pulled together by hand in a spreadsheet before anyone can compare them.",
-          "Independent restaurants that expect to open a second location and want the books set up for it now.",
-        ],
-      },
-      {
-        kind: "points",
-        title: "The challenges restaurant groups run into",
-        items: [
-          {
-            lead: "Sales in the POS do not match what lands in the bank",
-            body: "A POS report shows gross sales, discounts, voids, tips, service charges and sales tax. The bank shows net card deposits a day or two later, after processing fees, plus cash deposits on their own schedule. When those two are never tied out, revenue is overstated or understated and nobody can say by how much.",
-          },
-          {
-            lead: "Delivery apps pay you a net number",
-            body: "Delivery platforms deposit one amount that has already taken out commissions, promotions, refunds and adjustments. Booked as a single deposit, that payout hides what each channel really costs and makes delivery look more profitable than it is.",
-          },
-          {
-            lead: "Prime cost shows up a month late",
-            body: "Food, beverage and labor are the two biggest costs in a restaurant. If they are only known after the month closes, a bad week of overtime or a supplier price increase has already cost you four weeks of margin.",
-          },
-          {
-            lead: "Every location is a little different",
-            body: "One location codes produce to food cost, another to supplies. One records tips through payroll, another as a cash payout. Added together, the group numbers look fine until someone compares locations side by side.",
-          },
-          {
-            lead: "Transfers between your own companies inflate the group",
-            body: "When a management company charges a location a fee, or one LLC covers another's rent, the money never leaves the group. Simply adding up the books counts it twice.",
-          },
-        ],
-      },
-      {
-        kind: "blocks",
-        title: "What Porter does for a restaurant group",
-        blocks: [
-          {
-            p: "Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Every restaurant group runs a little differently, so when you start, the Porter team sets up your books, categories and reports around your locations, POS, delivery apps and payroll. For restaurants, that means:",
-          },
-          {
-            h3: "POS reconciliation",
-          },
-          {
-            p: "We record daily sales from your POS reports, split into food and beverage sales, discounts, sales tax collected and tips, and match them to card and cash deposits. Processing fees are recorded as an expense, not netted out of sales. Differences are flagged so they get explained, not buried.",
-          },
-          {
-            h3: "Delivery-app payouts",
-          },
-          {
-            p: "We set up your books to break each delivery payout into gross sales, platform commissions, promotions and refunds, for every app you use, so you can see what each channel actually contributes after its costs.",
-          },
-          {
-            h3: "Tips and payroll",
-          },
-          {
-            p: "We set up tip tracking to match how your restaurants pay out tips, so card tips are recorded as money owed to staff until they are paid out, not as revenue. Our team oversees payroll with your payroll provider, records wages, employer taxes and tips to the right location, and keeps labor tied to the books.",
-          },
-          {
-            h3: "Prime cost and labor percentage every week",
-          },
-          {
-            p: "We build a weekly report for your group, set up around your locations and cost categories. Each week it shows every location's sales, food and beverage cost, labor cost, prime cost (food plus labor) and labor as a share of sales, next to the prior weeks. You can see which location moved and why, while there is still time to adjust a schedule or an order.",
-          },
-          {
-            h3: "Bills, vendors and receipts",
-          },
-          {
-            p: "We pay supplier and vendor bills on the schedule you approve and keep them coded the same way at every location. Missing card receipts are requested by text, so a manager can reply with a photo instead of searching a drawer at month end.",
-          },
-          {
-            h3: "Sales tax",
-          },
-          {
-            p: "Sales tax collected is recorded as money owed to the state, by location, so the amounts are ready when returns are due.",
-          },
-          {
-            h3: "Month-end close and year-end books",
-          },
-          {
-            p: "Our team closes each location's books every month. At year end, the books are handed to your CPA ready for the business return. Porter works alongside your CPA rather than replacing them.",
-          },
-        ],
-      },
-      {
-        kind: "prose",
-        title: "One view across every location",
-        paragraphs: [
-          "Each restaurant keeps its own books, whether it is a separate LLC or a location inside one company. Porter rolls them into consolidated Profit and Loss and Balance Sheet reports for the group. During setup, the Porter team maps your companies and the accounts between them, on both the Profit and Loss and the Balance Sheet. When both sides of a transaction between your own companies match, such as a management fee or a shared rent payment, it is removed from the group report so nothing is counted twice. Amounts without a match stay visible for review.",
-          "From the group total you can drill into any location to see which one drove a change in sales, food cost or labor. The same chart of accounts is used at every location, so the comparison is fair.",
-          "Read more about how Porter handles [multi-entity accounting](/multi-entity).",
-        ],
-      },
-      {
-        kind: "prose",
-        title: "How you see the numbers",
-        paragraphs: [
-          "Owners and managers see current numbers in the Porter app, in Slack, by text, or inside ChatGPT and Claude. Ask \"what was labor as a share of sales at the second location last week?\" and follow the answer to the transactions behind it. People on the Porter team do and approve the work; the software is how you see it and ask about it.",
-        ],
-      },
-      {
-        kind: "steps",
-        title: "How getting started works",
-        items: [
-          "**Tell us about the group.** Which POS, delivery apps and payroll provider you use, how many locations and companies there are, and what you want handled. The Porter team uses this to set up your books and reports.",
-          "**Connect or move your books.** Porter can work alongside your existing QuickBooks Online files, or your books can move into Porter.",
-          "**Catch up if needed.** If the books are behind, our cleanup work takes less than 2 weeks from the day we have access to your books and documents.",
-          "**Every week and every month after.** Weekly prime cost and labor reporting, and a monthly close for each location and for the group.",
-        ],
-      },
-      {
-        kind: "prose",
-        title: "An anonymous example",
-        paragraphs: [
-          "Porter checked one restaurant's books to the penny in two days, now chases its receipts by text, and sends a weekly profit report with a food-cost view. (Anonymous customer story.)",
-        ],
-      },
-      {
-        kind: "points",
-        title: "Why restaurant groups choose Porter",
-        items: [
-          {
-            lead: "A finance team, not just a tool.",
-            body: "People on our team do the bookkeeping, payables, payroll oversight and reporting, and approve the work.",
-          },
-          {
-            lead: "Weekly, not just monthly.",
-            body: "Prime cost and labor reporting, set up for your locations, arrives every week while you can still act on it.",
-          },
-          {
-            lead: "Built for more than one location.",
-            body: "Separate books per location, one group view, and nothing counted twice.",
-          },
-          {
-            lead: "Works with what you have.",
-            body: "Keep QuickBooks Online and your current POS and payroll provider.",
-          },
-          {
-            lead: "Trusted by 30+ customers.",
-            body: "Porter is venture-capital backed and works with startups, service businesses, restaurants, search fund operators and family offices.",
-          },
-        ],
-      },
+      {"kind": "blocks", "title": "What do restaurant bookkeeping services include?", "blocks": [{"p": "A restaurant bookkeeping service should cover:"}, {"ul": ["Daily or weekly POS sales recorded by category, with sales tax kept separate from revenue.", "POS sales matched to bank deposits, including card processor batches and timing differences.", "Delivery platform payouts recorded gross, with platform fees shown separately.", "Tips and service charges recorded correctly, including tips paid through payroll.", "Payroll oversight, including hourly staff, overtime and tip reporting.", "Vendor bills, invoices and payments tracked so you know what you owe.", "Food, beverage and labor costs tracked so prime cost is clear.", "A monthly close and reports for each location and for the group.", "Year-end books handed to your CPA."]}]},
+      {"kind": "blocks", "title": "Why is restaurant bookkeeping different?", "blocks": [{"p": "Restaurant money moves in small amounts, many times a day, through several channels. A sale can reach the bank days later, through a card processor or a delivery platform, with fees taken out. Cash tips, gift cards and comps add more adjustments. If these are recorded as one net deposit, sales look lower than they were and fees disappear from view."}, {"h3": "Why is the deposit smaller than sales?"}, {"p": "A delivery platform collected $1,000 and withheld $180 in fees. The $820 deposit is the payout. Keeping the fee separate makes it possible to compare the cost of each sales channel."}]},
+      {"kind": "blocks", "title": "What is prime cost, and why track it?", "blocks": [{"p": "Prime cost is the cost of goods sold plus labor. Comparing prime cost with sales for the same period shows how much of each sales dollar goes to food, beverage and staff. Tracking it by location shows where margins changed and why."}, {"h3": "What is prime cost?"}, {"p": "Prime cost combines the cost of goods sold and labor. Compare it with sales for the same period at each location to see where margins changed."}]},
+      {"kind": "blocks", "title": "How does Porter handle restaurant bookkeeping?", "blocks": [{"ul": ["The Porter team records POS sales, matches them to deposits and reconciles every bank and card account.", "Delivery fees, tips and sales tax are recorded separately so each channel's cost is visible.", "Porter oversees payroll and keeps labor costs in the books.", "Each location can be tracked on its own, and a group can see every location together.", "Groups with separate companies for each location get consolidated financials, with automated eliminations and expense allocations.", "Owners can see dashboards and ask questions about their numbers in the Porter app, by text, in Slack, or in ChatGPT or Claude.", "If the books are behind, Porter catches them up in less than 2 weeks from the day it has access to the books and documents.", "Porter works with QuickBooks Online, or your books can move into Porter."]}]},
+      {"kind": "blocks", "title": "Who is Porter's restaurant bookkeeping for?", "blocks": [{"ul": ["Independent restaurant owners who do not trust their current numbers.", "Multi-location groups that want each location and the whole group in one view.", "Operators opening new locations who need consistent books from the start.", "Restaurant groups with separate entities that need consolidated reporting."]}]},
+      {"kind": "blocks", "title": "How to choose a restaurant bookkeeping service", "blocks": [{"p": "Ask each provider:"}, {"ul": ["How do you match POS sales to bank deposits?", "How do you record delivery platform payouts and fees?", "Can I see prime cost by location every week or month?", "How do you handle tips and payroll?", "Who reviews the close, and how do I ask questions?", "What happens if my books are behind?"]}]},
     ],
     faqs: [
-      {
-        q: "Does Porter work with restaurants and restaurant groups?",
-        a: "Yes. Porter is a finance team plus software for single restaurants and multi-location groups. Our team records POS sales, matches them to deposits, handles bills and payroll oversight, and sets up weekly prime cost and labor reports for each location and the group.",
-      },
-      {
-        q: "What is prime cost, and does Porter report it?",
-        a: "Prime cost is food and beverage cost plus labor cost, usually shown as a share of sales. The Porter team sets up a weekly report for your group that shows prime cost and labor as a share of sales for each location.",
-      },
-      {
-        q: "How does Porter reconcile POS sales to the bank?",
-        a: "We record daily sales from your POS reports, separate sales tax, tips, discounts and fees, and match the result to card and cash deposits. Differences are flagged for review.",
-      },
-      {
-        q: "How are delivery-app payouts recorded?",
-        a: "The Porter team sets up your books so each payout is split into gross sales, platform commissions, promotions and refunds for every app you use, so each delivery channel's real contribution is visible.",
-      },
-      {
-        q: "How does Porter handle tips?",
-        a: "The Porter team sets up tip tracking for how you pay out tips, so card tips are recorded as money owed to staff until they are paid out, not as revenue. Our team oversees payroll with your payroll provider so wages, tips and employer taxes land in the right location.",
-      },
-      {
-        q: "Can each location keep its own books?",
-        a: "Yes. Each location or LLC keeps its own books, and Porter rolls them into consolidated group reports with activity between your companies removed.",
-      },
-      {
-        q: "Does Porter replace my CPA?",
-        a: "No. Porter keeps the books current and hands year-end books to your CPA, ready for the business return.",
-      },
-      {
-        q: "Does Porter work with QuickBooks Online?",
-        a: "Yes. Porter can work alongside your QuickBooks Online files, or your books can move into Porter.",
-      },
-      {
-        q: "How fast can Porter catch up books that are behind?",
-        a: "Our cleanup work takes less than 2 weeks from the day we have access to your books and documents.",
-      },
+      {"q": "What are restaurant bookkeeping services?", "a": "Restaurant bookkeeping services record and reconcile a restaurant's sales, deposits, fees, tips, payroll, bills and expenses, and produce monthly reports. Good restaurant bookkeeping matches POS sales to bank deposits and tracks food and labor costs."},
+      {"q": "Can Porter do bookkeeping for a restaurant group with several locations?", "a": "Yes. Porter tracks each location and gives the group one view. When locations are separate companies, Porter produces consolidated financials with automated eliminations and expense allocations."},
+      {"q": "Does Porter work with my restaurant's POS and QuickBooks Online?", "a": "Porter reconciles POS activity with bank deposits and works with QuickBooks Online, or your books can move into Porter. The Porter team confirms your setup on the first call."},
+      {"q": "How quickly can Porter catch up restaurant books that are behind?", "a": "Less than 2 weeks from the day Porter has access to your books and documents, whether you are two months behind or several years."},
+      {"q": "Does Porter prepare my restaurant's tax returns?", "a": "No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns."},
+      {"q": "Can I ask questions about my restaurant's numbers?", "a": "Yes. You can ask in the Porter app, by text, in Slack, or in ChatGPT or Claude."},
     ],
     related: [
-      multiEntity,
-      booksCleanup,
-      textBooks,
-      { href: "/use-cases/cash-before-payroll", label: "Cash before payroll" },
-      services,
+      {"href": "/use-cases/what-changed", "label": "Watch the demo"},
+      {"href": "/blog/multi-location-restaurant-bookkeeping", "label": "Multi-location restaurant bookkeeping"},
+      {"href": "/guides/outsourced-accounting-for-multi-entity-companies", "label": "Outsourced accounting for multi-entity companies"},
+      {"href": "/books-cleanup", "label": "Books cleanup"},
+      {"href": "/fractional-cfo", "label": "Fractional CFO"},
     ],
     nextStep: {
       title: "Tell us about your restaurants and what you want handled.",
@@ -758,7 +470,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         kind: "prose",
         title: "What a fractional CFO does",
         paragraphs: [
-          "A fractional CFO works part time on forecasting, budgeting, cash planning and conversations with investors and lenders. The role depends on reliable books and a reliable close; a CFO working from unreconciled books is guessing.",
+          "A [fractional CFO](/fractional-cfo) works part time on forecasting, budgeting, cash planning and conversations with investors and lenders. The role depends on reliable books and a reliable close; a CFO working from unreconciled books is guessing.",
         ],
       },
       {
@@ -805,7 +517,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         a: "Often yes. Consolidation and intercompany activity are controller-level work, whether done in house or by an outsourced team.",
       },
     ],
-    related: [
+    related: [{"href": "/fractional-cfo", "label": "Fractional CFO services"}, 
       services,
       multiEntity,
       { href: "/use-cases/before-you-hire", label: "Before you hire" },
@@ -1325,6 +1037,39 @@ export const TOPIC_PAGES: TopicPage[] = [
     },
   },
   {
+    path: "/compare/bench-alternatives",
+    label: "Bench alternatives",
+    title: "Bench Alternatives: Bookkeeping Services Compared | Porter",
+    description: "Looking for Bench alternatives? Compare bookkeeping services and managed finance teams on scope, where your books live, multi-entity support and who reviews the work.",
+    h1: "Bench alternatives: bookkeeping services and managed finance teams compared",
+    lede: "The main alternatives to Bench bookkeeping are other done-for-you bookkeeping services such as Pilot, Xendoo, Bookkeeper360 and QuickBooks Live (now also sold as Intuit Expert Full Service Bookkeeping), AI-native platforms such as Digits, Puzzle and Zeni, an independent bookkeeper or CPA firm, and a managed finance team such as Porter that combines bookkeeping with receivables, payables, payroll, year-end books for your CPA and planning. The right choice depends on how much of your finance work you want handled, whether your books live in QuickBooks Online, and whether you run more than one company.",
+    intro: ["Porter is a managed finance service: an enterprise-grade finance team plus modern accounting software for startups and small businesses. If you are comparing Bench alternatives, this page explains what Bench does, the kinds of alternatives available, and the questions that separate them."],
+    webPage: true,
+    breadcrumbs: [{"name": "Home", "path": "/"}, {"name": "Comparisons", "path": "/compare"}, {"name": "Bench alternatives", "path": "/compare/bench-alternatives"}],
+    sections: [
+      {"kind": "blocks", "title": "What is Bench?", "blocks": [{"p": "Bench is an online bookkeeping service. A dedicated bookkeeper does your books each month, and software lets you see your financials. Bench offers bookkeeping plans and a bookkeeping plus tax plan, and it catches up past months when you start. Bench is built for small businesses with straightforward books, such as local services, agencies and retail."}]},
+      {"kind": "blocks", "title": "Why do businesses look for Bench alternatives?", "blocks": [{"p": "Owners usually start looking for an alternative when their needs grow beyond monthly bookkeeping. Common reasons:"}, {"ul": ["You need more than the monthly books, such as invoicing and collections, bill payment, payroll or cash planning.", "You run more than one company and need consolidated financials.", "You want your books to stay in QuickBooks Online.", "Your books are behind or messy and need a cleanup before monthly work can start.", "You want to ask questions about your numbers and get answers tied to the transactions."]}]},
+      {"kind": "blocks", "title": "What kinds of Bench alternatives are there?", "blocks": [{"p": "There are four main kinds of alternatives. Each fits a different need."}, {"table": {"columns": ["Kind of alternative", "What it is", "Often a fit when"], "rows": [["Done-for-you bookkeeping services", "A bookkeeper or team keeps your monthly books and sends reports. Examples include Pilot, Xendoo, Bookkeeper360 and Intuit Expert Full Service Bookkeeping.", "You mainly need monthly categorization, reconciliation and reports."], ["AI-native accounting platforms", "Software that categorizes and reconciles with AI, sometimes with an accountant reviewing the work. Examples include Digits, Puzzle and Zeni.", "You or your accountant want to work in a newer accounting platform."], ["Independent bookkeeper or CPA firm", "A local or remote professional keeps your books, sometimes alongside tax work.", "You value a single person who knows your business and local rules."], ["Managed finance team", "A finance team plus software that can cover bookkeeping, receivables, payables, payroll, year-end books for your CPA and planning. Porter is in this group.", "You want a team to run more of the finance function, or you run several entities."]]}}]},
+      {"kind": "blocks", "title": "How do the alternatives compare?", "blocks": [{"p": "Compare every option on the same points, not on marketing claims."}, {"table": {"columns": ["Question to ask", "Why it matters"], "rows": [["Where will my books live?", "Some services use their own platform. Moving later is easier if you can export a full general ledger."], ["Who does the work, and who reviews it?", "Ask who categorizes transactions, who reviews the close and how exceptions are handled."], ["What is included beyond bookkeeping?", "Invoicing, collections, bill payment and payroll may be separate."], ["How are several entities handled?", "Ask whether each entity gets its own close and whether you get consolidated reports with intercompany activity removed."], ["How are behind books handled?", "Ask how long cleanup takes and what you need to provide."], ["How do I ask questions?", "Some providers answer by email or call. Others also let you ask in tools you already use."], ["What happens at year-end?", "Ask what package your CPA receives and whether the provider prepares tax returns."], ["How do I leave?", "Ask how you get your data back if you switch."]]}}]},
+      {"kind": "blocks", "title": "Where does Porter fit?", "blocks": [{"p": "Porter is a fit for owners who want a finance team to do the work, with software that lets them see, ask about and direct their finances. Porter is not bookkeeping software on its own."}, {"p": "What Porter covers:"}, {"ul": ["Bookkeeping and accounting, with a monthly close and financial reports you can use.", "Accounts receivable: invoices sent, follow-up on money you are owed, and payments matched to invoices.", "Accounts payable.", "Payroll: Porter oversees payroll, including bonuses and commissions.", "Taxes: Porter prepares year-end books and hands them to your CPA, who prepares and files the returns. Porter does not replace your accountant.", "Financial planning and analysis, including financial and operating models.", "Consolidated financials across several entities, with automated eliminations and expense allocations.", "Cleanup: Porter catches up books that are behind in less than 2 weeks from the day it has access to your books and documents.", "QuickBooks Online: connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter. Porter can convert QuickBooks Desktop files to QuickBooks Online and then migrate them to Porter.", "Questions: ask about your books in the Porter app, by text, in Slack, or in ChatGPT or Claude."]}, {"p": "Porter may be more than you need if you only want monthly categorization and reconciliation for one simple business. In that case a done-for-you bookkeeping service or an independent bookkeeper can be a good fit."}]},
+      {"kind": "blocks", "title": "How do you switch from Bench to another provider?", "blocks": [{"ol": ["Export your financial statements, general ledger and recent reconciliations, and confirm you keep access to your records.", "List the months that are complete and the months that are behind, so there is a clear handoff date.", "Tell the new provider about your business, your accounts and the software you use.", "Have the new provider catch up any months that are behind and reconcile every bank and card account.", "Start the monthly close with the new provider from the handoff date."]}, {"p": "Our guide on [how to switch bookkeepers](/blog/how-to-switch-bookkeepers) walks through each step."}]},
+    ],
+    faqs: [
+      {"q": "What are the best alternatives to Bench?", "a": "The best alternative depends on what you need. Done-for-you bookkeeping services such as Pilot, Xendoo, Bookkeeper360 and Intuit Expert Full Service Bookkeeping cover monthly books. AI-native platforms such as Digits, Puzzle and Zeni center on newer accounting software. A managed finance team such as Porter covers bookkeeping plus receivables, payables, payroll, year-end books for your CPA and planning."},
+      {"q": "Is Bench still operating?", "a": "Yes. Bench's website is live and offers bookkeeping plans, and Bench describes itself as operating today as an Employer.com company."},
+      {"q": "Can I keep my books in QuickBooks Online if I leave Bench?", "a": "It depends on where your books are kept today. Ask your current provider for a full export of your general ledger and reports. With Porter, you can connect an existing QuickBooks Online account or move your books into Porter."},
+      {"q": "What should I look for in a Bench alternative if I have more than one company?", "a": "Look for a provider that keeps separate books for each entity, reconciles money moving between them, and produces consolidated profit and loss and balance sheet reports with that activity removed."},
+      {"q": "Does Porter replace my accountant?", "a": "No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns."},
+      {"q": "How long does it take Porter to catch up books that are behind?", "a": "Less than 2 weeks from the day Porter has access to your books and documents, whether you are two months behind or several years."},
+    ],
+    related: [
+      {"href": "/compare/quickbooks-live-alternative", "label": "QuickBooks Live alternative"},
+      {"href": "/books-cleanup", "label": "Books cleanup"},
+      {"href": "/guides/how-to-choose-an-outsourced-bookkeeping-firm", "label": "How to choose an outsourced bookkeeping firm"},
+      {"href": "/guides/outsourced-accounting-for-multi-entity-companies", "label": "Outsourced accounting for multi-entity companies"},
+    ],
+  },
+  {
     path: "/faq",
     label: "Common questions",
     title: "Porter FAQ: Finance Team, Bookkeeping, Multi-Entity and More | Porter",
@@ -1739,7 +1484,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "Should a bookkeeping firm file my taxes?", a: "Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares and files the return. Ask each firm exactly what its tax scope is. At Porter, taxes means year-end books handed to your CPA." },
       { q: "How long does it take to switch to a new bookkeeping firm?", a: "It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first." },
     ],
-    related: [services, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
+    related: [{"href": "/compare/bench-alternatives", "label": "Bench alternatives"}, services, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
   },
   {
     path: "/guides/outsourced-bookkeeping-vs-in-house-vs-software",
@@ -1852,7 +1597,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "What is the difference between a bookkeeping firm and a managed finance service?", a: "A bookkeeping firm focuses on recording and reconciling transactions. A managed finance service, such as Porter, pairs a finance team with software and also covers areas like receivables, payables, payroll oversight and reporting." },
       { q: "When should a growing business move from software to a firm?", a: "Move when the books are behind, when lenders, investors or buyers need reliable numbers, when you add entities, or when nobody on your team has time to review the monthly close." },
     ],
-    related: [services, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
+    related: [{"href": "/compare/bench-alternatives", "label": "Bench alternatives"}, services, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
   },
   {
     path: "/guides/outsourced-accounting-for-multi-entity-companies",
@@ -1943,38 +1688,44 @@ function absoluteLinks(text: string) {
   return text.replace(/\]\((\/[^)]+)\)/g, `](${ORIGIN}$1)`);
 }
 
+function tableMarkdown({ columns, rows }: { columns: string[]; rows: string[][] }): string[] {
+  return [columns, columns.map(() => "---"), ...rows].map((cells) => `| ${cells.join(" | ")} |`);
+}
+
+export function sectionMarkdown(section: TopicSection): string[] {
+  const lines: string[] = [];
+  lines.push(`## ${section.title}`, "");
+  if (section.kind === "prose") {
+    for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
+  } else if (section.kind === "list") {
+    for (const item of section.items) lines.push(`- ${item}`);
+    lines.push("");
+  } else if (section.kind === "points") {
+    for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
+    lines.push("");
+  } else if (section.kind === "steps") {
+    section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
+    lines.push("");
+  } else if (section.kind === "blocks") {
+    for (const block of section.blocks) {
+      if ("p" in block) lines.push(absoluteLinks(block.p), "");
+      else if ("h3" in block) lines.push(`### ${block.h3}`, "");
+      else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
+      else if ("table" in block) lines.push(...tableMarkdown(block.table), "");
+      else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
+    }
+  } else {
+    lines.push(...tableMarkdown(section), "");
+  }
+  return lines;
+}
+
 export function topicMarkdownBody(page: TopicPage): string[] {
   const lines: string[] = [];
   if (page.article) lines.push(articleByline(page.article), "");
   lines.push(page.lede, "");
   for (const paragraph of page.intro ?? []) lines.push(absoluteLinks(paragraph), "");
-  for (const section of page.sections) {
-    lines.push(`## ${section.title}`, "");
-    if (section.kind === "prose") {
-      for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
-    } else if (section.kind === "list") {
-      for (const item of section.items) lines.push(`- ${item}`);
-      lines.push("");
-    } else if (section.kind === "points") {
-      for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
-      lines.push("");
-    } else if (section.kind === "steps") {
-      section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
-      lines.push("");
-    } else if (section.kind === "blocks") {
-      for (const block of section.blocks) {
-        if ("p" in block) lines.push(absoluteLinks(block.p), "");
-        else if ("h3" in block) lines.push(`### ${block.h3}`, "");
-        else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
-        else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
-      }
-    } else {
-      lines.push(`| ${section.columns.join(" | ")} |`);
-      lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
-      for (const row of section.rows) lines.push(`| ${row.join(" | ")} |`);
-      lines.push("");
-    }
-  }
+  for (const section of page.sections) lines.push(...sectionMarkdown(section));
   lines.push("## Common questions", "");
   for (const faq of page.faqs) {
     lines.push(`### ${faq.q}`, "", faq.a, "");

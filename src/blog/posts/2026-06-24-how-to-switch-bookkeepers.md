@@ -111,6 +111,8 @@ The fourth question deserves a number.
 
 That doubt is the most expensive feeling in small-business finance.
 
+See [Bench alternatives](/compare/bench-alternatives).
+
 **If you are still on the Bench successor product or you are picking through the aftermath**, the practical next step is the same as for anyone switching: download everything you have access to today (bank statements, prior tax returns, prior month-end packages, chart of accounts), organize it by year, and hand the new firm a clean intake on day one. Most cleanup quotes ($1,200 to $6,000 flat for one year, $3,500 to $12,000 for multi-year) get faster and cheaper if you arrive with your own records in order.
 
 ## Part 3. The structural fixes that keep you from being burned twice

@@ -78,7 +78,7 @@ Without that step, the group's revenue and expenses are both overstated, and the
 
 Porter is not bookkeeping software. It is a managed finance service: a finance team plus software. For restaurant groups, our team can set up the reports above, such as weekly prime cost and labor percentage by location, delivery-app payouts split into sales and fees, tips recorded as owed to staff, and a consolidated group view.
 
-These are set up per client using custom objects, not out of the box. Every restaurant group has a different POS, delivery mix, tip policy and payroll setup, so we build the structure around yours in onboarding, then maintain it. Our [restaurants page](/restaurants) has the overview. Year-end books go to your CPA for taxes.
+These are set up per client using custom objects, not out of the box. Every restaurant group has a different POS, delivery mix, tip policy and payroll setup, so we build the structure around yours in onboarding, then maintain it. Our [restaurant bookkeeping services](/restaurants) page has the overview. Year-end books go to your CPA for taxes.
 
 If your books are behind or inconsistent between locations, we start with a [books cleanup](/books-cleanup) so the weekly reporting has a clean base.
 

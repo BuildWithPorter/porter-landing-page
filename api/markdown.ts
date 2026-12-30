@@ -5,9 +5,9 @@ import { FAQS } from "../src/content/faq.js";
 import { USE_CASES } from "../src/content/useCases.js";
 import { RELEASES } from "../src/content/whatsNew.js";
 import { BLOG_MARKDOWN_PAGES } from "../src/blog/markdownPages.js";
-import { TOPIC_PAGES, topicMarkdownBody } from "../src/content/topicPages.js";
+import { TOPIC_PAGES, sectionMarkdown, topicMarkdownBody } from "../src/content/topicPages.js";
 import { INDUSTRIES } from "../src/industries/index.js";
-import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../src/content/booksCleanupFaq.js";
+import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_INTRO, BOOKS_CLEANUP_SECTIONS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../src/content/booksCleanupFaq.js";
 
 type MarkdownPage = {
   title: string;
@@ -80,7 +80,7 @@ const PAGES: Record<string, MarkdownPage> = {
   },
   ...Object.fromEntries(TOPIC_PAGES.map((page) => [page.path, { title: page.h1, body: topicMarkdownBody(page) }])),
   "/books-cleanup": {
-    title: "Books cleanup",
+    title: "QuickBooks Online cleanup and catch-up bookkeeping",
     body: [
       BOOKS_CLEANUP_SERVICE_DESCRIPTION,
       "",
@@ -96,6 +96,9 @@ const PAGES: Record<string, MarkdownPage> = {
       "## What we don't do",
       "We don't prepare tax returns, and we don't replace your accountant. We hand them books they can work from.",
       "",
+      BOOKS_CLEANUP_INTRO,
+      "",
+      ...BOOKS_CLEANUP_SECTIONS.flatMap(({ title, blocks }) => sectionMarkdown({ kind: "blocks", title, blocks })),
       "## Common questions",
       ...BOOKS_CLEANUP_FAQS.flatMap((item) => [`\n### ${item.q}`, item.a]),
     ],

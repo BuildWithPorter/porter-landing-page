@@ -34,8 +34,9 @@ export function ServicesPage() {
         <a href="/bookkeeping-software">Bookkeeping software</a>
         <a href="/controller-services">Controller services</a>
         <a href="/fractional-cfo">Fractional CFO</a>
-        <a href="/restaurants">Restaurant bookkeeping</a>
-        <a href="/family-offices">Family office bookkeeping</a>
+        <a href="/restaurants">Restaurant bookkeeping services</a>
+        <a href="/family-offices">Family office accounting</a>
+        <a href="/books-cleanup">Books cleanup</a>
         <a href="/multi-entity">Multi-entity accounting</a>
         <a href="/design">Interior design studios</a>
       </nav>

@@ -198,25 +198,6 @@ export function FaqAnchors() {
   );
 }
 
-export function ReceiptThread() {
-  return (
-    <Figure alt="A text asking for a receipt from Location 1.">
-      <p className="topic-viz__kicker">By text</p>
-      <div className="topic-viz__thread">
-        <div className="topic-viz__bubble topic-viz__bubble--in">
-          <span>Porter</span>
-          <strong>Receipt</strong>
-          <em>Location 1</em>
-        </div>
-        <div className="topic-viz__bubble">
-          <strong>Receipt</strong>
-          <em>Location 1</em>
-        </div>
-      </div>
-    </Figure>
-  );
-}
-
 export function HeroVisual({ path }: { path: string }) {
   switch (path) {
     case "/search-funds":
@@ -247,6 +228,7 @@ export function HeroVisual({ path }: { path: string }) {
       return <figure className="topic-viz"><img role="img" src={`/editorial/${art}.svg`} alt={alt} style={{ width: "100%", height: "auto" }} /><figcaption>Illustrative example</figcaption></figure>;
     }
     case "/compare/quickbooks-live-alternative":
+    case "/compare/bench-alternatives":
       return <ReportingCard />;
     case "/compare/multi-entity-accounting":
       return <ConsolidationDiagram />;
@@ -262,6 +244,5 @@ export function HeroVisual({ path }: { path: string }) {
 export function SectionVisual({ path, title }: { path: string; title: string }) {
   if (path === "/search-funds" && title === "One group view across every company") return <ConsolidationDiagram />;
   if (path === "/search-funds" && title === "Investor and lender reporting") return <ReportingCard />;
-  if (path === "/restaurants" && title === "What Porter does for a restaurant group") return <ReceiptThread />;
   return null;
 }

@@ -17,6 +17,8 @@ ogImage: "/blog/when-does-a-small-business-need-a-cfo-og.png"
 
 December is when a lot of owners sit down to plan the next year, and many of them realize that nobody on their team owns that work. The bookkeeper reports what already happened, which is exactly what a bookkeeper should do, so the questions about what comes next end up sitting on the owner's desk. If that sounds familiar, this post walks through how to tell when it is time for CFO-level help and what you should expect to receive once you have it.
 
+See [fractional CFO for small business](/fractional-cfo).
+
 ## What is the difference between a bookkeeper, a controller and a CFO?
 
 A bookkeeper records what happened, so every transaction lands in the right account and the bank statements tie out. A controller owns the close and the accuracy of the reports, which means the month actually gets finished and someone explains the numbers. A CFO looks forward, so the work becomes forecasting cash, building the budget, advising on borrowing or hiring, and telling you what the numbers mean for your next decision. Small businesses rarely need all three as separate full-time people, and our [guide to fractional CFO vs controller vs bookkeeper](/guides/fractional-cfo-vs-controller-vs-bookkeeper) goes through the full comparison.

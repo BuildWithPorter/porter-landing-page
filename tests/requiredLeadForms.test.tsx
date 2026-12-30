@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SaleReadyPage } from "../src/pages/SaleReady";
 import { BooksCleanupPage } from "../src/pages/BooksCleanup";
@@ -17,7 +18,7 @@ describe("all campaign questions", () => {
   it.each([SaleReadyPage, BooksCleanupPage])("blocks unanswered campaign choices and submits after correction", async (Page) => {
     const fetchMock = vi.fn().mockResolvedValue(new Response('{"conversion_eligible":false}', { status: 200 }));
     vi.stubGlobal("fetch", fetchMock);
-    render(<Page />);
+    render(<MemoryRouter><Page /></MemoryRouter>);
     const name = screen.getByRole("textbox", { name: "First name" }) as HTMLInputElement;
     const form = name.form!;
     fireEvent.change(name, { target: { value: "Ada" } });

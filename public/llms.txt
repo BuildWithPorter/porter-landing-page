@@ -41,6 +41,7 @@ Porter is a managed service plus software. People on the Porter team do and appr
 - [AI bookkeeping firms](https://buildwithporter.com/guides/ai-bookkeeping-firms): the four kinds of providers, what AI does and what people approve, and how to choose
 - [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative): Intuit Expert Full Service Bookkeeping compared with a managed finance team
 - [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting): Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation and scope
+- [Bench alternatives](https://buildwithporter.com/compare/bench-alternatives): bookkeeping services and managed finance teams compared
 - [Guides](https://buildwithporter.com/guides): every Porter guide
 - [Comparisons](https://buildwithporter.com/compare): every Porter comparison page
 - [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm): a practical checklist for choosing an outsourced bookkeeping firm: scope, review process, entities, payroll, security, onboarding and exit terms

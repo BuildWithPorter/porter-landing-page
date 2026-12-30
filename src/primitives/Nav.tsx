@@ -26,7 +26,8 @@ const RESOURCES = [
   ] },
 ];
 
-export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
+// Reason: absoluteLinks serves campaign hosts, where relative paths do not reach the main site.
+export function Nav({ multiEntity = false, absoluteLinks = multiEntity }: { multiEntity?: boolean; absoluteLinks?: boolean } = {}) {
   const { pathname } = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [section, setSection] = useState("");
@@ -78,7 +79,7 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
     <header className={`nav ${scrolled ? "is-scrolled" : ""}`}>
       <div className="nav__inner container">
         <div className="nav__left">
-          <a className="nav__brand" href={multiEntity ? "https://buildwithporter.com/" : "/"} aria-label="Porter home">
+          <a className="nav__brand" href={absoluteLinks ? "https://buildwithporter.com/" : "/"} aria-label="Porter home">
             <img src="/porter-icon.svg" alt="Porter" />
           </a>
           <nav className="nav__primary" aria-label="Primary" ref={navigation}>
@@ -86,7 +87,7 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
               {HOME_LINKS.map((l) => (
                 // Reason: The campaign host does not contain the homepage's
                 // section IDs. Its navigation must reach the actual main site.
-                <a key={l.href} onClick={() => setExpanded(false)} onFocus={() => setExpanded(false)} className="nav__link" href={multiEntity ? `https://buildwithporter.com${l.page}` : l.href} aria-current={multiEntity ? undefined : pathname === "/" ? (section === l.href ? "location" : undefined) : (pathname === l.page || pathname.startsWith(l.page + "/") ? "page" : undefined)}>{l.label}</a>
+                <a key={l.href} onClick={() => setExpanded(false)} onFocus={() => setExpanded(false)} className="nav__link" href={absoluteLinks ? `https://buildwithporter.com${l.page}` : l.href} aria-current={absoluteLinks ? undefined : pathname === "/" ? (section === l.href ? "location" : undefined) : (pathname === l.page || pathname.startsWith(l.page + "/") ? "page" : undefined)}>{l.label}</a>
               ))}
               <button type="button" ref={trigger} className="nav__link nav__resources"
                 aria-expanded={expanded} aria-controls="resource-links"
@@ -99,8 +100,8 @@ export function Nav({ multiEntity = false }: { multiEntity?: boolean } = {}) {
                 <div key={group.title}>
                   <h2>{group.title}</h2>
                   {group.links.map(([path, label]) => (
-                    <a key={path} href={multiEntity ? `https://buildwithporter.com${path}` : path}
-                      aria-current={!multiEntity && pathname === path ? "page" : undefined}
+                    <a key={path} href={absoluteLinks ? `https://buildwithporter.com${path}` : path}
+                      aria-current={!absoluteLinks && pathname === path ? "page" : undefined}
                       onClick={() => setExpanded(false)}>{label}</a>
                   ))}
                 </div>

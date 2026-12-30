@@ -30,21 +30,26 @@ const NEXT_STEP = {
 
 const ORIGIN = "https://buildwithporter.com";
 
-function articleJsonLd(page: TopicPageContent) {
-  if (!page.article) {
-    if (!["/ai-bookkeeping", "/bookkeeping-software", "/controller-services", "/fractional-cfo"].includes(page.path)) return undefined;
-    return { "@context": "https://schema.org", "@type": "Service", name: page.label, description: page.description, url: ORIGIN + page.path, provider: { "@id": ORGANIZATION_ID } };
+function pageJsonLd(page: TopicPageContent) {
+  const nodes: object[] = [];
+  if (page.article) {
+    nodes.push({
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: page.h1,
+      author: { "@type": "Person", name: page.article.author, jobTitle: page.article.jobTitle, worksFor: { "@id": ORGANIZATION_ID } },
+      publisher: { "@id": ORGANIZATION_ID },
+      mainEntityOfPage: `${ORIGIN}${page.path}`,
+      datePublished: page.article.datePublished,
+      dateModified: page.article.dateModified ?? page.article.datePublished,
+    });
+  } else if (["/ai-bookkeeping", "/bookkeeping-software", "/controller-services", "/fractional-cfo"].includes(page.path)) {
+    nodes.push({ "@context": "https://schema.org", "@type": "Service", name: page.serviceName ?? page.label, description: page.description, url: ORIGIN + page.path, provider: { "@id": ORGANIZATION_ID } });
   }
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: page.h1,
-    author: { "@type": "Person", name: page.article.author, jobTitle: page.article.jobTitle, worksFor: { "@id": ORGANIZATION_ID } },
-    publisher: { "@id": ORGANIZATION_ID },
-    mainEntityOfPage: `${ORIGIN}${page.path}`,
-    datePublished: page.article.datePublished,
-    dateModified: page.article.datePublished,
-  };
+  if (page.breadcrumbs) {
+    nodes.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: page.breadcrumbs.map((crumb, index) => ({ "@type": "ListItem", position: index + 1, name: crumb.name, item: ORIGIN + crumb.path })) });
+  }
+  return nodes;
 }
 
 function HeroCta() {
@@ -56,7 +61,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
   const next = page.nextStep ?? NEXT_STEP;
   return (
     <WaitlistProvider>
-      <Seo title={page.title} description={page.description} path={page.path} jsonLd={articleJsonLd(page)} />
+      <Seo title={page.title} description={page.description} path={page.path} jsonLd={pageJsonLd(page)} />
       <Nav multiEntity={page.campaign} />
       <main className="site-page topic-page">
         <header className="container site-page__intro topic-page__intro topic-page__hero">

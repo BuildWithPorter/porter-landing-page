@@ -1,6 +1,6 @@
 # Porter
 
-> Porter gives startups and small businesses a finance team and modern accounting software. The Porter team handles bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Owners see current numbers and can ask questions in the Porter app, in Slack, by text, or in ChatGPT and Claude. Porter can be the accounting system or work alongside an existing QuickBooks Online account.
+> Porter gives startups and small businesses a finance team and modern accounting software. Porter is an AI-native accounting firm: a finance team plus modern accounting software for startups and small businesses, where AI does the first pass on routine work and people on the Porter team review and approve it. The Porter team handles bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Owners see current numbers and can ask questions in the Porter app, in Slack, by text, or in ChatGPT and Claude. Porter can be the accounting system or work alongside an existing QuickBooks Online account.
 
 Porter is a managed service plus software. People on the Porter team do and approve the work.
 

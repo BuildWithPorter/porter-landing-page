@@ -45,7 +45,8 @@ describe("topic pages", () => {
       expect(html).not.toContain("[VERIFY]");
       expect(html).not.toContain("—");
       // Reason: comparison pages name competitors by design, and cite their revenue bands (not prices).
-      if (!page.path.startsWith("/compare/")) {
+      // The AI firms guide names provider examples (Michael's wave 2 spec, W2-2).
+      if (!page.path.startsWith("/compare/") && page.path !== "/guides/ai-bookkeeping-firms") {
         expect(html).not.toContain("Bench");
         expect(html).not.toContain("Pilot");
         expect(html).not.toMatch(/\$\d/);

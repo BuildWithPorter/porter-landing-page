@@ -387,7 +387,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {"href": "/blog/family-office-accounting-for-operating-companies", "label": "Family office accounting"},
       {"href": "/blog/consolidated-financials-multiple-llcs", "label": "Consolidated financials for multiple LLCs"},
       {"href": "/guides/outsourced-accounting-for-multi-entity-companies", "label": "Outsourced accounting for multi-entity companies"},
-      {"href": "/compare/multi-entity-accounting", "label": "Multi-entity accounting compared"},
+      {"href": "/compare/multi-entity-accounting", "label": "Multi-entity accounting firms compared"},
     ],
     nextStep: {
       title: "Tell us about the companies the family owns and what you want handled.",
@@ -470,7 +470,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         kind: "prose",
         title: "What a fractional CFO does",
         paragraphs: [
-          "A fractional CFO works part time on forecasting, budgeting, cash planning and conversations with investors and lenders. The role depends on reliable books and a reliable close; a CFO working from unreconciled books is guessing.",
+          "A [fractional CFO](/fractional-cfo) works part time on forecasting, budgeting, cash planning and conversations with investors and lenders. The role depends on reliable books and a reliable close; a CFO working from unreconciled books is guessing.",
         ],
       },
       {

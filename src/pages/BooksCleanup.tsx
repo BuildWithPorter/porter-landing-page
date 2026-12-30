@@ -160,7 +160,7 @@ export function BooksCleanupPage() {
           <article><p>{BOOKS_CLEANUP_INTRO}</p></article>
           {BOOKS_CLEANUP_SECTIONS.map(({ title, blocks }) => (
             <article key={title}>
-              <h3>{title}</h3>
+              <h2 style={{ fontSize: "clamp(28px,3vw,36px)", lineHeight: 1.15, margin: "0 0 10px" }}>{title}</h2>
               {blocks.map((block, index) => {
                 if ("p" in block) return <p key={index}>{block.p}</p>;
                 if ("ul" in block) return <ul key={index} style={{ ...LIST_STYLE, listStyle: "disc" }}>{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;

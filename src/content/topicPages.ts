@@ -5,6 +5,9 @@ const ORIGIN = "https://buildwithporter.com";
 export const GUIDE_PUBLISH_DATE = "2026-12-14";
 // Reason: the content batch 2 guides (Michael, Dec 13) publish on their own go-live day.
 export const BATCH_2_PUBLISH_DATE = "2026-12-14";
+// Reason: Article dateModified for the wave 2 and 3 page upgrades. Set this to the
+// production publish day (ISO) when they ship.
+export const WAVE_2_UPDATE_DATE = "2026-12-30";
 
 export type TopicLink = { href: string; label: string };
 export type TopicFaq = { q: string; a: string; more?: TopicLink };
@@ -34,7 +37,11 @@ export type TopicPage = {
   /** Overrides the closing "Next step" copy. */
   nextStep?: { title: string; body: string };
   /** Guides: author byline and Article JSON-LD. */
-  article?: { author: string; jobTitle: string; datePublished: string; byline?: string };
+  article?: { author: string; jobTitle: string; datePublished: string; dateModified?: string; byline?: string };
+  /** Service JSON-LD name, when it differs from the label. */
+  serviceName?: string;
+  /** BreadcrumbList JSON-LD, from the site root to this page. */
+  breadcrumbs?: { name: string; path: string }[];
   campaign?: boolean;
   sections: TopicSection[];
   faqs: TopicFaq[];
@@ -42,6 +49,7 @@ export type TopicPage = {
 };
 
 const services = { href: "/services", label: "What Porter does" };
+const outsourcedServices = { href: "/services", label: "Outsourced bookkeeping and accounting services" };
 const multiEntity = { href: "/multi-entity", label: "Multi-entity accounting" };
 const booksCleanup = { href: "/books-cleanup", label: "Books cleanup" };
 const saleReady = { href: "/sale-ready", label: "Sale-ready books" };
@@ -170,7 +178,7 @@ export const MULTI_ENTITY_PAGE: TopicPage = {
     everyCompany,
     countedOnce,
     { href: "/use-cases/split-shared-bills", label: "Split shared bills" },
-    multiEntityCompared,
+    { href: "/compare/multi-entity-accounting", label: "Compare multi-entity accounting firms" },
     services,
   ],
 };
@@ -179,14 +187,41 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/ai-bookkeeping",
     label: "AI bookkeeping",
-    title: "AI Bookkeeping Services and Monthly Close | Porter",
-    description: "Porter uses AI to help categorize transactions and match payments. The team reviews exceptions, reconciles accounts and closes the books each month.",
-    h1: "AI bookkeeping with a team behind it.",
-    lede: "Porter uses AI to help categorize transactions and match payments. The team reviews exceptions, reconciles accounts and closes the books each month.",
+    serviceName: "AI bookkeeping service",
+    breadcrumbs: [{ name: "Porter", path: "/" }, { name: "AI bookkeeping", path: "/ai-bookkeeping" }],
+    title: "AI-Native Bookkeeping Service for Startups and Small Businesses | Porter",
+    description: "An AI-native bookkeeping service with a finance team behind it. AI categorizes and matches, the team reviews and closes the books monthly, and you can ask about your books anytime.",
+    h1: "AI bookkeeping service for startups and small businesses",
+    lede: "An AI-native bookkeeping service uses AI to categorize transactions, match payments and flag unusual items, while people review the work and close the books. Porter is an AI-native accounting firm and an AI bookkeeping service with a finance team behind it: the team reviews exceptions, reconciles accounts and closes the books every month, and you can ask questions about your books in the Porter app, by text, in Slack, or in ChatGPT or Claude.",
     heroCta: true,
-    sections: [{"kind":"prose","title":"What happens when a payment looks unfamiliar?","paragraphs":["A payment to the same supplier might be inventory one month and equipment the next. Porter can flag an unfamiliar purchase for review before it changes your reports."]},{"kind":"prose","title":"Who approves the work?","paragraphs":["The Porter team reviews the books. You provide business context and keep control of payment approvals."]}],
-    faqs: [{"q":"Which tasks can AI handle?","a":"AI can suggest categories and match payments to invoices. A person still needs to decide how to handle unusual transactions and review the close."},{"q":"How can I check a suggested match?","a":"Compare the amount, date and customer with the open invoice. A single deposit may include several invoices or a processing fee."}],
-    related: [{"href":"/use-cases/learns-your-way","label":"Watch the demo"},{"href":"/blog/what-does-ai-bookkeeping-actually-mean","label":"How AI bookkeeping works"},{"href":"/guides/ai-bookkeeping-firms","label":"How to choose an AI bookkeeping firm"}],
+    sections: [
+      {"kind": "list", "title": "What does an AI bookkeeping service include?", "items": ["Transactions categorized, with AI suggesting categories and a person reviewing them.", "Payments matched to invoices and bills.", "Bank and credit card accounts reconciled.", "Unusual or unfamiliar transactions flagged for review.", "A monthly close and financial reports you can use.", "Answers to questions about your numbers, tied to the transactions behind them."]},
+      {"kind": "table", "title": "What does AI do, and what does the team do?", "columns": ["Part of the work", "What AI helps with", "What the Porter team does"], "rows": [["Categorizing", "Suggests categories from the vendor, amount and past patterns", "Reviews suggestions and decides unusual cases"], ["Matching", "Matches payments to open invoices and bills", "Checks deposits that combine several invoices or fees"], ["Exceptions", "Flags unfamiliar or duplicate transactions", "Decides how to record them"], ["Month-end", "Prepares drafts and checks", "Reconciles accounts and closes the books"], ["Questions", "Finds the figures behind a question", "Reviews the books the answer relies on"]]},
+      {"kind": "prose", "title": "What happens when a payment looks unfamiliar?", "paragraphs": ["A payment to the same supplier might be inventory one month and equipment the next. Porter can flag an unfamiliar purchase for review before it changes your reports."]},
+      {"kind": "prose", "title": "Who approves the work?", "paragraphs": ["The Porter team reviews the books. You provide business context and keep control of payment approvals."]},
+      {"kind": "blocks", "title": "AI bookkeeping for startups", "blocks": [{"p": "Startups often need more than categorized transactions. Porter supports startups with:"}, {"ul": ["Books closed every month, so investor updates start from current numbers.", "Cash forecasts and budgets, including runway questions.", "Receivables, payables and payroll oversight from the same team.", "Year-end books handed to your CPA.", "Consolidated financials if the startup has more than one entity.", "QuickBooks Online: connect your existing account, or move your books into Porter."]}]},
+      {"kind": "prose", "title": "How can I ask questions about my books?", "paragraphs": ["You can ask Porter questions in plain English in the Porter app, by text, in Slack, or in ChatGPT or Claude. Answers link to the chart or transaction behind them."]},
+      {"kind": "list", "title": "Who is Porter's AI bookkeeping service for?", "items": ["Startups that want current books and investor-ready reports without building a finance team.", "Owner-operators who do not trust their books.", "Businesses with more than one entity that need consolidated reporting.", "Owners who want a team accountable for the close, not only software."]},
+    ],
+    faqs: [
+      {"q": "What is an AI bookkeeping service?", "a": "An AI bookkeeping service uses AI for routine work such as categorizing transactions and matching payments, with people reviewing the results and closing the books."},
+      {"q": "Is AI bookkeeping accurate?", "a": "AI is good at repetitive work, but unusual transactions, loans and owner contributions need judgment. At Porter, the team reviews exceptions and the monthly close."},
+      {"q": "Does Porter replace my accountant?", "a": "No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns."},
+      {"q": "Can I keep using QuickBooks Online?", "a": "Yes. Connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter."},
+      {"q": "Can I ask ChatGPT or Claude about my books?", "a": "Yes. Porter works inside ChatGPT and Claude, and also in Slack, by text and in the Porter app."},
+      {"q": "How quickly can Porter catch up books that are behind?", "a": "Less than 2 weeks from the day Porter has access to your books and documents."},
+      {"q": "Which tasks can AI handle?", "a": "AI can suggest categories and match payments to invoices. A person still needs to decide how to handle unusual transactions and review the close."},
+      {"q": "How can I check a suggested match?", "a": "Compare the amount, date and customer with the open invoice. A single deposit may include several invoices or a processing fee."},
+      {"q": "Is Porter an AI-native accounting firm?", "a": "Yes. Porter is an AI-native accounting firm: a finance team plus modern accounting software for startups and small businesses, where AI does the first pass on routine work and people on the Porter team review and approve it."},
+    ],
+    related: [
+      {"href": "/use-cases/learns-your-way", "label": "Watch the demo"},
+      {"href": "/guides/ai-bookkeeping-firms", "label": "How to choose an AI bookkeeping firm"},
+      {"href": "/blog/what-does-ai-bookkeeping-actually-mean", "label": "How AI bookkeeping works"},
+      {"href": "/connect", "label": "Porter for ChatGPT & Claude"},
+      {"href": "/books-cleanup", "label": "Books cleanup"},
+      {"href": "/services", "label": "What Porter does"},
+    ],
   },
   {
     path: "/bookkeeping-software",
@@ -316,6 +351,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       booksCleanup,
       everyCompany,
       countedOnce,
+      { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting firms compared" },
       { href: "/use-cases/investor-updates", label: "Investor updates" },
       guide,
     ],
@@ -510,7 +546,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         a: "No. Porter can work alongside each company's QuickBooks Online file, or the books can move into Porter.",
       },
     ],
-    related: [multiEntity, searchFunds, everyCompany, countedOnce, security],
+    related: [multiEntity, searchFunds, everyCompany, countedOnce, { href: "/compare/multi-entity-accounting", label: "Multi-entity accounting firms compared" }, security],
     nextStep: {
       title: "Tell us about the companies the family owns and what you want handled.",
       body: "The Porter team will recommend a plan and a scope.",
@@ -807,6 +843,8 @@ export const TOPIC_PAGES: TopicPage[] = [
     ],
     related: [
       services,
+      { href: "/fractional-cfo", label: "Fractional CFO services" },
+      { href: "/controller-services", label: "Fractional controller services" },
       multiEntity,
       { href: "/use-cases/before-you-hire", label: "Before you hire" },
       switchBookkeepers,
@@ -816,12 +854,13 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/guides/ai-bookkeeping-firms",
     label: "AI bookkeeping firms guide",
-    title: "AI Bookkeeping Firms: How They Work and How to Choose | Porter",
-    description: "What an AI bookkeeping firm is, the four kinds of providers, what AI does and what people still approve, and the questions to ask before you choose one.",
+    title: "AI and AI-Native Bookkeeping Firms: How They Work and How to Choose | Porter",
+    description: "What an AI bookkeeping firm is, what makes a firm AI-native, the four kinds of providers, what AI does and what people still approve, and how to choose one.",
     h1: "AI bookkeeping firms: what they are, how they differ, and how to choose one",
     lede: "An AI bookkeeping firm is a provider that uses AI to do part of the routine bookkeeping work, such as categorizing transactions, matching them to bank records and drafting reports, while people review the books, handle the judgment calls and answer for the result. The providers that use the label fall into four broad groups: AI accounting software you run yourself, software-led services with bookkeepers behind them, traditional firms that have added AI tools, and finance teams plus software that cover more than the books. The right one depends on how much of the work you want off your plate, how complex your business is, and who you want accountable when a number is wrong.",
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: GUIDE_PUBLISH_DATE },
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: GUIDE_PUBLISH_DATE, dateModified: WAVE_2_UPDATE_DATE },
     sections: [
+      {"kind": "prose", "title": "What is an AI-native accounting firm?", "paragraphs": ["An AI-native accounting firm is built around AI from the start, rather than adding AI tools to a workflow designed for manual work. AI does the first pass on routine work such as categorizing transactions, matching payments and preparing draft entries. People review exceptions, make the judgment calls and answer for the result. Because the routine work runs continuously, the books can stay current through the month, and clients can ask questions about their numbers in plain language.", "AI-native describes how the work is organized, not whether people are involved. A firm can use AI tools and still run a manual process, and an AI-native firm still needs people to review the books. When you compare providers, ask which steps AI does, who reviews the work before it reaches you, and who is accountable when a number is wrong.", "Where Porter fits: Porter is an AI-native accounting firm: a finance team plus modern accounting software for startups and small businesses, where AI does the first pass on routine work and people on the Porter team review and approve it."]},
       {
         kind: "blocks",
         title: "What does \"AI bookkeeping\" actually mean?",
@@ -900,6 +939,7 @@ export const TOPIC_PAGES: TopicPage[] = [
           },
         ],
       },
+      {"kind": "blocks", "title": "Which AI bookkeeping firms are available for small businesses?", "blocks": [{"p": "Small businesses can choose from several kinds of AI bookkeeping providers. The examples below are grouped by the four kinds described above. Each provider describes its own service on its website, and offerings change, so check current details before you decide."}, {"p": "**AI accounting software you run yourself**"}, {"ul": ["Puzzle: accounting software for startups with AI categorization.", "Digits: an AI-native accounting platform offered through Digits Certified firms, and also available to businesses that manage their own finances."]}, {"p": "**Software-led bookkeeping services**"}, {"ul": ["Pilot: bookkeeping, tax and advisory services for startups and small businesses.", "Zeni: AI bookkeeping with expert review.", "Bench: online bookkeeping with a dedicated bookkeeper.", "QuickBooks Live, also sold as Intuit Expert Full Service Bookkeeping: Intuit's bookkeeping service for QuickBooks Online."]}, {"p": "**Traditional accounting firms that use AI tools**"}, {"ul": ["Local CPA and bookkeeping firms that use AI tools for categorization, document handling and review."]}, {"p": "**Finance teams plus software**"}, {"ul": ["Porter: a finance team plus modern accounting software. The team handles bookkeeping and accounting, receivables, payables, payroll oversight, year-end books for your CPA and planning. You can ask questions about your books in the Porter app, by text, in Slack, or in ChatGPT or Claude."]}]},
       {
         kind: "blocks",
         title: "How to choose between them",
@@ -945,7 +985,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         paragraphs: [
           "Porter (buildwithporter.com) is a finance team plus modern accounting software that uses AI. It is a managed finance service, not a tool you run yourself. Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. In practice that means the team keeps the books current and closes them each month, sends invoices and follows up on payments, pays bills on the schedule you approve, oversees payroll, and hands year-end books to your CPA.",
           "AI does the first pass on routine work and lets owners see current numbers and ask questions in the Porter app, in Slack, by text, or inside ChatGPT and Claude. People on the Porter team do and approve the work. Porter can work alongside an existing QuickBooks Online account or be the accounting system, and it handles groups with more than one company, with consolidated reports and activity between companies removed.",
-          "Porter works with startups, service businesses, restaurants, search fund and roll-up operators, and family offices. It has 30+ customers and is venture-capital backed.",
+          "Porter works with startups, service businesses, restaurants, search fund and roll-up operators, and family offices.",
         ],
       },
     ],
@@ -982,8 +1022,10 @@ export const TOPIC_PAGES: TopicPage[] = [
         q: "How do I choose an AI bookkeeping firm?",
         a: "Decide how much work you want off your plate, how complex your business is, and who should be accountable for the numbers. Then ask each provider which work AI does and which work people review.",
       },
+      {"q": "Which AI bookkeeping firms are available for small businesses?", "a": "Options include AI accounting software such as Puzzle and Digits, software-led bookkeeping services such as Pilot, Zeni, Bench and Intuit Expert Full Service Bookkeeping, traditional firms that use AI tools, and finance teams plus software such as Porter. The right choice depends on how much of the work you want handled and how complex your business is."},
+      {"q": "What is the difference between an AI bookkeeping firm and an AI-native accounting firm?", "a": "\"AI bookkeeping firm\" is a broad label for any provider that uses AI in the books, including firms that added AI tools to an existing process. \"AI-native\" means the firm was built around AI from the start, with people reviewing and approving the work. In both cases, ask who reviews the books before they reach you."},
     ],
-    related: [{ href: "/blog/what-does-ai-bookkeeping-actually-mean", label: "What does \"AI bookkeeping\" actually mean?" }, guide, switchBookkeepers, multiEntity, services],
+    related: [{ href: "/blog/what-does-ai-bookkeeping-actually-mean", label: "What does \"AI bookkeeping\" actually mean?" }, guide, switchBookkeepers, multiEntity, services, { href: "/ai-bookkeeping", label: "AI bookkeeping service with a team behind it" }, { href: "/connect", label: "Ask Porter about your books in ChatGPT or Claude" }],
     nextStep: {
       title: "If you want finance handled rather than just recorded, tell us about your business.",
       body: "The Porter team will recommend a plan and a scope.",
@@ -1137,11 +1179,12 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/compare/multi-entity-accounting",
     label: "Multi-entity accounting compared",
-    title: "Multi-Entity Accounting Firms Compared | Porter",
-    description: "Compare Porter with Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot on consolidation, QuickBooks Online, FP&A, AR/AP, payroll and tax.",
+    title: "Best Outsourced Bookkeeping and Accounting Firms for Multi-Entity Businesses Compared | Porter",
+    description: "Compare outsourced bookkeeping and accounting firms for a multi-entity business: how each handles consolidation, intercompany activity, software and scope.",
     h1: "Multi-entity accounting compared: Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot",
-    lede: "Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.",
+    lede: "The best outsourced bookkeeping and accounting firm for a multi-entity business keeps separate books for each entity, reconciles intercompany activity, and produces consolidated reports with that activity removed. The comparison below shows how Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com and Pilot handle this work.",
     intro: [
+      "Multi-entity accounting keeps a separate set of books for each company in a group and combines them into consolidated reports, with transactions between the companies removed so the group total reflects only business with outside parties. Porter, Saturn BPO, LedgerBPO, indinero, AccountingDepartment.com, and Pilot all offer some form of group reporting, but they differ in how consolidation works, which software they use, and how far the team goes beyond the books.",
       "This page compares those providers on scope, consolidation, QuickBooks Online support, financial planning and CFO coverage, accounts receivable and payable, payroll, tax, and best fit. It uses only what each provider states on its own public site. It does not include prices.",
     ],
     sections: [
@@ -1317,6 +1360,7 @@ export const TOPIC_PAGES: TopicPage[] = [
         q: "Is Porter software or a service?",
         a: "Both. Porter is a finance team that does the work, plus software you use to see the numbers and ask questions, in the Porter app, Slack, text, ChatGPT, or Claude.",
       },
+      {"q": "What is the best outsourced accounting firm for a multi-entity business?", "a": "It depends on your entities and needs. Look for separate closes for each entity, reconciled intercompany balances, consolidated reports with eliminations, and a team that can explain the group result. The comparison on this page shows how six providers approach this."},
     ],
     related: [multiEntity, searchFunds, familyOffices, services, guide, { href: "/faq", label: "Common questions" }],
     nextStep: {
@@ -1359,7 +1403,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       {
         q: "What services does Porter provide?",
         a: "Bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Start with what you need and add more as you grow.",
-        more: services,
+        more: outsourcedServices,
       },
       {
         q: "Does Porter replace QuickBooks?",
@@ -1626,12 +1670,12 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     path: "/guides/how-to-choose-an-outsourced-bookkeeping-firm",
     label: "How to choose an outsourced bookkeeping firm",
-    title: "How to Choose an Outsourced Bookkeeping Firm",
-    description: "A practical checklist for choosing an outsourced bookkeeping firm: scope, review process, entities, payroll, security, onboarding and exit terms.",
-    h1: "How to choose an outsourced bookkeeping firm: a 10-question checklist",
-    lede: "Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.",
-    intro: ["Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
-    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
+    title: "Best Outsourced Bookkeeping for Small Business: How to Choose | Porter",
+    description: "How to find the best outsourced bookkeeping for a small business: what a firm should deliver each month, who reviews the work, and 10 questions to ask.",
+    h1: "How to choose the best outsourced bookkeeping for your small business: a 10-question checklist",
+    lede: "The best outsourced bookkeeping for a small business is a firm that reconciles every account every month, has a named person review the close, answers questions quickly, and hands clean year-end books to your CPA. The checklist below gives 10 questions to test any firm against those basics.",
+    intro: ["Choose an outsourced bookkeeping firm by testing how it works, not how it sells. Ask what exactly it delivers each month, who reviews the work, how it handles your entities, payroll and unusual transactions, how it protects your data, and how you leave if it is not working. A firm that answers those ten questions plainly and in writing is a better bet than one with the longest feature list.", "Most bookkeeping firms look alike on a website. They promise accurate books, a fast close and friendly people. The difference shows up months later, when a number is wrong, a person leaves, or you need something the firm never agreed to do. This checklist is built to surface those differences before you sign. It works whether you are choosing between a traditional firm, a software-led service, or a managed finance service like Porter (buildwithporter.com). We run it against ourselves at the end.\n"],
+    article: { author: "Michael Fajardo", jobTitle: "CEO", datePublished: BATCH_2_PUBLISH_DATE, dateModified: WAVE_2_UPDATE_DATE, byline: "By Michael Fajardo, The CFO Playbook" },
     sections: [
       {
         kind: "blocks",
@@ -1738,8 +1782,9 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "What are red flags when hiring a bookkeeping firm?", a: "Vague scope, no named reviewer, no clear answer on what happens to your books if you leave, pressure to sign before you have seen a sample deliverable, and slow responses to pre-sale questions." },
       { q: "Should a bookkeeping firm file my taxes?", a: "Not necessarily. Many firms deliver clean books to your CPA and the CPA prepares and files the return. Ask each firm exactly what its tax scope is. At Porter, taxes means year-end books handed to your CPA." },
       { q: "How long does it take to switch to a new bookkeeping firm?", a: "It depends on the state of your books and how quickly access and documents are provided. Clean books can transition in a first monthly cycle. Behind or messy books take longer because cleanup comes first." },
+      {"q": "What is the best outsourced bookkeeping service for a small business?", "a": "There is no single best firm for every business. Compare firms on monthly reconciliations, who reviews the work, response time, scope beyond the books, how they handle behind books, and how you get your data if you leave."},
     ],
-    related: [services, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
+    related: [outsourcedServices, quickbooksLive, faqLink, multiEntity, security, booksCleanup, switchBookkeepers, monthEnd, outsourcedVsInHouse, aiGuide, multiEntityCompared],
   },
   {
     path: "/guides/outsourced-bookkeeping-vs-in-house-vs-software",
@@ -1852,7 +1897,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "What is the difference between a bookkeeping firm and a managed finance service?", a: "A bookkeeping firm focuses on recording and reconciling transactions. A managed finance service, such as Porter, pairs a finance team with software and also covers areas like receivables, payables, payroll oversight and reporting." },
       { q: "When should a growing business move from software to a firm?", a: "Move when the books are behind, when lenders, investors or buyers need reliable numbers, when you add entities, or when nobody on your team has time to review the monthly close." },
     ],
-    related: [services, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
+    related: [outsourcedServices, faqLink, booksCleanup, multiEntity, guide, aiBlog, monthEnd, aiGuide, chooseFirm],
   },
   {
     path: "/guides/outsourced-accounting-for-multi-entity-companies",
@@ -1930,7 +1975,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       { q: "How many entities can one outsourced provider handle?", a: "It depends on the provider and on how consistent your entities are. Ask for the largest structure they currently support and how they onboard a new entity, not just a headline number." },
       { q: "Does Porter work with multi-entity businesses?", a: "Yes. Porter keeps separate books for each entity, reconciles activity between them and produces a consolidated view. Setup of the entity map and group reports is done per client, and year-end books go to your CPA for taxes." },
     ],
-    related: [multiEntity, searchFunds, familyOffices, services, faqLink, guide, consolidatedLlcs, afterAcquisition, consolidateQbo, multiEntityCompared, chooseFirm],
+    related: [multiEntity, searchFunds, familyOffices, services, faqLink, guide, consolidatedLlcs, afterAcquisition, consolidateQbo, { href: "/compare/multi-entity-accounting", label: "Outsourced bookkeeping and accounting firm for a multi-entity business" }, chooseFirm],
   },
 ];
 
@@ -1943,38 +1988,42 @@ function absoluteLinks(text: string) {
   return text.replace(/\]\((\/[^)]+)\)/g, `](${ORIGIN}$1)`);
 }
 
+export function sectionMarkdown(section: TopicSection): string[] {
+  const lines: string[] = [];
+  lines.push(`## ${section.title}`, "");
+  if (section.kind === "prose") {
+    for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
+  } else if (section.kind === "list") {
+    for (const item of section.items) lines.push(`- ${item}`);
+    lines.push("");
+  } else if (section.kind === "points") {
+    for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
+    lines.push("");
+  } else if (section.kind === "steps") {
+    section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
+    lines.push("");
+  } else if (section.kind === "blocks") {
+    for (const block of section.blocks) {
+      if ("p" in block) lines.push(absoluteLinks(block.p), "");
+      else if ("h3" in block) lines.push(`### ${block.h3}`, "");
+      else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
+      else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
+    }
+  } else {
+    lines.push(`| ${section.columns.join(" | ")} |`);
+    lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
+    for (const row of section.rows) lines.push(`| ${row.join(" | ")} |`);
+    lines.push("");
+  }
+  return lines;
+}
+
 export function topicMarkdownBody(page: TopicPage): string[] {
   const lines: string[] = [];
   if (page.article) lines.push(articleByline(page.article), "");
   lines.push(page.lede, "");
   for (const paragraph of page.intro ?? []) lines.push(absoluteLinks(paragraph), "");
-  for (const section of page.sections) {
-    lines.push(`## ${section.title}`, "");
-    if (section.kind === "prose") {
-      for (const paragraph of section.paragraphs) lines.push(absoluteLinks(paragraph), "");
-    } else if (section.kind === "list") {
-      for (const item of section.items) lines.push(`- ${item}`);
-      lines.push("");
-    } else if (section.kind === "points") {
-      for (const item of section.items) lines.push(`- **${item.lead}** ${item.body}`);
-      lines.push("");
-    } else if (section.kind === "steps") {
-      section.items.forEach((item, index) => lines.push(`${index + 1}. ${item}`));
-      lines.push("");
-    } else if (section.kind === "blocks") {
-      for (const block of section.blocks) {
-        if ("p" in block) lines.push(absoluteLinks(block.p), "");
-        else if ("h3" in block) lines.push(`### ${block.h3}`, "");
-        else if ("ul" in block) lines.push(...block.ul.map((item) => `- ${absoluteLinks(item)}`), "");
-        else lines.push(...block.ol.map((item, index) => `${index + 1}. ${absoluteLinks(item)}`), "");
-      }
-    } else {
-      lines.push(`| ${section.columns.join(" | ")} |`);
-      lines.push(`| ${section.columns.map(() => "---").join(" | ")} |`);
-      for (const row of section.rows) lines.push(`| ${row.join(" | ")} |`);
-      lines.push("");
-    }
-  }
+  for (const section of page.sections) lines.push(...sectionMarkdown(section));
   lines.push("## Common questions", "");
   for (const faq of page.faqs) {
     lines.push(`### ${faq.q}`, "", faq.a, "");

@@ -2,7 +2,7 @@
 export const FAQS: { q: string; a: string }[] = [
   {
     "q": "What is Porter?",
-    "a": "Porter is your finance team and the software you use to work with them. We handle your books and day-to-day finances. You get current numbers, clear answers, and people who know your business."
+    "a": "Porter is an AI-native accounting firm: your finance team and the software you use to work with them. AI does the first pass on routine work, and people on the Porter team review and approve it. We handle your books and day-to-day finances. You get current numbers, clear answers, and people who know your business."
   },
   {
     "q": "Who is Porter for?",

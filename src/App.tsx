@@ -48,8 +48,8 @@ function HomePage() {
   return (
     <WaitlistProvider>
       <Seo
-        title="Porter | Bookkeeping, Accounting and a Finance Team for Your Business"
-        description="Porter is a finance team plus AI-powered software. Our team handles bookkeeping, payables, receivables, payroll and reporting, and answers your questions."
+        title="Porter | AI-Native Accounting: Finance Team and Modern Software"
+        description="Porter is an AI-native accounting firm: a finance team plus modern accounting software. Our team handles bookkeeping, payables, receivables, payroll and reporting."
         path="/"
       />
       <Nav />

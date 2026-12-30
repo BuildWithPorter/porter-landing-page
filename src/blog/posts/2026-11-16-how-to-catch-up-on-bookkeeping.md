@@ -1,19 +1,21 @@
 ---
-title: "When your books are months behind, catch up in the right order"
-seoTitle: "How to Catch Up on Bookkeeping Months Behind | Porter"
+title: "Catch-up bookkeeping: how to catch up on books that are months behind"
+seoTitle: "Catch-Up Bookkeeping: How to Catch Up on Books Months Behind | Porter"
 slug: "how-to-catch-up-on-bookkeeping"
 date: "2026-11-16"
-dateModified: "2026-11-16"
-description: "To catch up on books that are months behind, reconcile every bank and card account first, clear stale bills and invoices, then close each month in order."
+dateModified: "2026-12-30"
+description: "Catch-up bookkeeping for books that are months or a year behind: reconcile every account, clear stale items, close each month in order, then keep the books current."
 summary: "How to rebuild the books you can file taxes from, then keep them current. The short answer: If your books are months behind, start by reconciling every bank and card account to its statements, because cash is the one number you can prove. Then clear the bills and invoices that are still showing open after they were paid, and close each month in order, so you end up with books you can file taxes from and keep current."
 pillar: "bookkeeping"
 author: "Michael Fajardo"
 tags: ["how to catch up on bookkeeping", "books months behind", "QuickBooks Online cleanup", "catch up bookkeeping"]
-faqs: [{"q":"How long does it take to catch up?","a":"It depends on how many months and accounts are open. Once we have access to the books and every bank and card statement, we can give you a timeline for your specific catch-up, and the months close in order from the oldest forward."},{"q":"Do I need my old QuickBooks file?","a":"It helps, because the history and open bills live there, although we can also rebuild from bank and card statements if the file is missing or unusable."},{"q":"Can I file taxes before the catch-up is finished?","a":"Usually no, because your CPA needs books that tie to the bank and clear open items before they can file with confidence."},{"q":"Should I clean up one year at a time?","a":"Yes when more than one year is open. Finish and close the oldest year first, then move forward month by month."}]
+faqs: [{"q":"How long does it take to catch up?","a":"It depends on how many months and accounts are open. Once we have access to the books and every bank and card statement, we can give you a timeline for your specific catch-up, and the months close in order from the oldest forward."},{"q":"Do I need my old QuickBooks file?","a":"It helps, because the history and open bills live there, although we can also rebuild from bank and card statements if the file is missing or unusable."},{"q":"Can I file taxes before the catch-up is finished?","a":"Usually no, because your CPA needs books that tie to the bank and clear open items before they can file with confidence."},{"q":"Should I clean up one year at a time?","a":"Yes when more than one year is open. Finish and close the oldest year first, then move forward month by month."},{"q":"Can catch-up bookkeeping fix books that are a year behind?","a":"Yes. The steps are the same whether you are three months or several years behind: gather statements, reconcile each account, record missing transactions and close each month in order."},{"q":"What is the difference between catch-up and cleanup?","a":"Catch-up records months that were never done. Cleanup fixes months that were done incorrectly. Many businesses need both."}]
 heroImage: "/blog/how-to-catch-up-on-bookkeeping-hero.png"
 thumbnail: "/blog/how-to-catch-up-on-bookkeeping-thumb.png"
 ogImage: "/blog/how-to-catch-up-on-bookkeeping-og.png"
 ---
+
+Catch-up bookkeeping brings books that are months or years behind up to date by reconciling every bank and card account, recording missing transactions, clearing stale bills and invoices, and closing each month in order. Porter does catch-up bookkeeping in less than 2 weeks from the day it has access to your books and documents, whether you are two months behind or several years.
 
 Most owners don't put the books off on purpose. A busy stretch turns into a missed month, then another. The moment it finally can't wait is usually a tax deadline, a lender asking for statements, or an IRS payment plan that needs last year's numbers done. The usual approach is to wait until that deadline and recode everything at once, which usually means doing the work twice. A better order is to rebuild from the bank statements month by month, then keep closing so the backlog never builds again.
 
@@ -43,6 +45,8 @@ Catch-up without a monthly close is how the same pile comes back next year. Put 
 
 That monthly close is what our team takes on at Porter. We rebuild from the bank statements month by month, clear the stale bills and invoices, and keep closing so the backlog does not return. We work alongside your CPA, so they get books they can file from instead of a year-end cleanup. If a deadline is forcing the issue, we would be happy to talk. [Talk to Porter](https://buildwithporter.com)
 
+See [QuickBooks Online cleanup and catch-up bookkeeping](/books-cleanup).
+
 ## FAQ
 
 ### How long does it take to catch up?
@@ -60,3 +64,11 @@ Usually no, because your CPA needs books that tie to the bank and clear open ite
 ### Should I clean up one year at a time?
 
 Yes when more than one year is open. Finish and close the oldest year first, then move forward month by month.
+
+### Can catch-up bookkeeping fix books that are a year behind?
+
+Yes. The steps are the same whether you are three months or several years behind: gather statements, reconcile each account, record missing transactions and close each month in order.
+
+### What is the difference between catch-up and cleanup?
+
+Catch-up records months that were never done. Cleanup fixes months that were done incorrectly. Many businesses need both.

@@ -85,7 +85,8 @@ describe("campaign form access", () => {
 
   it("preserves normal homepage footer destinations", () => {
     render(<Footer />);
-    expect(document.querySelectorAll('.footer__cols a')).toHaveLength(12);
+    expect(document.querySelectorAll('.footer__cols a')).toHaveLength(13);
+    expect(screen.getByRole('link', { name: 'Outsourced bookkeeping and accounting services' }).getAttribute('href')).toBe('/services');
     expect(screen.queryByText('Explore')).toBeNull();
     expect(screen.getByRole('link', { name: /ChatGPT/ }).getAttribute('href')).toBe('/connect');
     expect(screen.getByRole('link', { name: 'Developers' }).getAttribute('href')).toBe('/developers');

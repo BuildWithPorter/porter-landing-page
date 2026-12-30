@@ -52,4 +52,6 @@ Before any group report leaves Porter, our team runs a set of checks on it. We c
 
 For the group above, that meant statements ready for their proposal in two weeks. The same setup works for [family offices](https://buildwithporter.com/family-offices) holding operating companies and property, and for [owners with several businesses](https://buildwithporter.com/multi-entity) who just want to know how the whole thing is doing.
 
+See [multi-entity accounting for holding companies](https://buildwithporter.com/multi-entity).
+
 If you own several companies and nobody can tell you how the group did last month, we'd be happy to talk. You can also start with a free [financial health audit](https://buildwithporter.com/financial-health-audit) to see where your books stand. [Talk to Porter](https://buildwithporter.com)

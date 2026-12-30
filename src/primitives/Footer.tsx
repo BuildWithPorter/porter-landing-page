@@ -17,6 +17,7 @@ export function Footer({ homeOrigin = "" }: { homeOrigin?: string } = {}) {
             <div className="footer__heading">Product</div>
             <a href={`${homeOrigin}/slack`}>Porter for Slack</a>
             <a href={`${homeOrigin}/connect`}>Porter for ChatGPT &amp; Claude</a>
+            <a href={`${homeOrigin}/services`}>Outsourced bookkeeping and accounting services</a>
             <a href={`${homeOrigin}/financial-health-audit`}>Financial health audit</a>
             {/* Reason: The homepage must expose the public API/developer surface so agents can discover it without search. */}
             <a href={`${homeOrigin}/developers`}>Developers</a>

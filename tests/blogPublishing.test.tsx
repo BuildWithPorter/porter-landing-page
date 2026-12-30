@@ -160,18 +160,17 @@ describe("blog publishing", () => {
 
   it("publishes the November 16 catch-up note with the approved copy, FAQ, and share image", async () => {
     const post = getPostBySlug("how-to-catch-up-on-bookkeeping");
-    expect(post?.title).toBe("When your books are months behind, catch up in the right order");
-    expect(post?.seoTitle).toBe("How to Catch Up on Bookkeeping Months Behind | Porter");
+    expect(post?.title).toBe("Catch-up bookkeeping: how to catch up on books that are months behind");
+    expect(post?.seoTitle).toBe("Catch-Up Bookkeeping: How to Catch Up on Books Months Behind | Porter");
     expect(post?.date).toBe("2026-11-16");
-    expect(post?.dateModified).toBe("2026-11-16");
+    expect(post?.dateModified).toBe("2026-12-30");
     expect(post?.author).toBe("Michael Fajardo");
     expect(post?.description).toBe(
-      "To catch up on books that are months behind, reconcile every bank and card account first, clear stale bills and invoices, then close each month in order.",
+      "Catch-up bookkeeping for books that are months or a year behind: reconcile every account, clear stale items, close each month in order, then keep the books current.",
     );
-    expect(post?.description.length).toBe(153);
     expect(post?.summary).toContain("How to rebuild the books you can file taxes from, then keep them current.");
     expect(post?.summary).toContain("start by reconciling every bank and card account to its statements");
-    expect(post?.faqs).toHaveLength(4);
+    expect(post?.faqs).toHaveLength(6);
     expect(post?.rawBody).toContain("[how to get paid on time](/blog/get-paid-on-time)");
     expect(post?.rawBody).toContain(
       "[consolidated financials across multiple LLCs](/blog/consolidated-financials-multiple-llcs)",
@@ -195,13 +194,13 @@ describe("blog publishing", () => {
         </Routes>
       </MemoryRouter>,
     );
-    expect(html).toContain("<title>How to Catch Up on Bookkeeping Months Behind | Porter</title>");
+    expect(html).toContain("<title>Catch-Up Bookkeeping: How to Catch Up on Books Months Behind | Porter</title>");
     expect(html).toContain(
-      '<h1 class="blog-post__title">When your books are months behind, catch up in the right order</h1>',
+      '<h1 class="blog-post__title">Catch-up bookkeeping: how to catch up on books that are months behind</h1>',
     );
     expect(html).toContain("November 16, 2026");
     expect(html).toContain('"datePublished":"2026-11-16"');
-    expect(html).toContain('"dateModified":"2026-11-16"');
+    expect(html).toContain('"dateModified":"2026-12-30"');
     expect(html).toContain('"@id":"https://buildwithporter.com/#organization"');
     expect(html).toContain('"@type":"FAQPage"');
     expect(html).toContain("How long does it take to catch up?");

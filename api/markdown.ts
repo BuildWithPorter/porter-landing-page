@@ -1,11 +1,11 @@
-import { SITE_PAGES, SERVICES } from "../src/content/sitePages.js";
+import { SITE_PAGES, SERVICES, SERVICES_FAQS, SERVICES_SECTION } from "../src/content/sitePages.js";
 import { CASES } from "../src/content/proof.js";
 import { securityFaq } from "../src/legal/securityContent.js";
 import { FAQS } from "../src/content/faq.js";
 import { USE_CASES } from "../src/content/useCases.js";
 import { RELEASES } from "../src/content/whatsNew.js";
 import { BLOG_MARKDOWN_PAGES } from "../src/blog/markdownPages.js";
-import { TOPIC_PAGES, topicMarkdownBody } from "../src/content/topicPages.js";
+import { TOPIC_PAGES, sectionMarkdown, topicMarkdownBody } from "../src/content/topicPages.js";
 import { INDUSTRIES } from "../src/industries/index.js";
 import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../src/content/booksCleanupFaq.js";
 
@@ -22,7 +22,7 @@ const MARKDOWN_HEADERS = {
 };
 
 const PAGES: Record<string, MarkdownPage> = {
-  "/services": { title: "What Porter does", body: [SITE_PAGES["/services"].description, ...SERVICES.flatMap(item => [`\n## ${item.title}`, item.body])] },
+  "/services": { title: "What Porter does", body: [SITE_PAGES["/services"].description, ...SERVICES.flatMap(item => [`\n## ${item.title}`, item.body]), "", ...sectionMarkdown(SERVICES_SECTION), "## Common questions", ...SERVICES_FAQS.flatMap(item => [`\n### ${item.q}`, item.a])] },
   "/what-we-solve": { title: "What we solve", body: [SITE_PAGES["/what-we-solve"].description, "Porter helps operators understand their numbers, retain business context, collect money owed, and see multiple companies together.", "[Explore our services](https://buildwithporter.com/services)"] },
   "/why-porter": { title: "Why Porter", body: [SITE_PAGES["/why-porter"].description, ...CASES.flatMap(item => [`\n## ${item.kind}`, item.body]), "\n## Common questions", ...[...FAQS, securityFaq].flatMap(item => [`\n### ${item.q}`, item.a])] },
   "/use-cases": { title: "Our software: See Porter work", body: [SITE_PAGES["/use-cases"].description, ...USE_CASES.map(item => `- [${item.title}](https://buildwithporter.com/use-cases/${item.slug}): ${item.result}`)] },

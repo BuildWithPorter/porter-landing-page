@@ -7,7 +7,10 @@ import {
   BOOKS_CLEANUP_CHECKLIST_SUBTITLE,
   BOOKS_CLEANUP_CHECKLIST_TITLE,
 } from "../content/booksCleanupChecklist";
-import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../content/booksCleanupFaq";
+import { BOOKS_CLEANUP_FAQS, BOOKS_CLEANUP_INTRO, BOOKS_CLEANUP_SECTIONS, BOOKS_CLEANUP_SERVICE_DESCRIPTION } from "../content/booksCleanupFaq";
+import { WaitlistProvider } from "../components/WaitlistDialog";
+import { Footer } from "../primitives/Footer";
+import { Nav } from "../primitives/Nav";
 import { ORGANIZATION_ID } from "../content/organization";
 import { campaignAnalyticsProperties, captureCampaignConversionContext } from "../lib/campaignAttribution";
 import { trackMarketingEvent } from "../lib/marketingAnalytics";
@@ -96,16 +99,16 @@ export function BooksCleanupPage() {
     }
   }
 
-  return <>
+  return <WaitlistProvider>
     <Seo
-      title="Books Cleanup | Porter"
-      description="Behind on your books? Porter catches them up in less than 2 weeks, then keeps them current every month after."
+      title="QuickBooks Online Cleanup and Catch-Up Bookkeeping | Porter"
+      description="QuickBooks Online cleanup and catch-up bookkeeping from a finance team. Every account reconciled, categories fixed and missing months filled in, in less than 2 weeks."
       path="/books-cleanup"
       jsonLd={[
         {
           "@context": "https://schema.org",
           "@type": "Service",
-          name: "Books cleanup",
+          name: "QuickBooks Online cleanup and catch-up bookkeeping",
           serviceType: "Catch-up bookkeeping",
           url: "https://buildwithporter.com/books-cleanup",
           provider: { "@id": ORGANIZATION_ID },
@@ -124,10 +127,10 @@ export function BooksCleanupPage() {
       ]}
     />
     <main className="sale-ready books-cleanup">
-      <header className="sale-ready-nav"><a href="https://buildwithporter.com/" aria-label="Porter home">Porter</a><a href="#checklist">Get the checklist</a></header>
+      <Nav absoluteLinks />
       <section className="sale-ready-hero">
         <div className="sale-ready-hero-inner">
-          <h1>Behind on your books? We catch them up in less than 2 weeks.</h1>
+          <h1>QuickBooks Online cleanup and catch-up bookkeeping</h1>
           <p>Porter reconciles every bank and card account, fixes categories and fills in the missing months before year-end, then keeps your books current every month after.</p>
           <div className="sale-ready-actions"><a className="sale-ready-button" href="#checklist">Get the free checklist</a><a className="sale-ready-secondary" href="#what-we-do">See how we help</a></div>
         </div>
@@ -148,6 +151,22 @@ export function BooksCleanupPage() {
             </form>}</div></section>
       <section className="sale-ready-story"><div className="sale-ready-container"><h2>Paying for bookkeeping isn't the same as having your books done.</h2><p>Most owners pay for bookkeeping and assume that means the books are done. Nobody checks until year-end, when the accountant asks for clean numbers and the gaps show up all at once. By then it's months of catch-up on a deadline.</p></div></section>
       <section className="sale-ready-work" id="what-we-do"><div className="sale-ready-container"><span className="sale-ready-eyebrow">What we do</span><div className="sale-ready-steps books-cleanup-steps"><article><span>01</span><h3>Catch up.</h3><p>Every bank and card account reconciled. Categories fixed. Missing months filled in. Nothing left in "uncategorized." Loans and equipment recorded properly.</p></article><article><span>02</span><h3>Keep it current.</h3><p>A monthly close, so the books never fall behind again and you start every month knowing where you stand.</p></article></div><div className="sale-ready-notes"><p><strong>How long it takes.</strong> Less than 2 weeks from the day we have access to your books and your documents, whether you're two months behind or several years. We tell you on the first call exactly what we need.</p><p><strong>What we don't do.</strong> We don't prepare tax returns, and we don't replace your accountant. We hand them books they can work from.</p><p><strong>Coming from QuickBooks Live?</strong> See how a finance team compares in <a href="https://buildwithporter.com/compare/quickbooks-live-alternative">QuickBooks Live alternative</a>.</p></div></div></section>
+      <section className="books-cleanup-faq">
+        <div className="sale-ready-container">
+          <article><p>{BOOKS_CLEANUP_INTRO}</p></article>
+          {BOOKS_CLEANUP_SECTIONS.map(({ title, blocks }) => (
+            <article key={title}>
+              <h3>{title}</h3>
+              {blocks.map((block, index) => {
+                if ("p" in block) return <p key={index}>{block.p}</p>;
+                if ("ul" in block) return <ul key={index}>{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;
+                if ("ol" in block) return <ol key={index}>{block.ol.map((item) => <li key={item}>{item}</li>)}</ol>;
+                return null;
+              })}
+            </article>
+          ))}
+        </div>
+      </section>
       <section className="books-cleanup-faq" aria-labelledby="books-cleanup-faq-title">
         <div className="sale-ready-container">
           <h2 id="books-cleanup-faq-title">Common questions</h2>
@@ -160,14 +179,14 @@ export function BooksCleanupPage() {
         </div>
       </section>
       <footer className="sale-ready-footer"><div className="sale-ready-container"><h2>Get your books caught up before year-end.</h2><a className="sale-ready-button" href="#checklist">Get the free checklist</a></div>
-        {/* Reason: Campaign hosts serve only this page, so legal links must be absolute to the apex, matching the main site footer's Legal column. */}
-        <nav className="books-cleanup-legal" aria-label="Legal">
-          <a href="https://buildwithporter.com/privacy-policy">Privacy Policy</a>
-          <a href="https://buildwithporter.com/terms-of-service">Terms and Conditions</a>
-          <a href="https://buildwithporter.com/legal/subprocessors">Sub-processors</a>
-          <a href="https://buildwithporter.com/security">Security</a>
+        <nav className="books-cleanup-legal" aria-label="Related">
+          <a href="https://buildwithporter.com/blog/how-to-catch-up-on-bookkeeping">How to catch up on bookkeeping</a>
+          <a href="https://buildwithporter.com/services">What Porter does</a>
+          <a href="https://buildwithporter.com/restaurants">Restaurants</a>
+          <a href="https://buildwithporter.com/search-funds">Search funds, ETA &amp; PE</a>
         </nav>
       </footer>
     </main>
-  </>;
+    <Footer homeOrigin="https://buildwithporter.com" />
+  </WaitlistProvider>;
 }

@@ -73,7 +73,7 @@ Porter is a managed finance service, not bookkeeping software. Our team works in
 
 For family offices, the consolidation and reporting described above, including balance sheet eliminations between entities and a monthly principal reporting package, are set up per client using custom objects. They are not out of the box. Every family structure is different, so we build the entity map and the report around yours during onboarding and then maintain it.
 
-Taxes means year-end books handed to your CPA. We work alongside your CPA, wealth advisors and attorneys, and we do not replace them. Our [family offices page](/family-offices) has the overview, and our [security page](/security) explains how we protect your data.
+Taxes means year-end books handed to your CPA. We work alongside your CPA, wealth advisors and attorneys, and we do not replace them. Our [family office accounting services](/family-offices) page has the overview, and our [security page](/security) explains how we protect your data.
 
 ## How do you evaluate a provider for this work?
 

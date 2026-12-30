@@ -123,12 +123,12 @@ describe("site-wide organization identity", () => {
 
 describe("offer page structured data", () => {
   it("matches the books cleanup FAQ to the visible copy and omits areaServed", () => {
-    const html = renderToString(<BooksCleanupPage />);
+    const html = renderToString(<MemoryRouter><BooksCleanupPage /></MemoryRouter>);
     const nodes = jsonLd(html);
     const service = nodes.find((node) => node["@type"] === "Service");
     const faq = nodes.find((node) => node["@type"] === "FAQPage");
     expect(service).toMatchObject({
-      name: "Books cleanup",
+      name: "QuickBooks Online cleanup and catch-up bookkeeping",
       serviceType: "Catch-up bookkeeping",
       url: "https://buildwithporter.com/books-cleanup",
       provider: { "@id": ORGANIZATION_ID },

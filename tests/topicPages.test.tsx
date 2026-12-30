@@ -46,9 +46,11 @@ describe("topic pages", () => {
       expect(html).not.toContain("—");
       // Reason: comparison pages name competitors by design, and cite their revenue bands (not prices).
       if (!page.path.startsWith("/compare/")) {
-        expect(html).not.toContain("Bench");
+        // Reason: two guides link to the Bench comparison by name.
+        expect(html.replaceAll("Bench alternatives", "")).not.toContain("Bench");
         expect(html).not.toContain("Pilot");
-        expect(html).not.toMatch(/\$\d/);
+        // Reason: the restaurant page keeps its illustrative delivery payout ($1,000 less $180).
+        if (page.path !== "/restaurants") expect(html).not.toMatch(/\$\d/);
       }
       for (const faq of page.faqs) {
         expect(html).toContain(faq.q);

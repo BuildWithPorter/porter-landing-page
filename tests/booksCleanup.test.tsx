@@ -3,6 +3,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { renderToString } from "react-dom/server";
+import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
 import { routes } from "../src/App";
 import { isBooksCleanupHost } from "../src/industries";
@@ -32,14 +33,14 @@ describe("Books Cleanup campaign", () => {
   // root route must pick this page by hostname (see tests/industryHostRoot).
   it("renders the campaign page, not the homepage, at the host root", () => {
     const root = routes.find((route) => route.path === "/");
-    const html = renderToString(<>{root?.element}</>);
-    expect(html).toContain("Behind on your books? We catch them up in less than 2 weeks.");
+    const html = renderToString(<MemoryRouter>{root?.element}</MemoryRouter>);
+    expect(html).toContain("QuickBooks Online cleanup and catch-up bookkeeping</h1>");
     expect(html).not.toContain("Trusted by");
   });
 
   it("follows the site copy rules in the page, checklist and email", () => {
     const sources = ["src/pages/BooksCleanup.tsx", "src/content/booksCleanupChecklist.ts", "src/content/booksCleanupFaq.ts", "api/books-cleanup.ts"].map((path) => read(path)).join("\n");
-    const html = renderToString(<>{routes.find((route) => route.path === "/books-cleanup")?.element}</>);
+    const html = renderToString(<MemoryRouter>{routes.find((route) => route.path === "/books-cleanup")?.element}</MemoryRouter>);
     for (const text of [sources, html]) {
       expect(text).not.toMatch(/—/);
       expect(text.replace(/<[^>]+>/g, " ")).not.toMatch(/\b(AI|automation|automated|agents?)\b/);

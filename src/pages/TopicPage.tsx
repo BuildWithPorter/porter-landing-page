@@ -16,10 +16,7 @@ import "./SitePages.css";
 import "./TopicPage.css";
 
 function illustrated(path: string, title: string) {
-  return (
-    (path === "/search-funds" && (title === "One group view across every company" || title === "Investor and lender reporting"))
-    || (path === "/restaurants" && title === "What Porter does for a restaurant group")
-  );
+  return path === "/search-funds" && (title === "One group view across every company" || title === "Investor and lender reporting");
 }
 
 const NEXT_STEP = {
@@ -30,21 +27,31 @@ const NEXT_STEP = {
 
 const ORIGIN = "https://buildwithporter.com";
 
-function articleJsonLd(page: TopicPageContent) {
-  if (!page.article) {
-    if (!["/ai-bookkeeping", "/bookkeeping-software", "/controller-services", "/fractional-cfo"].includes(page.path)) return undefined;
-    return { "@context": "https://schema.org", "@type": "Service", name: page.label, description: page.description, url: ORIGIN + page.path, provider: { "@id": ORGANIZATION_ID } };
+const SERVICE_PATHS = ["/ai-bookkeeping", "/bookkeeping-software", "/controller-services", "/fractional-cfo"];
+
+function pageJsonLd(page: TopicPageContent) {
+  const nodes: object[] = [];
+  if (page.article) {
+    nodes.push({
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: page.h1,
+      author: { "@type": "Person", name: page.article.author, jobTitle: page.article.jobTitle, worksFor: { "@id": ORGANIZATION_ID } },
+      publisher: { "@id": ORGANIZATION_ID },
+      mainEntityOfPage: `${ORIGIN}${page.path}`,
+      datePublished: page.article.datePublished,
+      dateModified: page.article.datePublished,
+    });
+  } else if (page.serviceName || SERVICE_PATHS.includes(page.path)) {
+    nodes.push({ "@context": "https://schema.org", "@type": "Service", name: page.serviceName ?? page.label, serviceType: page.serviceType, areaServed: page.areaServed, description: page.description, url: ORIGIN + page.path, provider: { "@id": ORGANIZATION_ID } });
   }
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: page.h1,
-    author: { "@type": "Person", name: page.article.author, jobTitle: page.article.jobTitle, worksFor: { "@id": ORGANIZATION_ID } },
-    publisher: { "@id": ORGANIZATION_ID },
-    mainEntityOfPage: `${ORIGIN}${page.path}`,
-    datePublished: page.article.datePublished,
-    dateModified: page.article.datePublished,
-  };
+  if (page.webPage) {
+    nodes.push({ "@context": "https://schema.org", "@type": "WebPage", name: page.h1, description: page.description, url: ORIGIN + page.path });
+  }
+  if (page.breadcrumbs) {
+    nodes.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: page.breadcrumbs.map((crumb, index) => ({ "@type": "ListItem", position: index + 1, name: crumb.name, item: ORIGIN + crumb.path })) });
+  }
+  return nodes;
 }
 
 function HeroCta() {
@@ -56,7 +63,7 @@ export function TopicPageView({ page }: { page: TopicPageContent }) {
   const next = page.nextStep ?? NEXT_STEP;
   return (
     <WaitlistProvider>
-      <Seo title={page.title} description={page.description} path={page.path} jsonLd={articleJsonLd(page)} />
+      <Seo title={page.title} description={page.description} path={page.path} jsonLd={pageJsonLd(page)} />
       <Nav multiEntity={page.campaign} />
       <main className="site-page topic-page">
         <header className="container site-page__intro topic-page__intro topic-page__hero">
@@ -149,22 +156,27 @@ function TopicBlock({ section }: { section: TopicSection }) {
           if ("p" in block) return <p key={index}><RichText text={block.p} /></p>;
           if ("h3" in block) return <h3 key={index}>{block.h3}</h3>;
           if ("ul" in block) return <ul key={index} className="topic-page__list">{block.ul.map((item) => <li key={item}><RichText text={item} /></li>)}</ul>;
+          if ("table" in block) return <TopicTable key={index} title={section.title} {...block.table} />;
           return <ol key={index} className="topic-page__steps">{block.ol.map((item) => <li key={item}><RichText text={item} /></li>)}</ol>;
         })}
       </div>
     );
   }
+  return <TopicTable title={section.title} columns={section.columns} rows={section.rows} />;
+}
+
+function TopicTable({ title, columns, rows }: { title: string; columns: string[]; rows: string[][] }) {
   return (
     <div className="topic-page__table-wrap">
-      <table className="topic-page__table" aria-label={section.title}>
+      <table className="topic-page__table" aria-label={title}>
         <thead>
-          <tr>{section.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr>
+          <tr>{columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr>
         </thead>
         <tbody>
-          {section.rows.map((row) => (
+          {rows.map((row) => (
             <tr key={row[0]}>
               {row.map((cell, index) => (
-                <td key={`${row[0]}-${section.columns[index]}`} data-label={section.columns[index]}>{cell}</td>
+                <td key={`${row[0]}-${columns[index]}`} data-label={columns[index]}>{cell}</td>
               ))}
             </tr>
           ))}

@@ -22,7 +22,7 @@ describe("campaign form access", () => {
     const fetchMock = vi.fn<typeof fetch>().mockResolvedValue(new Response(JSON.stringify({ ok: true, conversion_eligible: false }), { status: 200 }));
     vi.stubGlobal("fetch", fetchMock);
     const user = userEvent.setup();
-    const { container } = render(<Page />);
+    const { container } = render(<MemoryRouter><Page /></MemoryRouter>);
     // Four required questions on Books Cleanup; Sale-Ready also asks selling timeframe.
     expect(container.querySelector('form')?.querySelectorAll('[required]')).toHaveLength(3);
     expect(screen.queryByRole('textbox', { name: 'Last name' })).toBeNull();
@@ -85,7 +85,7 @@ describe("campaign form access", () => {
 
   it("preserves normal homepage footer destinations", () => {
     render(<Footer />);
-    expect(document.querySelectorAll('.footer__cols a')).toHaveLength(12);
+    expect(document.querySelectorAll('.footer__cols a')).toHaveLength(13);
     expect(screen.queryByText('Explore')).toBeNull();
     expect(screen.getByRole('link', { name: /ChatGPT/ }).getAttribute('href')).toBe('/connect');
     expect(screen.getByRole('link', { name: 'Developers' }).getAttribute('href')).toBe('/developers');

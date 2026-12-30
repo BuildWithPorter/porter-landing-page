@@ -37,6 +37,9 @@ function Checklist() {
   );
 }
 
+// Matches the paragraph text in .books-cleanup-faq.
+const LIST_STYLE = { margin: "0 0 10px", paddingLeft: 22, maxWidth: 760, fontSize: 17, lineHeight: 1.65, color: "#34453c" };
+
 export function BooksCleanupPage() {
   useEffect(() => { initializeBooksCleanupGoogleAds(); }, []);
 
@@ -127,10 +130,11 @@ export function BooksCleanupPage() {
       ]}
     />
     <main className="sale-ready books-cleanup">
-      <Nav absoluteLinks />
+      {/* Reason: the site header is fixed with light text, so it needs a dark band of its own height on this ivory page. */}
+      <div style={{ height: "var(--nav-height)", background: "#101211" }}><Nav absoluteLinks /></div>
       <section className="sale-ready-hero">
         <div className="sale-ready-hero-inner">
-          <h1>QuickBooks Online cleanup and catch-up bookkeeping</h1>
+          <h1>QuickBooks Online cleanup and <span style={{ whiteSpace: "nowrap" }}>catch-up</span> bookkeeping</h1>
           <p>Porter reconciles every bank and card account, fixes categories and fills in the missing months before year-end, then keeps your books current every month after.</p>
           <div className="sale-ready-actions"><a className="sale-ready-button" href="#checklist">Get the free checklist</a><a className="sale-ready-secondary" href="#what-we-do">See how we help</a></div>
         </div>
@@ -159,8 +163,8 @@ export function BooksCleanupPage() {
               <h3>{title}</h3>
               {blocks.map((block, index) => {
                 if ("p" in block) return <p key={index}>{block.p}</p>;
-                if ("ul" in block) return <ul key={index}>{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;
-                if ("ol" in block) return <ol key={index}>{block.ol.map((item) => <li key={item}>{item}</li>)}</ol>;
+                if ("ul" in block) return <ul key={index} style={{ ...LIST_STYLE, listStyle: "disc" }}>{block.ul.map((item) => <li key={item}>{item}</li>)}</ul>;
+                if ("ol" in block) return <ol key={index} style={{ ...LIST_STYLE, listStyle: "decimal" }}>{block.ol.map((item) => <li key={item}>{item}</li>)}</ol>;
                 return null;
               })}
             </article>

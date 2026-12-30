@@ -34,7 +34,7 @@ describe("Books Cleanup campaign", () => {
   it("renders the campaign page, not the homepage, at the host root", () => {
     const root = routes.find((route) => route.path === "/");
     const html = renderToString(<MemoryRouter>{root?.element}</MemoryRouter>);
-    expect(html).toContain("QuickBooks Online cleanup and catch-up bookkeeping</h1>");
+    expect(html.replace(/<\/?span[^>]*>/g, "")).toContain("QuickBooks Online cleanup and catch-up bookkeeping</h1>");
     expect(html).not.toContain("Trusted by");
   });
 

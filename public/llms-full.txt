@@ -477,7 +477,8 @@ Both. Porter is a finance team that does the work plus software you use to see t
 ## Related
 
 - [Search funds and roll-ups](https://buildwithporter.com/search-funds)
-- [Family offices](https://buildwithporter.com/family-offices)
+- [Family office accounting](https://buildwithporter.com/family-offices)
+- [Fractional CFO support](https://buildwithporter.com/fractional-cfo)
 - [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
 - [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once)
 - [Split shared bills](https://buildwithporter.com/use-cases/split-shared-bills)
@@ -524,7 +525,7 @@ Source: https://buildwithporter.com/ai-bookkeeping
 
 ---
 
-# Bookkeeping software that knows your business.
+# Accounting software with a finance team that knows your business.
 
 Porter combines accounting software with a team that maintains your books. Ask a question in plain English and follow the answer back to the transactions.
 
@@ -582,6 +583,7 @@ Ask for a balance sheet, a profit and loss statement and an explanation of unres
 
 ## Related
 
+- [Fractional CFO support](https://buildwithporter.com/fractional-cfo)
 - [Watch the demo](https://buildwithporter.com/use-cases/month-end-handled)
 - [Compare finance roles](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
 - [Month-end close checklist](https://buildwithporter.com/blog/month-end-close-checklist-small-business)
@@ -592,32 +594,113 @@ Source: https://buildwithporter.com/controller-services
 
 ---
 
-# CFO planning for your next decision.
+# Fractional CFO services for small businesses
 
-A fractional CFO helps owners weigh decisions about cash, hiring and growth. Porter brings forecasts, budgets and actual results together so you can compare options.
+A fractional CFO gives a small business senior financial leadership on a part-time basis: cash forecasts, budgets, and analysis for decisions such as hiring, pricing, borrowing and growth. Porter provides fractional CFO support as part of a managed finance service, an enterprise-grade finance team plus modern accounting software, so the planning is built on books that close every month.
 
-## Can we afford a new hire?
+## What does a fractional CFO do?
+
+A fractional CFO looks forward. The work usually includes:
+
+- Cash flow forecasts that show whether cash will cover payroll, vendors and debt payments.
+- An annual budget and monthly comparison of actual results against the budget.
+- Scenario planning for hiring, pricing, new locations, equipment or expansion.
+- Financial and operating models for lenders, investors or a sale.
+- KPIs and commentary that explain what changed and why.
+- Support with lenders, investors and board reporting.
+
+A fractional CFO does not replace the bookkeeping underneath. Forecasts are only as reliable as the books they start from.
+
+## Fractional CFO vs controller vs bookkeeper
+
+| Role | Main job | Question it answers |
+| --- | --- | --- |
+| Bookkeeper | Records and reconciles transactions | What happened? |
+| Controller | Owns the monthly close, controls and accuracy of the financial statements | Can I trust these numbers? |
+| Fractional CFO | Uses reliable numbers to plan and weigh decisions | What should we do next? |
+
+Most small businesses need accurate books and a reliable close before CFO planning adds value. Our guide to [fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper) explains each role in more detail.
+
+## When does a small business need a fractional CFO?
+
+Signs that a small business needs a fractional CFO:
+
+- You make hiring, pricing or expansion decisions without a cash forecast.
+- Cash feels tight even when the profit and loss statement shows a profit.
+- A lender or investor asks for a budget or forecast you do not have.
+- You run more than one company and cannot see the group clearly.
+- You are preparing to borrow, raise money, buy a business or sell.
+- You have outgrown a bookkeeper but do not need a full-time CFO.
+
+## What does Porter deliver as your fractional CFO?
+
+Porter combines the finance team that keeps your books with the planning work a fractional CFO does:
+
+- Books that close every month, so forecasts start from reconciled numbers.
+- Cash forecasts and budgets compared with actual results.
+- Scenario comparisons, such as whether you can afford a new hire now or next quarter.
+- Financial and operating models, including custom objects set up for how your business runs.
+- Dashboards, and answers to questions about your numbers in the Porter app, by text, in Slack, or in ChatGPT or Claude.
+- Consolidated financials across several entities, with automated eliminations and expense allocations.
+- Receivables, payables and payroll oversight handled by the same team, so planning and day-to-day finance stay connected.
+
+### Can we afford a new hire?
 
 Compare two cash forecasts. In one, the hire starts next month. In the other, the start date moves back one quarter. Look at the lowest cash balance in each scenario before choosing.
 
-## How does a CFO differ from a controller?
+If your books are behind, Porter catches them up in less than 2 weeks from the day it has access to your books and documents, then keeps them current.
 
-A controller checks that the financial statements are reliable. A CFO uses those statements to weigh the costs and risks of the next decision.
+## Who is Porter's fractional CFO support for?
+
+- Owner-operators who want to plan ahead but do not have a finance leader.
+- Multi-entity operators, family offices, search funds and PE roll-ups that need group forecasts and reporting.
+- Restaurants and restaurant groups planning new locations or watching margins.
+- Businesses that want bookkeeping, controller work and CFO planning from one team.
+
+## How to choose a fractional CFO
+
+Ask each provider:
+
+- Will you work from my books, and who keeps them accurate?
+- What will I receive every month, and how often will we meet?
+- Can you build a forecast and model scenarios for my decisions?
+- How do you handle more than one entity?
+- What is out of scope, such as tax preparation or audits?
 
 ## Common questions
 
-### What does a fractional CFO do?
+### What is a fractional CFO?
 
-A fractional CFO helps a business forecast cash and evaluate decisions such as hiring or expansion on a part-time basis.
+A fractional CFO is a senior finance leader who works with a business part-time. The role focuses on forecasting, budgeting, cash planning and decisions such as hiring, pricing, borrowing and growth.
 
-### What should a cash forecast include?
+### What is the difference between a fractional CFO and a bookkeeper?
 
-Start with available cash. Add expected receipts by collection date and subtract payroll, vendor payments and other commitments when they fall due. Test the effect of a late payment.
+A bookkeeper records and reconciles transactions so the books are accurate. A fractional CFO uses those numbers to plan ahead and evaluate decisions.
+
+### Do I need clean books before working with a fractional CFO?
+
+Yes, reliable books make forecasts trustworthy. If your books are behind, Porter catches them up in less than 2 weeks from the day it has access, then keeps them current with a monthly close.
+
+### Can Porter act as my fractional CFO and do my bookkeeping?
+
+Yes. Porter is a finance team plus software. The same team can keep your books, close them monthly, and handle cash forecasts, budgets and planning.
+
+### Does Porter work with QuickBooks Online?
+
+Yes. Connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter.
+
+### Can I ask Porter questions about my forecast?
+
+Yes. You can ask questions in the Porter app, by text, in Slack, or in ChatGPT or Claude, and follow the answer back to the numbers behind it.
 
 ## Related
 
 - [Watch the demo](https://buildwithporter.com/use-cases/before-you-hire)
+- [Fractional CFO vs controller vs bookkeeper](https://buildwithporter.com/guides/fractional-cfo-vs-controller-vs-bookkeeper)
 - [When do you need a CFO?](https://buildwithporter.com/blog/when-does-a-small-business-need-a-cfo)
+- [Controller services](https://buildwithporter.com/controller-services)
+- [Books cleanup](https://buildwithporter.com/books-cleanup)
+- [Outsourced accounting for multi-entity companies](https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies)
 - [How much cash should you hold?](https://buildwithporter.com/blog/how-much-cash-should-your-business-hold)
 
 Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
@@ -688,6 +771,7 @@ Porter is a finance team plus software. The team covers bookkeeping, receivables
 
 ## Related
 
+- [Fractional CFO support](https://buildwithporter.com/fractional-cfo)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
 - [Sale-ready books](https://buildwithporter.com/sale-ready)
 - [Books cleanup](https://buildwithporter.com/books-cleanup)
@@ -702,133 +786,104 @@ Source: https://buildwithporter.com/search-funds
 
 ---
 
-# Accounting and consolidated reporting for family offices that own operating companies
+# Family office accounting services, with software for every entity
 
-Porter is a managed finance team plus software for family offices that own operating businesses. Our team keeps separate books for every company and entity, closes them every month, rolls them into one consolidated Profit and Loss and Balance Sheet with activity between your companies removed, and prepares a reporting package for principals and family members, set up around what they want to see. We work alongside the family's CPA, attorneys and investment advisors rather than replacing them.
+Family office accounting keeps accurate books for every entity a family owns, reconciles money moving between them, and produces consolidated reports that principals and their advisers can rely on. Porter provides family office accounting as a service and software together: a finance team does the work, and modern accounting software lets the office see every entity and the whole group.
 
-## Who this is for
+Family offices are one of Porter's proven segments. Reporting for each family office is set up per client with custom objects, so it follows how the family and its entities are organized.
 
-- Single-family offices that hold several operating companies, often in very different industries.
-- Family holding companies where each business has its own LLC, bank accounts and books.
-- Offices where group numbers are rolled up by hand in spreadsheets before a family meeting or a lender call.
-- Principals who want current numbers for each company and for the whole group without waiting for quarter end.
+## Family office accounting software or a service: which do you need?
 
-## Where Porter fits, and where it does not
+The query has two halves, and most family offices need both.
 
-Family office work spans two different jobs. One is investment and wealth work: portfolios, partnership interests, trusts, estate planning and personal tax. The other is running the books of the operating companies the family owns. Porter does the second job. We keep each operating company's books current, consolidate them, and hand clean year-end books to the CPA who prepares the returns. Investment performance reporting, trust accounting and estate planning stay with the advisors who handle them today, and we work alongside them.
+| Option | What it gives you | What it leaves to you |
+| --- | --- | --- |
+| Accounting software only | A ledger, entities and reports | Entering, reconciling and reviewing the books, and preparing reports |
+| Accounting service only | People who keep the books | Seeing and asking about the numbers between reports |
+| Porter: finance team plus software | A team that keeps and closes the books for each entity, plus software where the office can see, ask about and direct its finances | Decisions and oversight |
 
-## The challenges family offices with operating companies run into
+## What does family office accounting include?
 
-- **Every company keeps its books its own way** A manufacturing business, a property company and a services firm each have different software, different charts of accounts and a different bookkeeper. Adding them together gives a number, but not one anyone trusts.
-- **The group view lives in a spreadsheet** Someone exports each company's reports, pastes them into a workbook and adjusts by hand. It takes days, breaks when a company changes its accounts, and is out of date the moment it is finished.
-- **Money moving between your own companies clouds the picture** Management fees, intercompany loans, shared staff and rent between family companies show up as revenue in one set of books and an expense in another. Unless both sides are matched and removed, the group looks larger than it is and the balance sheet carries amounts that only exist inside the family.
-- **Principals ask questions nobody can answer quickly** "Which company drove the drop in cash this quarter?" should take a minute, not a week of emails between bookkeepers.
-- **Year end arrives with loose ends** When the CPA receives books that do not tie between companies, the return work slows down and the questions come back to the office.
+- Separate books for each entity, such as operating companies, holding companies and real estate entities.
+- A consistent chart of accounts so entities can be compared and combined.
+- Intercompany loans, transfers, shared expenses and management fees recorded on both sides and reconciled.
+- Consolidated profit and loss and balance sheet reports, with automated eliminations and expense allocations.
+- Reporting for principals and their advisers.
+- Receivables, payables and payroll oversight for operating companies.
+- Year-end books handed to the family's CPA.
+- Budgets, forecasts and financial and operating models.
 
-## What Porter does for a family office
+### Where did the cash move?
 
-Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Every family office is structured differently, so when you start, the Porter team sets up the books, entity mappings and reports around your companies. For a family office with operating companies, that means:
+When a holding company lends cash to an operating business, both ledgers need to agree. The group report removes the internal loan while the separate books retain each side.
 
-### Entity-level books for every company
+## How does Porter work for a family office?
 
-Each company keeps its own books, in Porter or in QuickBooks Online. Our team reconciles every bank and card account and closes each company every month, on the same schedule, so the group reports are built from books that agree.
+- The Porter team keeps the books for each entity and closes them every month.
+- Balances between entities are reconciled, and matching activity between entities is removed from consolidated reports. Unmatched amounts stay visible for review.
+- The office can move from the group result into any entity to see what drove a change.
+- Principals and staff can see dashboards and ask questions in the Porter app, by text, in Slack, or in ChatGPT or Claude.
+- Books that are behind are caught up in less than 2 weeks from the day Porter has access to the books and documents.
+- Porter works with QuickBooks Online, or books can move into Porter. Porter can convert QuickBooks Desktop files to QuickBooks Online and then migrate them to Porter.
 
-### One consolidated view
+## What Porter does not cover
 
-Porter rolls every company into consolidated Profit and Loss and Balance Sheet reports as the books update. You see each company and the whole group, and can drill from any group total into the company and the transactions behind it.
+Porter handles operating-company and entity bookkeeping, accounting and reporting. Investment advisers and tax professionals keep their own responsibilities. Porter prepares year-end books and hands them to the family's CPA, who prepares and files returns.
 
-### Intercompany activity removed
+### Does this include managing investments?
 
-During setup, the Porter team maps which counterparties are your own companies and how loans and fees between them are recorded, on both the Profit and Loss and the Balance Sheet. When both sides of a transaction match, it is removed from the group report, so nothing is counted twice. Amounts without a match stay visible for review instead of disappearing into a plug.
+This work covers operating-company bookkeeping and reporting. Your investment advisers and tax professionals retain their own responsibilities.
 
-### Bills, invoices and payroll across entities
+## Who is Porter's family office accounting for?
 
-Our team pays bills on the schedule you approve, sends and follows up on invoices, and oversees payroll with each company's payroll provider. Approvals stay with the people you name.
+- Family offices that own operating companies and want reliable books for each one.
+- Offices with holding companies, real estate entities or several LLCs that need consolidated reporting.
+- Families whose books are kept by different people or systems and do not agree.
+- Offices that want a finance team without building a full in-house department.
 
-### Reporting for principals and family members
+## How to choose a family office accounting provider
 
-The Porter team sets up a monthly reporting package around what your principals and family members want to see. Each month it includes the consolidated view and each company's results, and the same closed books feed any package for family meetings, lenders or co-investors, so every audience sees the same numbers.
+Ask each provider:
 
-### Planning and analysis
-
-Budgets, forecasts and cash planning by company and for the group, so decisions about distributions, new investments or a company that needs support are made with current numbers.
-
-### Year-end books for your CPA
-
-At year end, each company's books are handed to the family's CPA, reconciled and tied between companies, ready for the returns. Porter does not replace the CPA.
-
-## Working alongside your CPA and advisors
-
-Family offices already work with a CPA firm, attorneys and investment advisors. Porter is the team that keeps the operating companies' books current in between. In practice:
-
-- Your CPA receives clean, reviewed books for each company, with intercompany balances that agree on both sides.
-- Your investment advisors keep their own reporting; Porter can provide current operating company results when they need them.
-- Questions from any advisor come to one team that knows every company, instead of to several bookkeepers.
-
-## How principals see the numbers
-
-Principals and office staff see current numbers in the Porter app, in Slack, by text, or inside ChatGPT and Claude. Ask "which company drove the change in group cash last month?" and follow the answer to the chart or transaction behind it. People on the Porter team do and approve the work; the software is how you see it and ask about it.
-
-## Privacy and security
-
-Porter encrypts traffic in transit, relies on managed providers with platform encryption at rest, encrypts sensitive integration credentials at the application layer, and enforces company-scoped role-based access controls. Porter does not sell customer data, and its AI providers are contractually prohibited from training models on customer information. See [Security](https://buildwithporter.com/security).
-
-## An anonymous example
-
-One family office had dozens of operating companies in very different industries, each with its own books, rolled up by hand in spreadsheets. Porter brings every company into one place, rolls them into group numbers, and takes out the business the companies do with each other. (Anonymous customer story.)
-
-## How getting started works
-
-1. **Map the structure.** We write down which companies the family owns and how they roll up, so the consolidated view matches the legal one.
-2. **Connect or move the books.** Porter works alongside existing QuickBooks Online files, or the books move into Porter.
-3. **Catch up where needed.** Companies that are behind are cleaned up first; our cleanup work takes less than 2 weeks from the day we have access to the books and documents.
-4. **Monthly close and group reporting.** Every company closed every month, consolidated, and reported to principals.
+- How many entities can you support, and how do you bring in a new one?
+- How do you record and reconcile loans and shared costs between entities?
+- Can I see a consolidated report with intercompany activity removed?
+- Who reviews the books, and how do principals get answers between reports?
+- What is out of scope, such as investment accounting or tax preparation?
 
 ## Common questions
 
-### Does Porter work with family offices?
+### What is family office accounting?
 
-Yes. Porter works with family offices that own operating companies. Our team keeps each company's books, closes them every month, and rolls them into consolidated group reports with intercompany activity removed.
+Family office accounting is the bookkeeping, accounting and reporting for the entities a family owns. It includes keeping each entity's books, reconciling money moving between entities, and preparing consolidated reports for principals.
 
-### Does Porter handle investment or trust accounting?
+### Should a family office use accounting software or an accounting service?
 
-No. Porter focuses on the operating companies the family owns. Investment reporting, trust accounting and estate planning stay with your existing advisors, and we work alongside them.
+Most family offices need both: software to hold the books and reports, and people to keep them accurate. Porter provides a finance team plus software, so the office gets the work done and can see and ask about the numbers.
 
-### How does consolidation work across very different businesses?
+### Can Porter consolidate several family entities?
 
-Each company keeps its own books. The Porter team maps each company's accounts into a consistent group view during setup, then Porter rolls every company into consolidated Profit and Loss and Balance Sheet reports, and removes matched transactions between your companies.
+Yes. Each entity keeps its own books, and Porter produces consolidated profit and loss and balance sheet reports with automated eliminations and expense allocations.
 
-### What happens to loans and fees between family companies?
+### Does Porter manage investments for a family office?
 
-During setup, the Porter team maps which counterparties are your own companies, on both the Profit and Loss and the Balance Sheet. When both sides match, the transaction is removed from the group report. Unmatched amounts stay visible for review.
+No. Porter covers operating-company and entity bookkeeping and reporting. Investment advisers and tax professionals retain their own responsibilities.
 
-### Does Porter replace our CPA?
+### Does Porter work with QuickBooks Online?
 
-No. Porter keeps the books current and hands reconciled year-end books for each company to your CPA, ready for the returns.
+Yes. Connect existing QuickBooks Online accounts and have Porter work alongside them, or move the books into Porter.
 
-### Can each principal see only certain companies?
+### How quickly can Porter clean up family office books that are behind?
 
-Yes. Access is company-scoped and role-based, so each person sees the companies they are permitted to see.
-
-### How do principals see the numbers?
-
-In the Porter app, in Slack, by text, or inside ChatGPT or Claude. You can ask a question and follow the answer to the chart or transaction behind it.
-
-### Is family office data kept private?
-
-Sensitive credentials are encrypted, access is company-scoped and role-based, and Porter does not sell customer data. Porter's AI providers are contractually prohibited from training on customer information.
-
-### Do our companies have to leave QuickBooks Online?
-
-No. Porter can work alongside each company's QuickBooks Online file, or the books can move into Porter.
+Less than 2 weeks from the day Porter has access to the books and documents.
 
 ## Related
 
-- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
-- [Search funds and roll-ups](https://buildwithporter.com/search-funds)
-- [Every company, one set of numbers](https://buildwithporter.com/use-cases/every-company)
-- [Nothing counted twice](https://buildwithporter.com/use-cases/counted-once)
-- [Security](https://buildwithporter.com/security)
+- [Watch the demo](https://buildwithporter.com/use-cases/every-company)
+- [Family office accounting](https://buildwithporter.com/blog/family-office-accounting-for-operating-companies)
+- [Consolidated financials for multiple LLCs](https://buildwithporter.com/blog/consolidated-financials-multiple-llcs)
+- [Outsourced accounting for multi-entity companies](https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies)
+- [Multi-entity accounting compared](https://buildwithporter.com/compare/multi-entity-accounting)
 
 Tell us about the companies the family owns and what you want handled. The Porter team will recommend a plan and a scope.
 
@@ -836,133 +891,104 @@ Source: https://buildwithporter.com/family-offices
 
 ---
 
-# Bookkeeping and accounting for restaurant groups with more than one location
+# Restaurant bookkeeping services for owners and restaurant groups
 
-Porter is a managed finance team plus software for restaurant owners and multi-location groups. Our team matches POS sales to bank deposits and sets up your books and reports around how your restaurants run: delivery-app payouts split into sales, commissions and refunds, tips tracked as money owed to staff, and a weekly prime cost and labor report for each location and for the whole group. Each location keeps its own books, and Porter rolls them into one consolidated view.
+Restaurant bookkeeping services keep a restaurant's books accurate by matching point-of-sale sales to bank deposits, recording delivery platform fees, tips and sales tax correctly, tracking food and labor costs, and closing the books every month. Porter provides restaurant bookkeeping services through a finance team plus modern accounting software, for single restaurants and multi-location groups.
 
-## Who this is for
+Restaurants are one of Porter's proven segments. Restaurant reporting is set up for each client with custom objects, so the books reflect how your restaurants actually run.
 
-- Owners running two or more restaurants, cafes or food concepts, each with its own books or its own LLC.
-- Operators who bought a restaurant, or are about to, and want numbers they can manage from every week instead of every quarter.
-- Groups whose location reports are pulled together by hand in a spreadsheet before anyone can compare them.
-- Independent restaurants that expect to open a second location and want the books set up for it now.
+## What do restaurant bookkeeping services include?
 
-## The challenges restaurant groups run into
+A restaurant bookkeeping service should cover:
 
-- **Sales in the POS do not match what lands in the bank** A POS report shows gross sales, discounts, voids, tips, service charges and sales tax. The bank shows net card deposits a day or two later, after processing fees, plus cash deposits on their own schedule. When those two are never tied out, revenue is overstated or understated and nobody can say by how much.
-- **Delivery apps pay you a net number** Delivery platforms deposit one amount that has already taken out commissions, promotions, refunds and adjustments. Booked as a single deposit, that payout hides what each channel really costs and makes delivery look more profitable than it is.
-- **Prime cost shows up a month late** Food, beverage and labor are the two biggest costs in a restaurant. If they are only known after the month closes, a bad week of overtime or a supplier price increase has already cost you four weeks of margin.
-- **Every location is a little different** One location codes produce to food cost, another to supplies. One records tips through payroll, another as a cash payout. Added together, the group numbers look fine until someone compares locations side by side.
-- **Transfers between your own companies inflate the group** When a management company charges a location a fee, or one LLC covers another's rent, the money never leaves the group. Simply adding up the books counts it twice.
+- Daily or weekly POS sales recorded by category, with sales tax kept separate from revenue.
+- POS sales matched to bank deposits, including card processor batches and timing differences.
+- Delivery platform payouts recorded gross, with platform fees shown separately.
+- Tips and service charges recorded correctly, including tips paid through payroll.
+- Payroll oversight, including hourly staff, overtime and tip reporting.
+- Vendor bills, invoices and payments tracked so you know what you owe.
+- Food, beverage and labor costs tracked so prime cost is clear.
+- A monthly close and reports for each location and for the group.
+- Year-end books handed to your CPA.
 
-## What Porter does for a restaurant group
+## Why is restaurant bookkeeping different?
 
-Our team handles the work across six connected areas: bookkeeping and accounting, accounts receivable, accounts payable, payroll, taxes, and financial planning and analysis. Every restaurant group runs a little differently, so when you start, the Porter team sets up your books, categories and reports around your locations, POS, delivery apps and payroll. For restaurants, that means:
+Restaurant money moves in small amounts, many times a day, through several channels. A sale can reach the bank days later, through a card processor or a delivery platform, with fees taken out. Cash tips, gift cards and comps add more adjustments. If these are recorded as one net deposit, sales look lower than they were and fees disappear from view.
 
-### POS reconciliation
+### Why is the deposit smaller than sales?
 
-We record daily sales from your POS reports, split into food and beverage sales, discounts, sales tax collected and tips, and match them to card and cash deposits. Processing fees are recorded as an expense, not netted out of sales. Differences are flagged so they get explained, not buried.
+A delivery platform collected $1,000 and withheld $180 in fees. The $820 deposit is the payout. Keeping the fee separate makes it possible to compare the cost of each sales channel.
 
-### Delivery-app payouts
+## What is prime cost, and why track it?
 
-We set up your books to break each delivery payout into gross sales, platform commissions, promotions and refunds, for every app you use, so you can see what each channel actually contributes after its costs.
+Prime cost is the cost of goods sold plus labor. Comparing prime cost with sales for the same period shows how much of each sales dollar goes to food, beverage and staff. Tracking it by location shows where margins changed and why.
 
-### Tips and payroll
+### What is prime cost?
 
-We set up tip tracking to match how your restaurants pay out tips, so card tips are recorded as money owed to staff until they are paid out, not as revenue. Our team oversees payroll with your payroll provider, records wages, employer taxes and tips to the right location, and keeps labor tied to the books.
+Prime cost combines the cost of goods sold and labor. Compare it with sales for the same period at each location to see where margins changed.
 
-### Prime cost and labor percentage every week
+## How does Porter handle restaurant bookkeeping?
 
-We build a weekly report for your group, set up around your locations and cost categories. Each week it shows every location's sales, food and beverage cost, labor cost, prime cost (food plus labor) and labor as a share of sales, next to the prior weeks. You can see which location moved and why, while there is still time to adjust a schedule or an order.
+- The Porter team records POS sales, matches them to deposits and reconciles every bank and card account.
+- Delivery fees, tips and sales tax are recorded separately so each channel's cost is visible.
+- Porter oversees payroll and keeps labor costs in the books.
+- Each location can be tracked on its own, and a group can see every location together.
+- Groups with separate companies for each location get consolidated financials, with automated eliminations and expense allocations.
+- Owners can see dashboards and ask questions about their numbers in the Porter app, by text, in Slack, or in ChatGPT or Claude.
+- If the books are behind, Porter catches them up in less than 2 weeks from the day it has access to the books and documents.
+- Porter works with QuickBooks Online, or your books can move into Porter.
 
-### Bills, vendors and receipts
+## Who is Porter's restaurant bookkeeping for?
 
-We pay supplier and vendor bills on the schedule you approve and keep them coded the same way at every location. Missing card receipts are requested by text, so a manager can reply with a photo instead of searching a drawer at month end.
+- Independent restaurant owners who do not trust their current numbers.
+- Multi-location groups that want each location and the whole group in one view.
+- Operators opening new locations who need consistent books from the start.
+- Restaurant groups with separate entities that need consolidated reporting.
 
-### Sales tax
+## How to choose a restaurant bookkeeping service
 
-Sales tax collected is recorded as money owed to the state, by location, so the amounts are ready when returns are due.
+Ask each provider:
 
-### Month-end close and year-end books
-
-Our team closes each location's books every month. At year end, the books are handed to your CPA ready for the business return. Porter works alongside your CPA rather than replacing them.
-
-## One view across every location
-
-Each restaurant keeps its own books, whether it is a separate LLC or a location inside one company. Porter rolls them into consolidated Profit and Loss and Balance Sheet reports for the group. During setup, the Porter team maps your companies and the accounts between them, on both the Profit and Loss and the Balance Sheet. When both sides of a transaction between your own companies match, such as a management fee or a shared rent payment, it is removed from the group report so nothing is counted twice. Amounts without a match stay visible for review.
-
-From the group total you can drill into any location to see which one drove a change in sales, food cost or labor. The same chart of accounts is used at every location, so the comparison is fair.
-
-Read more about how Porter handles [multi-entity accounting](https://buildwithporter.com/multi-entity).
-
-## How you see the numbers
-
-Owners and managers see current numbers in the Porter app, in Slack, by text, or inside ChatGPT and Claude. Ask "what was labor as a share of sales at the second location last week?" and follow the answer to the transactions behind it. People on the Porter team do and approve the work; the software is how you see it and ask about it.
-
-## How getting started works
-
-1. **Tell us about the group.** Which POS, delivery apps and payroll provider you use, how many locations and companies there are, and what you want handled. The Porter team uses this to set up your books and reports.
-2. **Connect or move your books.** Porter can work alongside your existing QuickBooks Online files, or your books can move into Porter.
-3. **Catch up if needed.** If the books are behind, our cleanup work takes less than 2 weeks from the day we have access to your books and documents.
-4. **Every week and every month after.** Weekly prime cost and labor reporting, and a monthly close for each location and for the group.
-
-## An anonymous example
-
-Porter checked one restaurant's books to the penny in two days, now chases its receipts by text, and sends a weekly profit report with a food-cost view. (Anonymous customer story.)
-
-## Why restaurant groups choose Porter
-
-- **A finance team, not just a tool.** People on our team do the bookkeeping, payables, payroll oversight and reporting, and approve the work.
-- **Weekly, not just monthly.** Prime cost and labor reporting, set up for your locations, arrives every week while you can still act on it.
-- **Built for more than one location.** Separate books per location, one group view, and nothing counted twice.
-- **Works with what you have.** Keep QuickBooks Online and your current POS and payroll provider.
-- **Trusted by 30+ customers.** Porter is venture-capital backed and works with startups, service businesses, restaurants, search fund operators and family offices.
+- How do you match POS sales to bank deposits?
+- How do you record delivery platform payouts and fees?
+- Can I see prime cost by location every week or month?
+- How do you handle tips and payroll?
+- Who reviews the close, and how do I ask questions?
+- What happens if my books are behind?
 
 ## Common questions
 
-### Does Porter work with restaurants and restaurant groups?
+### What are restaurant bookkeeping services?
 
-Yes. Porter is a finance team plus software for single restaurants and multi-location groups. Our team records POS sales, matches them to deposits, handles bills and payroll oversight, and sets up weekly prime cost and labor reports for each location and the group.
+Restaurant bookkeeping services record and reconcile a restaurant's sales, deposits, fees, tips, payroll, bills and expenses, and produce monthly reports. Good restaurant bookkeeping matches POS sales to bank deposits and tracks food and labor costs.
 
-### What is prime cost, and does Porter report it?
+### Can Porter do bookkeeping for a restaurant group with several locations?
 
-Prime cost is food and beverage cost plus labor cost, usually shown as a share of sales. The Porter team sets up a weekly report for your group that shows prime cost and labor as a share of sales for each location.
+Yes. Porter tracks each location and gives the group one view. When locations are separate companies, Porter produces consolidated financials with automated eliminations and expense allocations.
 
-### How does Porter reconcile POS sales to the bank?
+### Does Porter work with my restaurant's POS and QuickBooks Online?
 
-We record daily sales from your POS reports, separate sales tax, tips, discounts and fees, and match the result to card and cash deposits. Differences are flagged for review.
+Porter reconciles POS activity with bank deposits and works with QuickBooks Online, or your books can move into Porter. The Porter team confirms your setup on the first call.
 
-### How are delivery-app payouts recorded?
+### How quickly can Porter catch up restaurant books that are behind?
 
-The Porter team sets up your books so each payout is split into gross sales, platform commissions, promotions and refunds for every app you use, so each delivery channel's real contribution is visible.
+Less than 2 weeks from the day Porter has access to your books and documents, whether you are two months behind or several years.
 
-### How does Porter handle tips?
+### Does Porter prepare my restaurant's tax returns?
 
-The Porter team sets up tip tracking for how you pay out tips, so card tips are recorded as money owed to staff until they are paid out, not as revenue. Our team oversees payroll with your payroll provider so wages, tips and employer taxes land in the right location.
+No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns.
 
-### Can each location keep its own books?
+### Can I ask questions about my restaurant's numbers?
 
-Yes. Each location or LLC keeps its own books, and Porter rolls them into consolidated group reports with activity between your companies removed.
-
-### Does Porter replace my CPA?
-
-No. Porter keeps the books current and hands year-end books to your CPA, ready for the business return.
-
-### Does Porter work with QuickBooks Online?
-
-Yes. Porter can work alongside your QuickBooks Online files, or your books can move into Porter.
-
-### How fast can Porter catch up books that are behind?
-
-Our cleanup work takes less than 2 weeks from the day we have access to your books and documents.
+Yes. You can ask in the Porter app, by text, in Slack, or in ChatGPT or Claude.
 
 ## Related
 
-- [Multi-entity accounting](https://buildwithporter.com/multi-entity)
+- [Watch the demo](https://buildwithporter.com/use-cases/what-changed)
+- [Multi-location restaurant bookkeeping](https://buildwithporter.com/blog/multi-location-restaurant-bookkeeping)
+- [Outsourced accounting for multi-entity companies](https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies)
 - [Books cleanup](https://buildwithporter.com/books-cleanup)
-- [Do your books by text](https://buildwithporter.com/use-cases/text-your-books)
-- [Cash before payroll](https://buildwithporter.com/use-cases/cash-before-payroll)
-- [What Porter does](https://buildwithporter.com/services)
+- [Fractional CFO](https://buildwithporter.com/fractional-cfo)
 
 Tell us about your restaurants and what you want handled. The Porter team will recommend a plan and a scope.
 
@@ -1033,6 +1059,7 @@ Often yes. Consolidation and intercompany activity are controller-level work, wh
 
 ## Related
 
+- [Fractional CFO services](https://buildwithporter.com/fractional-cfo)
 - [What Porter does](https://buildwithporter.com/services)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
 - [Before you hire](https://buildwithporter.com/use-cases/before-you-hire)
@@ -1415,6 +1442,120 @@ Both. Porter is a finance team that does the work, plus software you use to see 
 Tell us about the companies in your group and what you want handled. The Porter team will recommend a plan and a scope.
 
 Source: https://buildwithporter.com/compare/multi-entity-accounting
+
+---
+
+# Bench alternatives: bookkeeping services and managed finance teams compared
+
+The main alternatives to Bench bookkeeping are other done-for-you bookkeeping services such as Pilot, Xendoo, Bookkeeper360 and QuickBooks Live (now also sold as Intuit Expert Full Service Bookkeeping), AI-native platforms such as Digits, Puzzle and Zeni, an independent bookkeeper or CPA firm, and a managed finance team such as Porter that combines bookkeeping with receivables, payables, payroll, year-end books for your CPA and planning. The right choice depends on how much of your finance work you want handled, whether your books live in QuickBooks Online, and whether you run more than one company.
+
+Porter is a managed finance service: an enterprise-grade finance team plus modern accounting software for startups and small businesses. If you are comparing Bench alternatives, this page explains what Bench does, the kinds of alternatives available, and the questions that separate them.
+
+## What is Bench?
+
+Bench is an online bookkeeping service. A dedicated bookkeeper does your books each month, and software lets you see your financials. Bench offers bookkeeping plans and a bookkeeping plus tax plan, and it catches up past months when you start. Bench is built for small businesses with straightforward books, such as local services, agencies and retail.
+
+## Why do businesses look for Bench alternatives?
+
+Owners usually start looking for an alternative when their needs grow beyond monthly bookkeeping. Common reasons:
+
+- You need more than the monthly books, such as invoicing and collections, bill payment, payroll or cash planning.
+- You run more than one company and need consolidated financials.
+- You want your books to stay in QuickBooks Online.
+- Your books are behind or messy and need a cleanup before monthly work can start.
+- You want to ask questions about your numbers and get answers tied to the transactions.
+
+## What kinds of Bench alternatives are there?
+
+There are four main kinds of alternatives. Each fits a different need.
+
+| Kind of alternative | What it is | Often a fit when |
+| --- | --- | --- |
+| Done-for-you bookkeeping services | A bookkeeper or team keeps your monthly books and sends reports. Examples include Pilot, Xendoo, Bookkeeper360 and Intuit Expert Full Service Bookkeeping. | You mainly need monthly categorization, reconciliation and reports. |
+| AI-native accounting platforms | Software that categorizes and reconciles with AI, sometimes with an accountant reviewing the work. Examples include Digits, Puzzle and Zeni. | You or your accountant want to work in a newer accounting platform. |
+| Independent bookkeeper or CPA firm | A local or remote professional keeps your books, sometimes alongside tax work. | You value a single person who knows your business and local rules. |
+| Managed finance team | A finance team plus software that can cover bookkeeping, receivables, payables, payroll, year-end books for your CPA and planning. Porter is in this group. | You want a team to run more of the finance function, or you run several entities. |
+
+## How do the alternatives compare?
+
+Compare every option on the same points, not on marketing claims.
+
+| Question to ask | Why it matters |
+| --- | --- |
+| Where will my books live? | Some services use their own platform. Moving later is easier if you can export a full general ledger. |
+| Who does the work, and who reviews it? | Ask who categorizes transactions, who reviews the close and how exceptions are handled. |
+| What is included beyond bookkeeping? | Invoicing, collections, bill payment and payroll may be separate. |
+| How are several entities handled? | Ask whether each entity gets its own close and whether you get consolidated reports with intercompany activity removed. |
+| How are behind books handled? | Ask how long cleanup takes and what you need to provide. |
+| How do I ask questions? | Some providers answer by email or call. Others also let you ask in tools you already use. |
+| What happens at year-end? | Ask what package your CPA receives and whether the provider prepares tax returns. |
+| How do I leave? | Ask how you get your data back if you switch. |
+
+## Where does Porter fit?
+
+Porter is a fit for owners who want a finance team to do the work, with software that lets them see, ask about and direct their finances. Porter is not bookkeeping software on its own.
+
+What Porter covers:
+
+- Bookkeeping and accounting, with a monthly close and financial reports you can use.
+- Accounts receivable: invoices sent, follow-up on money you are owed, and payments matched to invoices.
+- Accounts payable.
+- Payroll: Porter oversees payroll, including bonuses and commissions.
+- Taxes: Porter prepares year-end books and hands them to your CPA, who prepares and files the returns. Porter does not replace your accountant.
+- Financial planning and analysis, including financial and operating models.
+- Consolidated financials across several entities, with automated eliminations and expense allocations.
+- Cleanup: Porter catches up books that are behind in less than 2 weeks from the day it has access to your books and documents.
+- QuickBooks Online: connect your existing QuickBooks Online account and have Porter work alongside it, or move your books into Porter. Porter can convert QuickBooks Desktop files to QuickBooks Online and then migrate them to Porter.
+- Questions: ask about your books in the Porter app, by text, in Slack, or in ChatGPT or Claude.
+
+Porter may be more than you need if you only want monthly categorization and reconciliation for one simple business. In that case a done-for-you bookkeeping service or an independent bookkeeper can be a good fit.
+
+## How do you switch from Bench to another provider?
+
+1. Export your financial statements, general ledger and recent reconciliations, and confirm you keep access to your records.
+2. List the months that are complete and the months that are behind, so there is a clear handoff date.
+3. Tell the new provider about your business, your accounts and the software you use.
+4. Have the new provider catch up any months that are behind and reconcile every bank and card account.
+5. Start the monthly close with the new provider from the handoff date.
+
+Our guide on [how to switch bookkeepers](https://buildwithporter.com/blog/how-to-switch-bookkeepers) walks through each step.
+
+## Common questions
+
+### What are the best alternatives to Bench?
+
+The best alternative depends on what you need. Done-for-you bookkeeping services such as Pilot, Xendoo, Bookkeeper360 and Intuit Expert Full Service Bookkeeping cover monthly books. AI-native platforms such as Digits, Puzzle and Zeni center on newer accounting software. A managed finance team such as Porter covers bookkeeping plus receivables, payables, payroll, year-end books for your CPA and planning.
+
+### Is Bench still operating?
+
+Yes. Bench's website is live and offers bookkeeping plans, and Bench describes itself as operating today as an Employer.com company.
+
+### Can I keep my books in QuickBooks Online if I leave Bench?
+
+It depends on where your books are kept today. Ask your current provider for a full export of your general ledger and reports. With Porter, you can connect an existing QuickBooks Online account or move your books into Porter.
+
+### What should I look for in a Bench alternative if I have more than one company?
+
+Look for a provider that keeps separate books for each entity, reconciles money moving between them, and produces consolidated profit and loss and balance sheet reports with that activity removed.
+
+### Does Porter replace my accountant?
+
+No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns.
+
+### How long does it take Porter to catch up books that are behind?
+
+Less than 2 weeks from the day Porter has access to your books and documents, whether you are two months behind or several years.
+
+## Related
+
+- [QuickBooks Live alternative](https://buildwithporter.com/compare/quickbooks-live-alternative)
+- [Books cleanup](https://buildwithporter.com/books-cleanup)
+- [How to choose an outsourced bookkeeping firm](https://buildwithporter.com/guides/how-to-choose-an-outsourced-bookkeeping-firm)
+- [Outsourced accounting for multi-entity companies](https://buildwithporter.com/guides/outsourced-accounting-for-multi-entity-companies)
+
+Tell us about your business and what you want handled. The Porter team will recommend a plan and a scope.
+
+Source: https://buildwithporter.com/compare/bench-alternatives
 
 ---
 
@@ -1827,6 +1968,7 @@ It depends on the state of your books and how quickly access and documents are p
 
 ## Related
 
+- [Bench alternatives](https://buildwithporter.com/compare/bench-alternatives)
 - [What Porter does](https://buildwithporter.com/services)
 - [Common questions](https://buildwithporter.com/faq)
 - [Multi-entity accounting](https://buildwithporter.com/multi-entity)
@@ -1970,6 +2112,7 @@ Move when the books are behind, when lenders, investors or buyers need reliable 
 
 ## Related
 
+- [Bench alternatives](https://buildwithporter.com/compare/bench-alternatives)
 - [What Porter does](https://buildwithporter.com/services)
 - [Common questions](https://buildwithporter.com/faq)
 - [Books cleanup](https://buildwithporter.com/books-cleanup)
@@ -2125,7 +2268,7 @@ Source: https://buildwithporter.com/sale-ready
 
 ---
 
-# Books cleanup
+# QuickBooks Online cleanup and catch-up bookkeeping
 
 Porter reconciles every bank and card account, fixes categories and fills in missing months, usually in less than 2 weeks from access, then keeps the books current with a monthly close.
 
@@ -2141,6 +2284,47 @@ Less than 2 weeks from the day we have access to your books and your documents, 
 ## What we don't do
 We don't prepare tax returns, and we don't replace your accountant. We hand them books they can work from.
 
+QuickBooks Online cleanup and catch-up bookkeeping means bringing books that are behind or inaccurate up to date: reconciling every bank and card account, fixing miscategorized transactions, clearing stale bills and invoices, and closing each missing month in order. Porter does this cleanup in less than 2 weeks from the day it has access to your books and documents, whether you are two months behind or several years, and then keeps your books current every month.
+
+## What is the difference between cleanup and catch-up bookkeeping?
+
+- Catch-up bookkeeping records and reconciles months that were never done.
+- Cleanup fixes months that were done but done wrong, such as miscategorized transactions, duplicate entries or accounts that never reconciled.
+- Many businesses need both: missing months, and errors in the months that exist.
+
+## What does a QuickBooks Online cleanup include?
+
+- Every bank and credit card account reconciled to statements.
+- Categories fixed and nothing left in "uncategorized".
+- Missing months filled in and closed in order.
+- Stale unpaid bills and invoices reviewed and cleared.
+- Loans, equipment and other balance sheet items recorded properly.
+- Balances checked against prior tax returns where available.
+- A clean set of reports your CPA can work from.
+
+## Signs your QuickBooks Online books need a cleanup
+
+- Bank or card balances in QuickBooks do not match your statements.
+- There are large amounts in uncategorized income or expenses.
+- Months have not been reconciled for a long time.
+- Old bills or invoices still show as unpaid.
+- Your CPA asks for corrections every year.
+- You do not trust the profit or cash numbers you see.
+
+## How Porter's cleanup works
+
+1. Tell us how far behind your books are and what software you use.
+2. Give Porter access to your QuickBooks Online account and the documents we list on the first call.
+3. Porter reconciles every account, fixes categories and fills in missing months.
+4. You receive clean reports and a summary of what was fixed.
+5. Porter keeps the books current with a monthly close, so they do not fall behind again.
+
+If you used QuickBooks Desktop, Porter can convert the file to QuickBooks Online and then bring it into Porter.
+
+## What happens after the cleanup?
+
+Porter keeps your books current every month. The same finance team can also handle receivables, payables, payroll oversight, year-end books for your CPA, and planning. You can ask questions about your books in the Porter app, by text, in Slack, or in ChatGPT or Claude.
+
 ## Common questions
 
 ### How long does a books cleanup take?
@@ -2151,6 +2335,21 @@ Every bank and card account reconciled, categories fixed, missing months filled 
 
 ### Does Porter prepare my tax return?
 Not as part of books cleanup. Porter does not replace your accountant. We hand them books they can work from.
+
+### What is QuickBooks Online cleanup?
+QuickBooks Online cleanup is the work of correcting books that are inaccurate or incomplete, including reconciling accounts, fixing categories, clearing stale items and closing missing months.
+
+### How long does a QuickBooks Online cleanup take with Porter?
+Less than 2 weeks from the day Porter has access to your books and documents, whether you are two months behind or several years.
+
+### Can Porter catch up books that are more than a year behind?
+Yes. Porter catches up books whether you are two months behind or several years.
+
+### Do I have to stay on QuickBooks Online?
+No. Porter can work alongside your QuickBooks Online account, or your books can move into Porter.
+
+### Does Porter prepare my tax return after the cleanup?
+No. Porter prepares year-end books and hands them to your CPA, who prepares and files the returns.
 
 Source: https://buildwithporter.com/books-cleanup
 
@@ -2485,6 +2684,8 @@ The fourth question deserves a number.
 > After being a loyal client and partner since 2019, I'm feeling completely blindsided. Over the past year, I noticed higher team turnover and slower communication, but I chose to give them the benefit of the doubt.
 
 That doubt is the most expensive feeling in small-business finance.
+
+See [Bench alternatives](/compare/bench-alternatives).
 
 **If you are still on the Bench successor product or you are picking through the aftermath**, the practical next step is the same as for anyone switching: download everything you have access to today (bank statements, prior tax returns, prior month-end packages, chart of accounts), organize it by year, and hand the new firm a clean intake on day one. Most cleanup quotes ($1,200 to $6,000 flat for one year, $3,500 to $12,000 for multi-year) get faster and cheaper if you arrive with your own records in order.
 
@@ -3115,6 +3316,8 @@ Catch-up without a monthly close is how the same pile comes back next year. Put 
 
 That monthly close is what our team takes on at Porter. We rebuild from the bank statements month by month, clear the stale bills and invoices, and keep closing so the backlog does not return. We work alongside your CPA, so they get books they can file from instead of a year-end cleanup. If a deadline is forcing the issue, we would be happy to talk. [Talk to Porter](https://buildwithporter.com)
 
+See [QuickBooks Online cleanup and catch-up bookkeeping service](/books-cleanup).
+
 ## FAQ
 
 ### How long does it take to catch up?
@@ -3274,6 +3477,8 @@ A small business needs a CFO once it must plan ahead, like forecasting cash, bud
 How to tell when your business has outgrown a bookkeeper, and what a fractional CFO should hand you every month. The short answer: A small business needs CFO-level help once the owner has to make decisions about the future, such as how long the cash lasts, what next year's budget should be, whether to borrow, or what the company would be worth to a buyer. Before that point a good bookkeeper is enough, and once you reach it, the first step is usually a cash forecast built on books that close every month.
 
 December is when a lot of owners sit down to plan the next year, and many of them realize that nobody on their team owns that work. The bookkeeper reports what already happened, which is exactly what a bookkeeper should do, so the questions about what comes next end up sitting on the owner's desk. If that sounds familiar, this post walks through how to tell when it is time for CFO-level help and what you should expect to receive once you have it.
+
+See [fractional CFO for small business](/fractional-cfo).
 
 ## What is the difference between a bookkeeper, a controller and a CFO?
 
@@ -3524,7 +3729,7 @@ Porter is a managed finance service, not bookkeeping software. Our team works in
 
 For family offices, the consolidation and reporting described above, including balance sheet eliminations between entities and a monthly principal reporting package, are set up per client using custom objects. They are not out of the box. Every family structure is different, so we build the entity map and the report around yours during onboarding and then maintain it.
 
-Taxes means year-end books handed to your CPA. We work alongside your CPA, wealth advisors and attorneys, and we do not replace them. Our [family offices page](/family-offices) has the overview, and our [security page](/security) explains how we protect your data.
+Taxes means year-end books handed to your CPA. We work alongside your CPA, wealth advisors and attorneys, and we do not replace them. Our [family office accounting services](/family-offices) page has the overview, and our [security page](/security) explains how we protect your data.
 
 ## How do you evaluate a provider for this work?
 
@@ -3638,7 +3843,7 @@ Without that step, the group's revenue and expenses are both overstated, and the
 
 Porter is not bookkeeping software. It is a managed finance service: a finance team plus software. For restaurant groups, our team can set up the reports above, such as weekly prime cost and labor percentage by location, delivery-app payouts split into sales and fees, tips recorded as owed to staff, and a consolidated group view.
 
-These are set up per client using custom objects, not out of the box. Every restaurant group has a different POS, delivery mix, tip policy and payroll setup, so we build the structure around yours in onboarding, then maintain it. Our [restaurants page](/restaurants) has the overview. Year-end books go to your CPA for taxes.
+These are set up per client using custom objects, not out of the box. Every restaurant group has a different POS, delivery mix, tip policy and payroll setup, so we build the structure around yours in onboarding, then maintain it. Our [restaurant bookkeeping services](/restaurants) page has the overview. Year-end books go to your CPA for taxes.
 
 If your books are behind or inconsistent between locations, we start with a [books cleanup](/books-cleanup) so the weekly reporting has a clean base.
 
